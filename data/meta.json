@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-03T22:16:21Z",
+ "updatedAt": "2026-12-04T11:39:30Z",
  "mode": "headlines",
  "note": "ข้อมูลตั้งต้นจากเวอร์ชัน claude.ai ก่อนเปิดระบบอัปเดตอัตโนมัติ",
- "newHeadlines": 230,
+ "newHeadlines": 118,
  "sources": [
   {
    "id": "sneakernews",
@@ -11,7 +11,7 @@
    "ok": true,
    "total": 7,
    "fresh": 7,
-   "kept": 5,
+   "kept": 6,
    "newest": "2026-12-03"
   },
   {
@@ -84,13 +84,13 @@
    "ok": true,
    "total": 8,
    "fresh": 8,
-   "kept": 1,
+   "kept": 0,
    "newest": "2026-12-03"
   }
  ],
  "googleNews": {
   "queries": 37,
-  "failed": 0,
-  "raw": 694
+  "failed": 1,
+  "raw": 613
  }
 }
