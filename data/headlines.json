@@ -1,6 +1,767 @@
 {
- "updatedAt": "2026-12-05T04:39:54Z",
+ "updatedAt": "2026-12-06T04:13:38Z",
  "items": [
+  {
+   "title": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZXoyYWFQMlEwSzI0dU9tVkh5U1RVYUQ0aHBrcDR4WVg3UmNIUVZqbDRHTnhsN2Z1UUt6VE9fdi1aNGRZMmk1Q0dwaUk3NWhjdG1aaUIwX3VrTEFXZUpqend6TFFjNlpoWUF5V1FsNUtweFFHZEVqRUNaSzlZaW1fOVh2eVU0anlKLU4yd0E5RGtoeVN1aGR3cS1n?oc=5",
+   "source": "WWD",
+   "published": "2026-12-06T03:32:21Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "รมว.สธ. เปิดงานวิ่งการกุศล Green Running ระดมทุนสร้างอาคารฉุกเฉิน รับนักวิ่ง 7,800 คน",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBRejdxVnNKaDFjZDFIUl9QYmx3VTV5LUtZbTdrZGN2SFlSUGdvREpueElEc0Mzcmt4cU9aamJJTS1qVXBQX0UxaHFWdXRXbHpSblBtY3o5MA?oc=5",
+   "source": "Hfocus.org",
+   "published": "2026-12-06T03:03:20Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "The Nike LeBron Witness 10 Electrifies In “Tour Yellow”",
+   "url": "https://sneakernews.com/2026/12/05/nike-lebron-witness-10-tour-yellow-iq9847-700/",
+   "source": "Sneaker News",
+   "published": "2026-12-06T01:00:52Z",
+   "tag": "nike",
+   "tags": [
+    "nike"
+   ],
+   "stype": "media",
+   "via": "sneakernews",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "กรุงโซลหั่นงานมาราธอน เหตุคนใช้รถใช้ถนนเดือดร้อน ยอดร้องเรียนปี 2026 พุ่งเกือบ 2 พันครั้ง",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NazBLTC1FT3g2d1VDWEpKODJvWWdmU0VpSGh3SzA1WGUwTFlZOF84bkltclpGdUJ0UXhCR3dXWU5pMlFmWHBmMFVPQmJPSklFZlMydlhkTFN4Zk9i?oc=5",
+   "source": "ผู้จัดการออนไลน์",
+   "published": "2026-12-06T00:44:00Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "I Always Travel With a Coach Purse, and These 12 Cyber Week Deals Are Too Good to Pass Up—Up to 60% Off",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ic0t0Sm1jeFlkX1JoQm41bTU5R081SHNOV21SQ2szWm93cWhvY3VLX1dpdzFiTDVzR0VjQmF0OE9UeHkxYVdkU1ZybFpxclpGQnp4RXg1TVhCeHhEUDRmYmFOdk1yajM3V3F1dnppVGpJVzZSSU9NWlBSYVBfNlk?oc=5",
+   "source": "Travel + Leisure",
+   "published": "2026-12-06T00:00:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Ripstop And Flywire Cables Land On This Winter-Worthy Nike Air Force 1",
+   "url": "https://sneakernews.com/2026/12/05/nike-air-force-1-low-carbon-green-iu5573-300/",
+   "source": "Sneaker News",
+   "published": "2026-12-05T23:00:25Z",
+   "tag": "nike",
+   "tags": [
+    "nike"
+   ],
+   "stype": "media",
+   "via": "sneakernews",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Teenagers Who Used to Wear Only Activewear Have Transformed... A Look Inside the Clothing Stores Where They Line Up",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xZ1dDZ194aUpMWXFCdXZQekNkUmVaaUs4Ukp1ZFVZYWgwanJOc2dvVDB6MlNGVFpTQkVnS05fX0drQ3pqV3lIUTZsU243M3o3bm15d0pLY2VwZHVFN2ZWTTZKcG1TUUlTdU44Yg?oc=5",
+   "source": "머니투데이",
+   "published": "2026-12-05T23:00:00Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Where to watch Sunday’s 2026 California International Marathon in person and on TV",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lSEFoOVI2R3Z5dDdhc2V2S0YyV1RCTGxYUERoeDV6ZXVvQ2ZaTkdqVkkxdEgyN1YydVJDRG1fekp1R0E4WlR5VC05bEd6OGhqb0JyVW92TnhHLWZ6Sm9xN9IBYEFVX3lxTE5mc2o0cXFfN3FmY3BfR0pObWlNdlBuaV9iU3YwcTY3cnVObWxaejJvaUl2MU5oMEIxMXBQNlFKUDA2ajJlQlJZYUZ6b2dVcEJGQzBiemRWUGRiR1lrelFCMg?oc=5",
+   "source": "Sacramento Bee",
+   "published": "2026-12-05T23:00:00Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Fads Out, Strength In: How India Is Training In 2026",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEdwbXhIeElmMEVqTURlXzQ1YUc4QTJxajlFRGNvZ0VJaldXckR2c2lTeEhlWENmbzNlaC1qZlZPVWloVTVlT1hacDdqYm55ZGtiS01hbVZyaUVOSDBSLU95WlpSZ0o1VFc4aWdSalhvakcwVDRJRGZNMy0tNnhuTVBDZmxSQ19WY0M4cjIyTnZscVQxbmQ4LVFB?oc=5",
+   "source": "BW Businessworld",
+   "published": "2026-12-05T22:59:09Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Basket Weave Fabrics Market in France: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQY0Y1Q0xHdFpkZS1XZ1BBMVYxWFBDRmJqeTB6UTZYSWpxVmJMbTdEYnpIWlFibE5PWk1PMnFDSGhOSkdpQXBhUzhtSDV4eERYcFdaeTZyemtuR2NIbkVpWWFBV2lxU1hQZF84WmlOcElLeUp6M0hmeEN3WFRCRHRvMDZYbE9uRldscWpNM2JzTFluaUx1OTZKdTdSajFSa3FydjdTMXFhWmtUcXRl?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-05T22:48:06Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Atmos and ASICS Sports Style have jointly developed the “GEL-TOKYO” sneaker, named after “Tokyo.”",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0bG5CTTdlbnBtV0FlUElnN1JCb0lNdldveUR5TE95ekhiVzdqeWZ3NF9lOWV0OEMwZ2VtMDNkRXV3aXVWcTNmQkpydVVPTjJGdDVj?oc=5",
+   "source": "HOUYHNHNM（フイナム）",
+   "published": "2026-12-05T22:24:03Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Will Earnings Beat Change Leidos Holdings Stock Narrative",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMGRMS3NPbVRjeVZUZUd3dTQzaWVWU2VpTFo0cURMVzZxVzJjTDNaS0ZXN3ZtRWVmU3FpRnhTdHdiWFl6NnlTdTl6UzBBODFtelQ2LVV1YVJZVjhXRlJSSVVUN0JKT2VIZTFlRkVUb3hORl9TazJyWnN3b3BGQmJTaGlyTWRUaFlpUkgtRmFvM2tQMTRQM2pwNG9rZmJCTzBnZWhOa0pKa0xTZGZnVGNrSkFzQXJBdjY4TTlpZHVqTzFGNzNTX2ZkNjVJNl9NT1E5b1pnUFhHVdIB3AFBVV95cUxQcU5Sc3RQelJxU0pILXczbHBtT1J3cXp3ZklPOF9tVmNVTXQyWGVYcXpsLUNDXzhnMmVxNkxPTlJ4djNWZnhCWVQ4ejhTVlJzck5rMVFwZDRXenYzRU1OSGRNa2kzTUF5YjFhVDVQLS1kNm5na1piSmsxYVY1YVF0OFNmU3EybzVSdVB6YU5CWUFQcWFNU1ZTNEx0QmYxSlc0c2RNWFg4MzFrU0hlcXQwM3hxVkg0a3V5eVpGVW5ocTBTelY4YlBaU0hVLXU1MlZSUjRub0w1cUhYZTRR?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-05T22:10:24Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike Zoom Vomero 5 Arrives in Wheat Gold Suede",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41V09ZLVdiWFZPQjA0djNuOVNBTS1SakJ2b3BfQWExVmpwcldUWTI2cFF6TUdNVHJRX25iQVlqX2dIRHp0bHFxYWhuQVNjbUdiVllrMnJNWTE0anRDLTVaZVliUmFRNTE4Um5ySTVXTzQtS1FRT3c?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T22:02:03Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "New Balance 1890A Cow Print Arrives for Holiday 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5yUlBVUVk2WEcxS09DTUZiNnA0UDladk84VXpPUnAxMUxSY0NCaFpySklyZG9nck5kRThCZk1leVY1NE9BeTkwMjRwc0ZsbF9mcFdGOTRZVHdrS0w4Wnc3VGNqUENHOVVZczFIVmpJTl9Wdk9uaWkyd09ZcWo?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T22:01:57Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "atmos Reveals adidas EVO SL \"G-SNK\" Glow Pack",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NVE5TLVpwc3dMdlgtMy1ZTG5pUEg1NjZsbzJyaHp6cmVpMm5pQ3JaazV0enlGYW41R2FpaUdJczFBRWcyMnVyeXh1dFVZeTRvN2Q5QmRvb0tKLWd4Q0ROS0VlbGZ0bFZa?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T22:01:56Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Size? Teases Checkered New Balance 204L Collab for August 21",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGVVZVVIRnBBdC1DT1VaOGEzWXp5cllpQi0xYlJkenFoX3lfUG1yREoxY1pfb2luUkJ5QjNwWlBEZjN3aXVzMks2eEFyZzFqWVAteW1oNDA4ODNMOHZkbC1ybU9GX0JsZUhnWVJpTDhpRHBGUl9PZ1pXU19aRVg0ZGNnbw?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T22:01:22Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "UP THERE x ASICS Gel-Kayano 20 Releases August 20",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOemFpSVJkT1R4bDhseFNTaHJQaTUzYVhzaTdJUkFvMVJtWDkzVGp5RzF6VDBLU0FZR1NEZWQtc2NpcmhtSGVFTFlQcjV6QmxBVVBpUXdDdWRNNzJVZjdTaXFVN0Zid215UUZYVlZaY1lLOTQ4Vm5VWVJ4cWNYdzRkYUVQRm4?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T22:01:19Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "UP THERE x ASICS GEL-KAYANO 20 Safety Yellow Arrives August 20",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80T1pqN2xCXzdHLXpKRmtuTmtjbTY4MGlRekFvSk81TWdBZGVGTGhQVnF0RVBhTE1oWUVxbUE2S1FxRktlNE55Y0ozRkdmRnF5RDRJTC14X3lIbkZLeEU1MTFFZnNNS29SVXY0OTN4cG1fUlNmOG5fcXk0N3VyLTA?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T22:01:18Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Cut in half: Nike Pegasus 42 GTX Review (2026)",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sYm9mZ0gzS2JRX3QwTXNjX0FIckdjWHVOQTduZHh5RFJudWlBYmFta3cyUnduWGYwb2pGbkdyTFM5QzVTcnlONXZJUHpMQ3VOMEVB?oc=5",
+   "source": "RunRepeat",
+   "published": "2026-12-05T21:59:46Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Hartcopy x adidas Hyperboost Run Polka Dot Set for Public Release",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1BNHlCUzUydUVLNjJ4bU9qQWJCcFhYc0VNY1k1eWhRVENZLU9IYWV6QnA4ZWZaVGJDMERDVVVzRHJYNEFxSVFKTVhORTNHaVpOSzN2Z2FfWm5PZnlxRGxZUlZXcU1MaUcyeTk1Tlh6anJzTTA2ZGR2X3MzbEE?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T21:57:58Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Lightweight Kids Hiking Shoes Market Forecast to 2035, Driven by Family Outdoor Participation and Premiumization",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLS1tVVcwbU1xclNlNEVJTjF2Mkl4Q2JnbTJFcGVsSGFUeFR0R3EyM1RNNUJnZHBwTm1kUFZKSktDSEJYc0I4U0VoWS1kV09IbldTbWN4WS1JcVhZZUpMejQ3WlR5R1BqQ3praF92MG0yOFljWE95OXF3c0N4cTB2VG8tZ0F2dUVvUXBYMmRHN3FFY0wyN3BxRzRZTmxRTHhTWUR4ZU1XVnNxS09SNDVWYkEzSkFYQmdQZld4ZTdHXzdwRVIybEM0Z05aU0p5SEJPQWtLRy1TOGc?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-05T21:41:05Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Kyle Wilson's Getting His Own Swaggy Skate-Engineered Air Maxes",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UWTdoQW5XYTRwSThNWjlSX0xQZU9NVVpuNUU0dk9sTmFxUW04R3ZKLUZqV3pXa3dTd3BQYXJNVHBQcHF5SVVYQ000Q2ZqQ0RhYm5LV1VtYk9mNndNVmZ4Yk9RZXVfWTg0bjViQWt3RWxGaklzbm5MaG42UQ?oc=5",
+   "source": "Highsnobiety",
+   "published": "2026-12-05T21:14:08Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Men Fleece Hoodie Market in Spain: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObmZKenJRZHp5NnFZSVJiOXZ3SV90ay1YbnlLakpMeHpXQ3NvS0ZJRlFlOTQ2cTJfYzdfVS1YR3JyR2F1S3Jwa0p4U2ZKWUJuSjZTMzYxSl9zMUw1Smk5VnUwVm9iemdYb21vT0UyZ0tPNkU4d3YzZ2I1NkM5amhUa1N2VUkyVmhNWEFiMm1Ga0Jna01FYU5acHVEb25GbjhIMmxrQ0RMeVNJckRWVEg5Tw?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-05T21:03:29Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "The New Balance 2010 Toys With A Tweed Foundation",
+   "url": "https://sneakernews.com/2026/12/05/new-balance-2010-tweed-release-date/",
+   "source": "Sneaker News",
+   "published": "2026-12-05T21:00:51Z",
+   "tag": "newbalance",
+   "tags": [
+    "newbalance"
+   ],
+   "stype": "media",
+   "via": "sneakernews",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Adidas’s ‘Breathable and Grippy’ Terrex Hiking Shoes Are Nearly 50% Off",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3hHSGp2VDN5VEg4alZXNlY2Z0NaaUJGYlFFRmtVWGpVSlR5ZllId290eTZYTEFPanJ2THR4T0VGQkduU3dIS1NZTUpiNThzUnAwWmZlUVp3SjdlXzUyeHdyMEhpNWl6OHFCZlh1Slh3d0dzekRLZHZsY3MyRmQ4RE8xMEdYZTl2N3I2cXBQaGJFRTdjdGhxX3pLMA?oc=5",
+   "source": "Men's Journal",
+   "published": "2026-12-05T20:15:00Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike’s Chanel-Coded Air Jordans Are Absurdly Chic",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mMDBBWlNfN09wMjdvWmtMYTZ1anBLOFQ1VVpESEdJcmh4aFlLWXlLNUN4WGp0TmVzNkhMUHdUbWMzUTRpUUxOY2JscEhOLXlrcmNGb0xFM2l4S3o4MTFoOXgzSHZPWDg?oc=5",
+   "source": "Highsnobiety",
+   "published": "2026-12-05T20:14:08Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "2026 Brooks XC West Championships Results: Full Race Results And National Qualifiers",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdmp2UTJscDBXZjN1anlFYnQ2Z2dUUlBHME04MmpSb1pxWTUxdlNJOFNiR2ZhVFBZNkF1SWhZMnQwUkcydHZhTnk2MTlIaVZncW5YZ3ZRSnE1LVUwMUpLV1Y4LWdHWXR4em55eE43TjFiLXRLaGhKNTlacTRaUEw0NnNYZVh3Nldldm1xTnhub2hycXM?oc=5",
+   "source": "FloTrack",
+   "published": "2026-12-05T19:45:00Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Cyber Monday Deals At Complex: Sneakers And Streetwear",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNy1PVmM4emhiM2xwbHdGWmpPd0g0YmQxN3pzQzVMMThBQnJmTzJIVWFSc29BbTIyRC1IWFJRRFZweHo3dm1UY3NDaWhQNmxkd3p5a1JiV2JTLUwydnZ6YmZRUVBvLXdUSlMwLTlIVWlxUUZqa0Vma2tSWHZVQzk5b3lrYmtHemhhWnlfODVjNFlVZVhvREpj?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-05T19:40:30Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Dear Nike Stock Fans, Mark Your Calendars for December 17",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMWhjTGs5dnY1YVZKc0hBQ1k2alFWTV9NY3A1emhNanZoemp6STRKMWRzUEhaOUpTM2FUS2J1TTh1VXB3engtY2JkZmkzdDZ1bzlnUlRObHZZcVV6MkF2QXpFQXhiMEdWTXFnWThUaUtXaTdfY1gzSy1JM1YzNlVXUy14dlpTdG5sRzI5OFhzbGtPaFVuOHZwNUljYWQxNmRqd3c?oc=5",
+   "source": "Barchart.com",
+   "published": "2026-12-05T19:30:02Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "2027 Western States 100 Top Entrants: Top Returnees, Golden Ticket Winners, Lucky Lotto Selections",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91X0w1STlVTnpRQk5PRjQ2aS1nZW4temY3MW1BWWZKODdiTGZ0dGJ6VWRLZG1MQTROSURoS2hQZkRqamhKRFJ2Smt5LXhHelFyZDhSR0ktOHU0MFhtOGpYbUhJODlLc3lWLURTNQ?oc=5",
+   "source": "iRunFar",
+   "published": "2026-12-05T19:29:24Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike Releases Mummy Safari Air Max 90",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNY2ZaQ1pVUzN4WF90U2ZRVHlTbURXeHR2OTlMak1GNUlFaGZPV3NZQjhNNlQ3TmUxSE9aTWpZdnRHZk1TT1NqQjBldUViQ21ZY0VUVGxEaFliSFdYSElzOWptQks0Z0pGZFN4ZWlzNXhZM2hzVzlDZjlleFJpak9wd191X00zdw?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-05T19:18:00Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "IMiD Holding Therapy Decision Hinges on CAR T Product and Patient Risk Profile",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM2NzRXItaVdGbUVxdWJEWDBXamlINGJxcW91LUFqYzVuZk5SUFlVUTFrOVlJR2JWbEExdmw2SUlXTnJJby1YZzA1ZzBoNnhGcW02UzZvbDJmeEw4ZzJUaWtBd1ptN1Y5NElzX2tvRjhaU21jT1hPU3FCNzd0ZWgtb21peDNBQm02NWlTeXJRT3d4ZHdlT3BKVzFfZi1vNTE5dGJhOGRFNmpoc2pCWDhWYWZVUQ?oc=5",
+   "source": "CancerNetwork",
+   "published": "2026-12-05T19:05:08Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "The Air Jordan 1 Element Low Goes Low-Key In “Dark Obsidian”",
+   "url": "https://sneakernews.com/2026/12/05/air-jordan-1-element-low-dark-obsidian-fv4227-401/",
+   "source": "Sneaker News",
+   "published": "2026-12-05T19:00:59Z",
+   "tag": "nike",
+   "tags": [
+    "nike"
+   ],
+   "stype": "media",
+   "via": "sneakernews",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "2027 Hardrock 100 Lottery Results: Deepest Fields in Event History",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9COXp0TV9RZ0VHUExCM2tBMGRhWFh0SXhLdnhpMG9oOUEyamhDYUgyaExvNHFuejdQUEhCTjVib0xQM095V2RSMmV6LWowSmc0UU5lS3A2QWxRMVNXRnJXQ09HVkJCMUZQ?oc=5",
+   "source": "iRunFar",
+   "published": "2026-12-05T18:38:15Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "คณะกรรมการจัดงานวิ่งมาราธอนดงไน ครั้งที่ 3 กลุ่มเจื่องต๋วย ปี 2026 ได้เข้าเยี่ยมชมสุสานวีรชนจังหวัดบิ่ญเฟือก",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOUJpQXJTdzY3NHBDLTltMzhialVsdndCNUh3anpxUU1hSUk2dWJYQ21uUEVUcHcwNTkyUE96OXVtR1JyMGhtdWlRcVZFM2NnbjNFRmlXdVBENnFqbmFxeEZrSkpPYlVPLXVkRkthS1YxeEFVdUdYclgzSjItdnFjX0VlWXl4NGtrdmFJVEpfWEQ2Vjl1anRBeElPMW4tZy02ZHpWbnU4WmxxNU9fZmhqQTBfZWRUU1ZlLTViSnF3a05oRmhkUWNUWnd4MlZDWHNpYXc?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T18:36:02Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Asics Women's Novablast 6 \"Faint Green/Coconut\" 1012C008-300",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB2ZjZfcG5CMmNETl9LbmxoWnRFRTQ1bTdLUXVEaVAyUXBUTGllbXgwZFZJSlRQTDRBZmJRM2UyczZTQlBWQ3hla1dvd1lOSWpYOGhPWnprYVU?oc=5",
+   "source": "SNKRDUNK",
+   "published": "2026-12-05T18:33:46Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike Vomero Plus \"Stealth/Purple Dynasty\" IQ0442-001",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LSVR0Mi14cHRxTmNtYUw5NDJEeEpfdEd0cGhjNnhFbzROWjBMN21JZzFaU1FCRk5GUXNRNkxMb2pYdWFaS0ZReVlYV2xySzJKUm56LTJR?oc=5",
+   "source": "SNKRDUNK",
+   "published": "2026-12-05T18:33:45Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Race Day Hustle: RBR Fall XC Week 13, Day 6",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWdxbWljQU9NUWV6WDBMUGxvRUpHOWg5WnhWakM3N095TnpXb1Q4MUFKcVh0MTc1cG1mcU1pek9EWkxPWmVwVFVLM2hjbWlKVVFNYUQyWlNZMW9OUDlPcWc3WkUyejFQaWFPa0dRMzk5WnA5ajdHWnNMUVpxaEY2RXNUUEJJeXlVRE5TUEFUOXN0WW9YeXZz?oc=5",
+   "source": "RunBlogRun",
+   "published": "2026-12-05T18:33:15Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike Air Max 90 ‘Safari Mummy’ IX5026-030 [PHOTOS]",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdzhEUldYblU2dUFfSl84c2xpYzRxVHFKSDA1VzBXRzVnY2VSbXBBMk1sTGpxcXZaOFJWc09KSXhvaG9PYkEyUjh4QWpaUjlKLW9rQzZJbFRoOWJZc2tEQWU0d1B2LXhiX1haVU5FemtpQmI3YzNXR2FlSGU3Z1NjY0ZoMmt5UFpCTGpKWmwtZTB4LXpIX2RrMGJyc2lfalVBdDljaVk0QWNCTEhXTEE?oc=5",
+   "source": "WWD",
+   "published": "2026-12-05T18:32:50Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Thousands of racegoers headed to Aintree Racecourse today (December 5) for a festive afternoon of entertainment on and off the track 🐎 Here are a couple of racegoers that went all out with their outfits 🤩",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLTcxOHhXYWRCVVY2a3g3Wk80YjE2LUxfWklzdnJfcHhKbzRLNGhOSkVGTF9TaWFEa1llaHNTT2JZRVBqTUZDdUstZllwMUNDM0FsLTFGdzBNeHhfVWRudGp1eEI1VW9UaW5OQ3pVMDMzOUpEYUlDSHdtaHBxbi1XMGt6VDhkMWdlZ2pzMjJwVXNhbV9tNGFIOFJWcW9nd2N6SVNZR29jWG9VdzJsOTEtVTVrbG9xYmFJUS1ZQ1VsOVJraUZxLTY2S2d6OUFGTGJEcVRLSmhjY0lyWGthRUdFWA?oc=5",
+   "source": "Facebook",
+   "published": "2026-12-05T18:00:56Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "New Balance 991v1 Lost Proto Costs About $550 for 1 Prototype That Waited 25 Years",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNnBNeTZHdXBOZFRoTHRLRUY3Z1BDd2dVM2ZVRWd6d1NHWGx5c1lJYWRZdFZ2elRIZVlyM3VZQ0ZGNE9fNnF3RHoxNVFqbGxOTVdtY01nczBSR0EtYkgzVlduVzBtaDRDZlFxM0R5SEZCSjRsckhMd2pJVlhKdWl5am12Qk5OdGdpWk5WTXE0a3JGNHdEd0ExZ1BUbHNvZFZ2NEdPQVFwUE9neFhpQ1Y3WDJJWQ?oc=5",
+   "source": "stupidDOPE",
+   "published": "2026-12-05T17:54:56Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Broadcom vs. Marvell Technology: Which Is the Better Custom ASIC Stock to Own for the Next 5 Years?",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSkZuYVFQMkp6QjNRTWFwSHBpNzE2UVZ0MkJIN04zZWpOWXZnVWV4VTRkeWxVZ2pLNUhWcjFFSlVUbE1IazFXZFRNNFVESXFvekVpbE13MjRzTUhxdXc2OW5MQXpmWXA0UHk5QzA0MmROTUtURkk3TlVaTXRTZWZ6aUIycFZSMmhZRkhTQmFERHUyU2NraDROcVJVbUZtQlpkU2x1d0NkTzFMUGNSd2hCeUExcjdQOHBKVGdCX1FUQy1oZDZaVGstVkR1a3NCdWp4cllCNlJLbElGREZyQTR2T3pHNUpZbGpuNDlOaXZkSDAyVFptWTdreF9pajB5RTZvX3NWUVN6dmdIdlVEajdIRg?oc=5",
+   "source": "The Globe and Mail",
+   "published": "2026-12-05T17:36:00Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "AAPE Takes Its Camo to the Slopes With First-Ever FW26 UNION Ski Collection",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQnRsMWQ4S25yQ0N1bUx2X0lUYk1scFJlcTRBbUVjZ2pNSHRHVU85TUJTeERzcEY0OUxCOE9ZLUxCYW9ENWtNcmNadHBfdHNfWVp6Vklxbm9xZFZLWENaa2UyTTVYVVAyYzJ3UU5GWkZBazJsTWZsTmNCaFo2WTFJREhsNXZObWFTRV9ndWRrbVBHc1IydVQ0VWNjZEg5WjlvMDJUNWtNaEI3QWM?oc=5",
+   "source": "stupidDOPE",
+   "published": "2026-12-05T17:33:38Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "361 Mega3 Pro | Video Review",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JcjdRYk5PSFViaGFqNGh2QW1TVk9KcnJQTHJIQ0N5RnVBZTRkajl0eUNYSk9CXzY5MjdSNGJSRWtHdmtfSU4wT2syT3pXRGhFcGZvV1RnVDU5NWFnd2pJRXNrWl9fbnl3dDk1Z3FtOA?oc=5",
+   "source": "Believe in the Run",
+   "published": "2026-12-05T17:10:32Z",
+   "tag": "altra",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "The New Balance 1890 Keeps It Cool In “Slate Grey”",
+   "url": "https://sneakernews.com/2026/12/05/new-balance-1890-slate-grey-altitude-u18906s4/",
+   "source": "Sneaker News",
+   "published": "2026-12-05T17:00:01Z",
+   "tag": "newbalance",
+   "tags": [
+    "newbalance"
+   ],
+   "stype": "media",
+   "via": "sneakernews",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike Ja 4 \"Wheat\" Turns the Work Boot Into a Basketball Shoe on December 8",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQVZydFZyN3BjU1hXb01kbU1TS1JSY0R6NHk2TGZNUWVmWm84cHEyYmE0SUlRZTZJZ2U1amhzZmg2Ym9weU15U0VxOGJWbGV1bjI3dHRudUxsV2VxOHlmeGVBLW1UXzRCR0I2Z3pWQ2xZY01yOEZ2ZlE2NWw0VzRIdFM2WWoxYm11RS12S0l0b2tkQ0RJeVFOUER6OW1DMlYwNktQZEZ0TQ?oc=5",
+   "source": "stupidDOPE",
+   "published": "2026-12-05T16:54:54Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Michael Jordan’s Original Air Jordan 7 Is Coming Back for the First Time in More Than a Decade",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanAzc0ZnTkp4WF9HUi1LSEd1YjRQR0M0NjllVHhhNTdEdnlPNml6RmN1d3pNeXJYdjdHOG5yNmVVajJoV0IxeVRYbV9YaFRmemsxWHBzYWY2QTEzNFNFSjROWGVpcnJPclZ3eU0yRDZfMlNCWnMwZlNXdmJjR09JZUctWjB3b2VSMklTakJoVldfTnVqNU9tOWFOZjBhcW1ZdkE?oc=5",
+   "source": "WWD",
+   "published": "2026-12-05T16:40:37Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike (NYSE:NKE) Customs Dispute Adds Pressure to Its Recovery Strategy",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUktWdjl6dmlodVRDb2ZiSV93REZBT3liUldVNlVvUFpmSDdqUWpxWS1MYk5taThIa1BYZ3VQUHhDTnFRSjJQcEZEOW1IQXV1d0dSczRXLVJaVGFvODRvbG1TZjRxVndWb0NBcDk5VEkwdzZqZ21tdS1iczRsTlUzUVhtdDFCdkhsV2pReVlPVUVtSkZsQW1LTkZVSlJGZHVQNTNZMnZVM20yVkpyQW1NaA?oc=5",
+   "source": "Kalkine Media",
+   "published": "2026-12-05T16:19:00Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "New Balance Kawhi V \"Oxford Blue\" and \"Slate Grey\" Finally Get a Confirmed December 11 Release After 2 Delays",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSEhvNFFuNGZTRHZMeVk2TE9pNUxOZVZZS1YzZlJJcl9GSlBYQzJTdTE3QkFvNlBNYlN1V2RaQmdOSUo5WGpoMnpnZzA1QUQzbzl6bktDU2VINkZyQzVlWTNON3ZyUkhjZTN4bHdkekNod2JGRFA0UmhQM1NyLTdZME9xcVdQaVh2U1NxZjNTVzc1ZFVmV2ppekw2MlFVd3VnR1hOdWhkS0hOQUM5V081RlNlYUltUHl4bEt2bk5oa0RFYXJfYi1NS1V0OVgzeUVVakEw?oc=5",
+   "source": "stupidDOPE",
+   "published": "2026-12-05T15:54:44Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "รวมงานวิ่งเดือนธันวาคม 2562 รีบสมัคร รีบฟิตให้สตรอง แล้วไปวิ่งกัน ! รูปที่ 10",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtQ0dXbWJwSDJZNklqMGI3bEJaQXZVQm5TbW1YbGNWTTIxS2NocGZnODZqenBIWFMyWHpFMUhCZnlHaktwRllVZktOSklscllINXVzcVA5eXV2NHM?oc=5",
+   "source": "kapook.com",
+   "published": "2026-12-05T15:52:45Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "I Love Running in Graveyards—But Is It Disrespectful?",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR05DLS1zZlRsRWFSTVRySFNPOVFEQWZ4eTBFTDlMcVhhWnJzdlRfdkNXTlZTaS1lSU9JVWd4Wl9aM1JHVlNlQUlEc3pNUTZsUGRGMmZKUUxodzNfVW13ZUx2M0RJM0s0OTE5YTlsVkZJZ3ZFaXl3VU5BOEdwTUdHcUVWdzJwNmFvTlUwREtPMWs?oc=5",
+   "source": "Runner's World",
+   "published": "2026-12-05T15:52:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Cut in half: ASICS Novablast 6 GTX Review (2026)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1idjQwMTlsOEhLVGdxOUtvUDdfNnF3enBHZGZNOXB4bmJFal9Pdk83Q1o4TGdMWVpVWmhmY0I5SGl3R1NGQUJzeXdZbXVnTmtQSUVRUjVB?oc=5",
+   "source": "RunRepeat",
+   "published": "2026-12-05T15:00:18Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Delivery Hero SE (DHER.DE) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xVHRBNy1hSFpfLW50TmhsYzVYU1ptZHlzdXl1NUE0RnpzMWRXVi10cldJT2RncExwQ0tRMEFOcWZxV2VwSVpzRFlfZ0xqeVlaOG4xcHB3?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-05T14:54:54Z",
+   "tag": "puma",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Madhappy x Parachute Madhappy Sleep Is the Brand’s 1st Home Collection",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNU2NrWmRhUndlT3NWZk51YV9UbmNRdHdvOFNpYUl0SE5NWG93S1RqVHpZTV9ndmxjajhuZlB0ZXplZkdOdm1abDU2QXo2WDg5Q2lKQkljMHhBMEE5MU1WSmxqZ0ZwV3Y2b0s5Zk84cEMtbEE4N2dTZExZSHl2bHJkOWpoRl9vdmJrOXptbnR3YkxwYmpiSnItSUVqalh3Ry1HbXpV?oc=5",
+   "source": "stupidDOPE",
+   "published": "2026-12-05T14:54:34Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "ASICS GEL-Nimbus 29 vs. ASICS Novablast 6 | Which One Takes the Cushion Championship?",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4YWZZdWZGb2FsNTdTdnhCWDR5SF95SUxWbm9IdVJCNGJ5U1ZqVzlxMGl5VjlMWU1vblJSeVo4RTA4dkJNZVBqazhUN28tSDVBRmlTbzUyUGVsRjc5SU5IN1l1azl2azFSNnc?oc=5",
+   "source": "RunToTheFinish",
+   "published": "2026-12-05T14:36:09Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "งานวิ่งการกุศล Rajavithi Run For Life, Emergency For All ครั้งที่ 2 ในโอกาสครบรอบ 75 ปี รพ.ราชวิถี",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53R0pHLV8wR3RiMm1Ea1JmbmFNNXh0NVdzOTY4amJUX01PTlFVcE4xSFdhbTFtSVdZU0dNQy1tMUlhUW1NemFTRFNoNA?oc=5",
+   "source": "ช่อง 7",
+   "published": "2026-12-05T14:30:01Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "atmos x adidas Adizero Evo SL \"G-SNK\" Teased in Glow Finish",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONFlBcFVYR3Q1Z29NWGhLMVVwREdEbG96NkhMOE82SGJfZ213VHR5SFpSODdiS1VueHBnM2tydkhZUGNzTklCMnJTbjcyMjQ0Tk1tREx5cEtwVk9EcDhNMnFqWlE2Ul95cjlFTmhRQ0RDa0pocmVoUC1BZ1JxOVVlMzlMZmd4c0lCaFE?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T14:22:27Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Techcom Life ร่วมมือกับ Kids Run และมอบรางวัลสำหรับผู้ที่ทำลายสถิติระยะทาง 42.195 กิโลเมตร",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSnZjeVc1UjVRNmZIZVNSMm5pMktVQVdtNXNwT28yUXlHTDYxNm1pNjhPTXdEUGpjQkN2RkhvVkMzZ1hfVUNDZ3NnazBjem9sbklBRXJCLVpFY0liako3aHQ2QzRRUDM5cHpxOGVkRGFGV1k4VXlPQTI3QTdabFNtLTExaXBmU3l3ejJ1TEpSMlBJZDZiWHk0ZDJSc3JHUQ?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T13:40:05Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "กรุงโซล สั่งลดงานวิ่งมาราธอนกลางเมืองลง 40% หลังประชาชนร้องเรียนเรื่องปิดถนน",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13eTdiQUNHZld3ZENtRkFRODJDMzVSb0dRNVBaR1lHV3U0NkJnajRCRG5ob0tXOWJPTXowNGVtUWk2TWxLYW5XalM5X3BadnlmdllLQnFzRmdqWDJnMUxfT1NUMXRtUQ?oc=5",
+   "source": "ข่าวสด",
+   "published": "2026-12-05T13:35:00Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike Stock Slips Premarket: Retail Calls Nike A 'Sinking Ship' After S&P 100 Exclusion",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbkljZUZ0enV4STNwMTEtOWNEQlBKOEYyallOQV95c1A5RGY3ekwwUDRtOEhVeFFqTGxhNm5mcWR0WmNZOGk5T1djaUxoa1ZKSE1vajdBeXc0WUViMGVPR2owcXp5VzVpaGh5NjNmbHVIdlFjZ2RHOFFxc0VTb2tJeURXX0ZRbFdMb0x2UDRNMTZiSTJfUlZQeWRydWkxUDVqaGF1eE82NU9WTFN2QXMzT1pSOXdGdjhiQ3doLUdXdzdVbExCSmo4bWhQYXpsby1zdjFJdzdGSDlaTGR4WXdaQl9FUGx3QQ?oc=5",
+   "source": "Stocktwits",
+   "published": "2026-12-05T13:03:35Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "นักเรียนร่วมกันอภิปรายหาแนวทางแก้ไขปัญหาสำหรับเทคโนโลยีพลังงานที่กำลังเกิดขึ้นใหม่",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNlhOd3VBYkIxaXRrTy1lcmdKUWFRS3lVTUlRNGFnY2ZBM2d3Q2s1M0xxcVR2YW4yNGFwT2Yyd1k0ZGthaGY2UWJJbzc5R0NlUVFIcWhRWVd5dHVDdHR4SXY0LWVFOEFfNmlWRHlrd2l4OTVDYWcySm9hYzItcC0zalZsbmVxMktjU1Jr?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T12:56:48Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "On Transforms LightSpray Technology from Elite Running Shoes into Scalable Global Business | The Frontline",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB1dDJXZzduYVJfLTFPVVBmcG5VWC1pQUV4amUyVHpIQTBUbmtVRjU2czhMc1FlRExDcjdPOENjdlBCcUxaeWEwOTJRZEVPV3VZUFpF?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-05T12:55:10Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "การแข่งขันครั้งนี้มีจุดมุ่งหมายเพื่อเชื่อมโยงและส่งเสริมแบรนด์ดงไน",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM1JQNkowYjBBY1d2aEtHVS1XSUx4bGc5ZUd0X085OUEzYnlTekJyb2NETmVSN2hmd0ZDcXBEejZ6dmc2Q0s2VF9UUUxKYy1DREgyTm5NeVl0T2drb2lGWVQ2bG1Mazc2NzJMdnNFSUk0SXBtSWNsaTd5OEc5dWJlcDJ4aw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T12:50:01Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Cooper-Standard Holdings Inc. (CPS) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qeGc3NlJHenpkZ051dGlRd0kxeHFwQi1WUy0yaURhWTBscTZvbENLYmEybzd1dlNwMWtRbVpUUGN6VTdDam1PNGRKTUw0Q25j?oc=5",
+   "source": "Yahoo Finance UK",
+   "published": "2026-12-05T12:41:41Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "27 Sneaker Gifts to Expand Their Rubber-Soled Horizons",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tQmJQRUpqYzNOdTlyLXVMZVJWajlYRGNUMFd2dFhSV3dMTEJ6OXdabDA0WENvMnU1Q2pNLUV4T0RXN2x4Q2dUS2sySXpIMVNwN0IxS3Z3?oc=5",
+   "source": "GQ",
+   "published": "2026-12-05T12:00:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "2027 Boston Marathon Jacket Adds Red and Holds at $120",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5Vc1hrSGhPd1lZelU1MkZFOF9iV3N5OFB4X09HRE1NeWU3YU9ZT1lzUGIzVFNlOTh5c1Y4YVhBTFhxX3JYV1ZTcnVaQmV1Z3dCQ3dKUThDaVl1UGUxRTlEZkh4Tnl0bkY2OHBkYnFGcERMZw?oc=5",
+   "source": "Marathon Handbook",
+   "published": "2026-12-05T11:29:27Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "ส่อง 13 รองเท้าวิ่งรุ่นใหม่ปี 2021 ที่สาย running ไม่ควรพลาด รูปที่ 10",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzMG9yRzJRZEhVZHJxajAtZEt2RnZVSkRFUjZyVXVScUd3M3dBUXpaeFRKQzd1NTUxN1gtVXBwNlllS2RYLXZMU2VMZnAyMUhRYWRqbFlXYw?oc=5",
+   "source": "kapook.com",
+   "published": "2026-12-05T11:12:29Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "พิธีเปิดการแข่งขันวิ่งมาราธอนนานาชาติเทคคอมแบงก์ โฮจิมินห์ซิตี้ ครั้งที่ 9: เผยแพร่จิตวิญญาณแห่ง \"ก้าวแรกสู่ล้านก้าว\"",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQWRfNm9ZZlFjREZzVGdOeWdVUU9UZl9SZ1JHMVNyLVJBdUFWbUZ2VGtza2FxbEFhR011ZXhLY2tRaDRZdHdweW1Rb1gzM2N6eUZ5U01jV19rZmR5YlpFU2J5LWo1NkI3cTVyamNBelhfZFZHV0N4b2ljZzBibHpaRkljMlRwVHU5dkh6QTJLX0VhVGo4SUgwb0pOODdGcGctVzBiQy1XVjEySVBsMmxfQ3V3akxqNTJRclFraVNwT01MTjgwT0YtX2l1SmFGQQ?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T10:38:23Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Wang Wenmo Net Worth: $1.8 billion (December 2026)",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iNHdRd2tSTXdab2NDQXRNODFSWUhELTk2NXpYMUw3XzJwMVZPQW1YQ0NkYXlXX3FXc2NIZHBOZ19VOFlfS1hJLXBHZ1g3Y0RGT3htNWE5MW1SMFlB?oc=5",
+   "source": "CEOWORLD magazine",
+   "published": "2026-12-05T10:29:00Z",
+   "tag": "anta",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Jim Davis & family Net Worth: $6.7 billion (December 2026)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GZEZUM20zLWdnWWxNWGZrY2NLUjZlT3NtNktKYkFjWVdNcGJscVhMdnpucERKNUxDSHpncW9aa1VRRlE2bEo1cW5iclkxMUNJM24tdjhKclFBNHFlT3BMUGpBazc?oc=5",
+   "source": "CEOWORLD magazine",
+   "published": "2026-12-05T10:28:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Zhang Congyuan Net Worth: $7.4 billion (December 2026)",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wWV9mRElxTm9haWp2cTIwX1dTT094WE4yZmd3S3lFUWczQWd6WkJTd0I3NnYyempXNWp3YjRnWlI0RzQtUkYydlBNOHd2VGJ2enB4UENMRDBTUWE5YWFncDZ3?oc=5",
+   "source": "CEOWORLD magazine",
+   "published": "2026-12-05T10:28:00Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Comfy Walking Shoes From Hoka, Adidas, New Balance, and More Are Up to 60% Off—Shop the 50 Best Deals From $35",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzdSeEVjT3QwaEg5dWVXekNJa1pCckhadmNQY1FZaXdVZ3lKU2h1cmNITlZWQzJhXzVrT0Jiamh5ZDhzNXNSQ0o3LVRaSEZZMGduNHItd0lMdzdUOS11MGwxV18zM0llaDBnTXRhcE52V3hPdWRnUjFQODQ0VkdrWGxOUlpnUVk?oc=5",
+   "source": "Travel + Leisure",
+   "published": "2026-12-05T10:00:00Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Napped Fabrics Market Forecast to 2035: Demand Accelerates on Athleisure and Home Comfort Trends",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTnRoekZBQ01KaEY2VHI5UzdwUUhBbldYaTBBSlI0R2VOWlFIYnFUTlYxQk1BTUYwWF8yaWhkVEtuLWZZUHpIT1pqdnpKRzIxYzZOQjFlWURTYkNCQUE0LWVYbGJhdXk0UWRvNXdhU09OWnlqQzY2VEJjRUZGNUhTNmk0bkp0MnUyRUYwdkNZYkdoQ0dMR0J3UlpOTS01VjUtQWd1cFpHakZaT2hCNXhnREVOMENtMlg2SDFCUTFzdERUWkU?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-05T09:46:05Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "\"วิซ คาลิฟา\" แรปเปอร์ชื่อดังระดับโลก ใส่รองเท้าแตะวิ่งแบรนด์ไทย \"VING\" รุ่นเดียวกับ \"ณเดชน์\" ที่ใส่วิ่งงาน ATM",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55X2pDTDdpMGVJRVpnRXNvVTB6bkFDM1ZKSHJ1QlJpWlVCdXFjcndsYVdRNmhhRkJOQzR2LVo3Q3BDUmc5Z2RrM3BnZGhNbGp4Vnc0?oc=5",
+   "source": "เดลินิวส์",
+   "published": "2026-12-05T09:46:00Z",
+   "tag": "ving",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "ถ่ายทอดสดการแข่งขันวิ่ง 5 กิโลเมตร | เทคคอมแบงก์ โฮจิมินห์ซิตี้ อินเตอร์เนชั่นแนล มาราธอน ครั้งที่ 9 ปี 2026",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZnlTX0REMHpzckFXYVVOUmxHb1k0aTN0UGRHR1JmTTc5bnlrX0dpVVVJQmpjMlkxcHFtTkJ2ZlFJaXNmN3BpVm1lT0NhTkw1dUlHTzNnelFDNm5MNWFESlQyMExSUTN0bHRwSHdCZ1F4S0ZsV0RQY3lLWlB1TGVfcDJHYkQ1OFVZWG9BcFYyYTNOaGtrUmxmRTd3dDd0UFdEQkJGbnBmc1Y5T1dyMVE?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T09:34:09Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "I ran 40 miles in the Brooks Glycerin Max 3 — it’s an ultra-cushioned dream for easy days, with one big catch",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01Z0dDb3lmdC1jNEhDM29LVWFPWUdkYlVsZ01DN0cyUU1qMGRtVnlrVWNTMDA2by1iVEVyczkzWGNib0VXZW1ndFhVWXplMWlNUEJVVmxILU9CaUw3aFN4TjdSTWFrM0VTVFhnUUxJUjJ4cF9pZ29VRmI0SQ?oc=5",
+   "source": "Tom's Guide",
+   "published": "2026-12-05T09:30:00Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Gadgets of the week: Philips AC3420, Redmi 17 5G and Stuffcool Giga Pro Max",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTzUxZmpuWVgyWmctdzFaMXB3MjctbXM0Rzl6bFg2R0xoQWo4czJoejJlQnZXRk9zdklSV2V6clNneTZRcE1MdWdRbTVCNlZhUmo3cUJDNmNTazE0ZU1iU1lJQ1I0M0k3ZGw0aWhoRUY4ZUFxalFwd2NqOWpmVHNkbHpTX0hUMVpwQ01nMVNwSm1sS1VCQmx3TElRTkxpQXhYa0NGcnJNc3MwVTVOUl9YZHJqN2JoaFhwZnJabk1xNndtdWNsM2JnMFJjVE16QdIBzgFBVV95cUxNTzUxZmpuWVgyWmctdzFaMXB3MjctbXM0Rzl6bFg2R0xoQWo4czJoejJlQnZXRk9zdklSV2V6clNneTZRcE1MdWdRbTVCNlZhUmo3cUJDNmNTazE0ZU1iU1lJQ1I0M0k3ZGw0aWhoRUY4ZUFxalFwd2NqOWpmVHNkbHpTX0hUMVpwQ01nMVNwSm1sS1VCQmx3TElRTkxpQXhYa0NGcnJNc3MwVTVOUl9YZHJqN2JoaFhwZnJabk1xNndtdWNsM2JnMFJjVE16QQ?oc=5",
+   "source": "IndulgExpress",
+   "published": "2026-12-05T09:12:00Z",
+   "tag": "reebok",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Wiz Khalifa แรปเปอร์คนดัง ใส่รองเท้าแตะวิ่งแบรนด์ไทย",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sUFJCd2tHNXNoSkVTMFFPNWc2YkJ1Y0dxald1V08tWkhKSktIVnlXZ2R2TUZkTGtNZUpTQ1JZYjdUS1AyRHdBd1BsOGFyQ2xJeE5RVWktbHZJTVFJSG5jb3NpcWprTENp?oc=5",
+   "source": "Mainstand",
+   "published": "2026-12-05T08:49:23Z",
+   "tag": "ving",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "ปัตตานี เอฟซี ตั้ง โค้ชอ้น รังสรรค์ นั่งกุนซือพาทีมหนีโซนตกชั้นไทยลีก | Khaosod",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OVlA4V0JGTFJkQmJKUFNUbGNubHMzN3JQMTkzVy1TV0pFX2c5RGN4UFRRYzlqcTNNbUkxVkd2b0doLTlJcEJtZEQtcC1NY2xDWWdmaGNn?oc=5",
+   "source": "LINE TODAY",
+   "published": "2026-12-05T08:44:42Z",
+   "tag": "ving",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Rolls-Royce นำกระดาษโบราณที่มีอายุมากกว่า 1,000 ปี มาใช้ตกแต่งภายในรถยนต์หรูของตน",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEZlSmJQQXk2QV85TGhDT2dvWkFyRnhzQjNwZVB1UmR2RnhwOXpXM0JjNUdsT05RRnk3cE12M0otaTVDYUI0YXlxWFhFNEdEbTRHYzB0VWJ6d0VObzhYWTdmdUMxdEdnU2FSZGRXbXc5XzJ6dXFodUNMa2xBTzVjS3hIaDh1M3g5d0Z6Vy1mV1lmV05HVGZ5SlZZXzcxRTg?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-05T08:34:02Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Better Home & Finance Holding Company (BETR) Earnings Date, Reports and Estimates",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10SG1ub3hEbTlFd0oxVllWcUhOcXZCcEZfc3p5NmpRMjRuS2d1TTNKcmMwdkdvRHBEZE9oM3huVnhrcDdhSHQxLWR4RW1EU3VKcC1ocFA3RGRlMjVmVXZN?oc=5",
+   "source": "Traders Union",
+   "published": "2026-12-05T07:46:22Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Can Sachin and Virat get you to buy Indian sports shoes?",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbnJmS1pscnJGcGg4dDU5WXlibVVuZEJIcmxSZGNEMGpTS1FlaDJBdUhfYTFSRklSOTZJd3I3LWstQ0hHR0JWclRuSXNaYXQ4V08yWTNUY1BQbTZqaXRPUnk5Ti1mc2JydkNnc1JGQjBQUVNVOFFvX2pWU0Z6V0VhaDZ5bjczcUdiWWlvYWpaM21sV3hSdnVrTzE1cl80ZWMwRXdPT1dWS0TSAa4BQVVfeXFMTUpvS2Q4STVhN2t3dVROejNCVHI2SFpPa2FHRlo1UkJRVlRMZHhVazlyN0lyeFVZWU90T3VmSGNNclZfYXF0ajFNMmlkVjdCbWtEUnVpcmtTc3pLQkk5cVh6Ymt5M3J5SHpQSjBONkg5T2tOVU11aXNsYkE5bGxQNGt0ancwaU9GV3BvMlhoS2ZtUHFtOGNMR0lwSHNwSk01Z3ZkR1RrNk4zQlo0ZzJR?oc=5",
+   "source": "Firstpost",
+   "published": "2026-12-05T07:30:28Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "These ‘Comfortable’ Sneakers Cause ‘No Pain’ During a Nurse’s 12-Hour Shift — They’re on Sale for $39",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYldBYURNT1l6WVZ4Ul9CSEdzSjM1Z3RwaGhVT2w1T2dFdlNGR2F4M0pQbUFrb0JXLVZZRUZDdDUya01jOS01c2RhenFXQ2V1eGs3QTNQZ19mODdJRjNCdXk4Ynd6RnR0SDZPTGI3bjVuMFRrRWVUcTZuUENKdHlqXzQxMm1VMHI4M01Wa1JJd2E?oc=5",
+   "source": "People.com",
+   "published": "2026-12-05T07:15:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "NIKE (NYSE:NKE) Stock Rating Raised to \"Hold\" at Wall Street Zen",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQUFXR0MtdlBiUWJjSkozdmhTN05CcU1vWG5ub0h0aHdhOGxuZEVIS3dKVGFibE5Sam44MVdzaTBsUm9qSGFzSXFLellxQWVJWGh1RHZZWWpzNlZXM05FZ3Faa3BVNlhiQ2d3N1ViYTRjZ2VTZ29rMS1LUFRXS1JGUTlyNzREWUUyRzYwNGNsUl9yUFVIc0tiUmNROUMtZTBPcmRZY2xiSDd0UzdvUnhJRXh2MHBwN0V0RkNacGNfWQ?oc=5",
+   "source": "MarketBeat",
+   "published": "2026-12-05T06:51:39Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Brooks Nader Talks Christie Brinkley, Her Sisters' Style and Shoes",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWZoNi1LeGVUMHBKNy0zQmhFUl81TExCZ19iZng2TUhUbHQxcVd1bHhNOGh4MlROZlF3SGwxRW1GbFdIcVU1aHU5SV9UN0pYLWFJR2VURDBVS2NnRnIzUG8tX0oxdkdYeWotdS1UYWdzS0FxVGw2VXllTUc0SWpDMHJQTllqNmU4dlJldFVLUEhOM1VMblZRbjI1dzVUaWNmelE?oc=5",
+   "source": "WWD",
+   "published": "2026-12-05T06:05:15Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "John Lewis Drops Something Different This Christmas",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLXpKa0Z6dlR0d29vOW9GTUZzM2psYmg0MkxHUzZSbkNweDEtVG92WTZZOWRUT3hrX0p6T2cxdmRoaUpZWlFIWmFJNnJtczJhU1I3czlvQmduZkZfYW5lQWpiU1EzZHM4NHNTZ1h5ZTFES09qdGxfeVJtQ2pfV1JRSmNxWUliRGltWk1McTgwT0FISm94OWtN?oc=5",
+   "source": "Loaded Magazine",
+   "published": "2026-12-05T06:04:47Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "\"Ekiden\"—a format designed to share the joy of running with friends. A comprehensive report on the much-talked-about \"ALTRA EKIDEN\" from a Rom Management perspective! | news | HOUYHNHNM (Huinam)",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SNEhUZGs5N21UVGlBQ1VLVWstZVN4WWlIUjRVaHNheHZYb2dSZzZCS2pUNV9YTWhSMk9IdVZGamJxV3VlLVFDWkNKX09VbUNJcjQ4?oc=5",
+   "source": "HOUYHNHNM（フイナム）",
+   "published": "2026-12-05T06:01:18Z",
+   "tag": "altra",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "กรุงโซลเอาจริง สั่งลดงานวิ่งมาราธอนกลางเมือง หลังประชาชนร้องเรียนกว่า 1,700 ครั้ง",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hTkhKdUZDT0dTc3A3MlMtNFdkbTBSMTdSckVJSThETUh2SHo1ZHIzOTktUkdsUTZ1Q2tmU3Vlcm1RekxCbS1lUDdUV3U5NTdO?oc=5",
+   "source": "Thaiger",
+   "published": "2026-12-05T06:00:00Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Mizuno Hyperwarp 96: 96-gram marathon racer debuts as world's lightest trainer",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE51SUhCZk9JMHRYMnB0RUkydmw1RDAzUmpiMG44LWdJbFlUUXZsZjBsOVBISUlIOUZ4elhOWEd0Tm1YVWM1dWFJQ0xPa1lsMUE?oc=5",
+   "source": "懂球帝",
+   "published": "2026-12-05T05:49:00Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "NYT Connections Sports Edition #803 Hints and Answers for December 5, 2026",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaTE5bHNYMXFZdmtTX1JOX19HNk9aYnN0ZlFTc0hBNzlUZmhuVGJCZWZEY0REWE1YZW1ONjlFN2VHUHRWdHM1WDliNVFhM3dPS2RKelZFemhxdkRodUtzR0phRGJDX2t3bVY3WVVqTE1GM21hd2lacExzeWc4VUdpeHN4ZHltMjFTWFdjUg?oc=5",
+   "source": "Technobezz",
+   "published": "2026-12-05T05:14:32Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Adidas Adizero EVO SL 2: More return and the same price",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd3JEcVlKdC1ra1BmOVpkRmI5OUlwZ3FrRjhIUGZOM3hNai1FbTFOZDB4ZldMSVgxSEt3S0tiZjRNMjNxSFY5dzcwZmt5T2lOR0gwT29URi1lM1RTWWozZ20xdEtId29sWUFtOVVtMkdrUzBHcTV3UjY0YmxucExMQTg0dng3NGtyOXVHaTFpRQ?oc=5",
+   "source": "Triatlón Noticias",
+   "published": "2026-12-05T05:07:43Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Nike x Carhartt WIP คืนชีพ Air Max Goadome ทรงข้อต่ำขายไทย 20 พฤศจิกายนนี้",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KY1lQa1h2VEduZF9hUzZ6R0pqMHJNSjJ1cjJGTkdvRWg2dnpzZXBtb2lPQWR6QUxMV0diRzNMWDRRN1YwaXJWVVhVejBScldneEF6N0paX0k5bHQ5Um9uRVh4RXA0UlVCV1p3ZV9wSGlhSGJvSlBIMdIBfkFVX3lxTFBGTW5OcjJxMDRtd0hGTm1tTmowcmRCanAzNGd2ZnVfcElPQjhhS0h1M1dvU2ZaczY1SVlYRGVWeEYxLXJhSVFOREVCakh1RjNydlJOTmQweVRQZjBTbHpHYzM0dVlyV1N3RTEyWlRGMDZxQ2VDNlEzX0JpanBTdw?oc=5",
+   "source": "snkr today",
+   "published": "2026-12-05T04:57:54Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
   {
    "title": "How to wear brown sneakers with jeans, dresses, and more outfits",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTTh2eVY1TlRhcnJnaG1GTFp3SU9PQm92Zkpjd2dpM2Rka00tZkJfOWxQMVBtZmx6VjZIS1R3TkNRLUJqUWYyUEdvZ1lsS1ppZ3M4TjhhTG42aUNvMWVWRUFyQW1SYWl4THhiYzROQnlrQThMYUNKQzRyNlZKOGJkYzRBUHVIRHJzWkNSMTVEVWJhalk?oc=5",
@@ -42,6 +803,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Strength training gains popularity across generations: Women are 26% more likely than men to take it up",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZDludUx3Q1pfSVhHdGMxdkNfekM0NlZlU052LTRnblJTaFBuWVpXVy1OZ3ZGeS1Yclp6MWN3NVJSekNpMk1BVTROVC1ZTmpub3hUS0Fqc1d3bXo4MVJvYTVoRUpuRXF2cjQtTUJhSHNURmlNVDY4Z3hBMEJhMXhINU1WcnJRYmRuMmR2aW1YRUs4dFduUEYzdEUyWU1LdDJ4S2VyWWF5SHBMTE1sM1hkRU1TaktvQ2RCenVj0gHAAUFVX3lxTFBNY1VSQnNIYjhfUlFMNnEzYkR3c3o5Y3UtNEotLVEwNmZOcklyUl91N3JDMUdkWVIzYkZiQl9sOFd5bDRnYkVMTUwyU2VxZ21OWXBwa2JjLTZxWUJIRjhQSTFSSDVsMHdmQTRrUktPZnN0bzJEWkp3cTludWFOZW1ZUVlDMnpWemJUc01PYmJOSjg3bW9uUFNMRWJRWU1CdVg3UGdzc0xRdzE3WEF5XzFkVWhfQkpUTkhsUFNPYnRIWg?oc=5",
+   "source": "Bhaskar English",
+   "published": "2026-12-05T02:30:00Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
    "title": "签约特步的张水华角逐李宁主场，深圳马拉松挑战国家队名将夏雨雨",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRzNvQnFBZTZTNmNlb2dWZ3dzTHZ3amMwNHUzeG5RTkdFWHF2dzNkbUxUWmRlOTlSN3ZlR1ljSUZQdGt4OHU1LTBpZHA1SlJNRXRQQUU0UkNzalJtVGszWElPdXdDUnhIa2FFUzlOMHNvY3pEYjB5ODVHVUwzRWpzVUk3Q0xoVTJ2d0pFZWk4WnpDa1VTRDNxakdRTkltU2w4YUZFVzQzSUJZT0k?oc=5",
    "source": "新浪网",
@@ -58,12 +827,44 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Zeta Global Holdings Corp. (ZETA) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vRk8zakRmaUJNbW9NanFkOHhrSmxlT3FhV1hvMmNIMl9FTGZJX3dNZm5UR1A2TkJLTXhHX3R6Vks0c2MtQWNMNmJpWUlJUTJkclE?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-05T01:33:22Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Concepts x New Balance 204L Pied Dresses a Slim Runner in Houndstooth Suiting",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNUdKRkYxMFNuSUYyaHF2OUJYamJqdmdRUFhGTVVwNjJWQnA1V2traV9rUm9GRDV0NTNhcVJWSldWcHF0TkQ3T2JWbUFySFdaVXlJbkwxVUtxOUlqaHA0ZERQb3ZNYVBlVzN1aklaWG5HekFFM2ZpU19NZkRabkhZMVFNQy04UkFka3c0SGxQekdxZldFbGJyZHBoZHR2NW5oMks0eW1yUkVRN0t2LUE?oc=5",
    "source": "stupidDOPE",
    "published": "2026-12-05T01:18:45Z",
    "tag": "newbalance",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Nike Inc (Derivatives) USD (NKE-USD) Latest Stock News & Headlines - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqTGNCSUpmYU1kNnZWSjJ2SnFCX1k3NXdrTmJpNDVrYVRvV2VUdEc5RlZaOTNUUHh1S3pLeERCZ1A3NGVOaUI3elRaUkxuOXNkaE9GVGZXbmp4X0hx?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-05T00:29:51Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "PUMA Builds a HYROX Shoe From Scratch, Not a Marathon Racer",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUjBveE02a0hERDJWTkRrWmNPa2VuXzhQNkV4cTc2X3lfbENHWDNDdTZpcS1qN2N4WVpmRHo1YTgwNjktX1JJZF9vMzZBZkxkZFRqRENPLTF6MnhybUh3VlRnTWdic1NzUm5aUC1NMGYyeEtJOVdQazhvYS1Mb0prcEdtU21rTkNjRVE?oc=5",
+   "source": "KicksUnderCost",
+   "published": "2026-12-05T00:17:29Z",
+   "tag": "puma",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "LexinFintech Holdings Stock Jumps After Q3 2026 Earnings",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbzFrVVpDTlB0TmRNVkJidG9VamNxMElUNmY1TjdHWXZlV3lwS1YxbGxVSFBqOWdfb2tBZ1k4NnNNak1OQVNxSVI4Q1p3V2hrZi1aSEN1Zm5vak1xTWt0cUV5dnRVRGFFQkpsa0xLeFZWX2R5MV9mWTR1U0N0VUthTkhZUHQ0R1VQSzhwby1FWdIBjwFBVV95cUxNbzFrVVpDTlB0TmRNVkJidG9VamNxMElUNmY1TjdHWXZlV3lwS1YxbGxVSFBqOWdfb2tBZ1k4NnNNak1OQVNxSVI4Q1p3V2hrZi1aSEN1Zm5vak1xTWt0cUV5dnRVRGFFQkpsa0xLeFZWX2R5MV9mWTR1U0N0VUthTkhZUHQ0R1VQSzhwby1FWQ?oc=5",
+   "source": "AlphaStreet",
+   "published": "2026-12-04T23:50:23Z",
+   "tag": "on",
+   "added": "2026-12-06"
   },
   {
    "title": "How Genesco’s 4.0 Journeys Store Concept Continues to Fuel the Business",
@@ -90,6 +891,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Qfin Holdings, Inc. (QFIN) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lOUpDdWt4clJRbzR1M3hPT0I2MDlWaGx6YzJfNU4tenBNNEI2Qlk0bi1sTnpMYWNna29pNmNLbUhfZno5am5qRkhPYlRTaWRHNWc?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-04T23:16:59Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "NKE Stock: Morgan Stanley Flags ‘Elevated’ Valuation, More Earnings Risk",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZHREYnQ0Qms1eUFxS3A4VzZsUUUtYnBaNVZpa3hic1VPN2ppeGRCd0kxQkJxZGI4d0ZmSnV5TDF6ZkpVejZGdFFnWVhEbUV1VDBlRVEyM3VLeUlTRXdNUHMxdUx2aGVsM2s1UFIyWGUxNVJCdDdCUHpicGlNRk9Kcm91VWgxQm4wU0xXRTlvVm5JNUdrN293NklsT3ExUmpKa1JEZ2REZnVCSndaMUE5UjF0c2FvUGhDLTBmYWFveFZtN3VYMTVGY21xU1ZTRTVtZVN5V3ZoT1Fyc2V3b00wWHhR?oc=5",
    "source": "Stocktwits",
@@ -106,6 +915,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Fubon Financial Holding Co., Ltd. 2026 Q3 - Results - Earnings Call Presentation",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQVnlOb2VpMjNGQjNmMjRIZkF3cFVodzBCSERfY1AwcFRfTnJjRGJ2bzN4TUx3Tmd3Y1lZMzdtZWVUQ1NCWTNQaHJKM1RSNGI3ZlloODBXMGhWc0dGRk1vME1kVDhKLWFpcnIxMUR0cjRFZ1NiTnN3bVI5d21kQTVwRE5QU0xCa0MzelhfWEJnamM1SnE4emIyaGQ1VmZwSGZpUG9ia29CdWREV2w5dE1rblhtazZPV09oeTVLMFNoT0NueUJ3WVN6VExoakQtRzMwYVpUZkp3?oc=5",
+   "source": "Seeking Alpha",
+   "published": "2026-12-04T23:04:23Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "The Air Jordan 1 Low Remembers A Rare 2000s Release",
    "url": "https://sneakernews.com/2026/12/04/air-jordan-1-low-black-metallic-gold-ja4147-010/",
    "source": "Sneaker News",
@@ -117,6 +934,22 @@
    "stype": "media",
    "via": "sneakernews",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Gabby Thomas on Redefining Women’s Sports, Personal Style, Latest New Balance Collab and More",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTnZ6WTJ4cnFyRUctWjE2Wk9JbGpKUU9qVmtHYjUydnpqUWgyN0RHbUpGT0JwU2xXVGtxNVplZjVyUklLRVhYa1F5VS1pbDdnbzlOLXdBQUliUVEyYlJuNW5aVUJucnlHMVV5VzMyMjRUM0xwcFZQcVVsbzcwQlNVblo4bjhBQUxJZFVlZm1JTjhTcm5tNkQwVkUwNUNLdkNQYkZvMkFhNHpiUmhlSHR3UQ?oc=5",
+   "source": "WWD",
+   "published": "2026-12-04T22:53:13Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "LexinFintech Holdings Q3 2026 Earnings Deep Dive: Key Takeaways",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRWVlVkMtNldHSm5BZEQ0cWRqTHMyTHEtOGFQQm9MNHJ3eUpiUEFUUEstaEtZYmFvc3F3T2RoYjdaSFQxYWY3eTk4cUtYUHVsSUxMU05xWklSbHdMQkVsdFBEbmRES2pybzBpYmk3MG5nSHB0V3lqbkJVWnZXWmI3VWNrMlNTVnhQaExnU2trek9mTFdDcEFv0gGXAUFVX3lxTE9FZWVWQy02V0dKbkFkRDRxZGpMczJMcS04YVBCb0w0cnd5SmJQQVRQSy1oS1liYW9zcXdPZGhiN1pIVDFhZjd5OThxS1hQdWxJTExTTnFaSVJsd0xCRWx0UERuZERLanJvMGliaTcwbmdIcHRXeWpuQlVadldaYjdVY2syU1NWeFBoTGdTa2t6T2ZMV0NwQW8?oc=5",
+   "source": "AlphaStreet",
+   "published": "2026-12-04T22:48:06Z",
+   "tag": "on",
+   "added": "2026-12-06"
   },
   {
    "title": "Jaden Smith thanks his ‘beautiful parents’ after major fashion win",
@@ -133,6 +966,22 @@
    "published": "2026-12-04T22:39:46Z",
    "tag": "on",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Is Nike Inc (NKE) a Bargain After 3.7% Drop? GF Value Says Undervalued",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXlSOXZKaFdlb2drc1FGUDJzQnl4RExnNUY4TnRaYXlDMVZ0cnJFMzY5eUxDM1BhbmJ3R3pYUjUxOGVFTWJEY0lUejRDMHJKNkJIVGJTWEg5UHpiSFhOeXkzNWR3LWo0bFVGeEVRVGF2TS1KbzVGbWFZMDVNRnhldlJWYWpFQ3J3YlhEcllsNk9ORV9ybUNSUGwyMWdqS2Z1MzhSRjJJcw?oc=5",
+   "source": "GuruFocus",
+   "published": "2026-12-04T22:33:22Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Saucony Endorphin Speed 6 | Video Review",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xdm51ZFpaU0hVelVvV19Qb0MzZldfY1hCWHh0Smp2RFJpYTBDTFBoS3VScUNLbUtad2tYZUFWN1Q2UVVtdVpjeWFmU2cydnN5Rk9BZnBIUF9CNERoUXFJWjFiVzg4QmlxWWp5SEljN01waFIxOHMwMEpzWkM4OVk?oc=5",
+   "source": "Believe in the Run",
+   "published": "2026-12-04T22:21:36Z",
+   "tag": "saucony",
+   "added": "2026-12-06"
   },
   {
    "title": "Is Ryerson Holding (RYZ) Too Expensive For Its Current Earnings?",
@@ -236,6 +1085,22 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Affirm Holdings, Inc. (AFRM) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Zajl4cTluY05KM3hmWV9xWV9NSS1WMXVuUEdqRzlhWWJ4SlVtVS0wM0REa3ZpNzU0SXJ0RVdPSk90NDZUMDFpSlpjWEFmc3A0c3c?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-04T21:21:21Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Gloo Holdings, Inc. expected to post a loss of 13 cents a share - Earnings Preview",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMTIzXzNTZkxBOFoxWk9KOVhJUmliTFdjYm5lckhTQ1d5ZkIzT1JIRFZwYXpteFZIUUlUbVZWeTZPMGJwUmJxSERBQ0Fhb3NYcnNiUlRGZ2hNTXU5OHFEeVBKMHBBVGFKc0ZOai03MXYwclVwQmVXN0JXbG8yQzY0OGVuaVRyckx3VkxwYTRpQlQ3U0puVV8yVUdZU3A4QThLNTc2djIyVHlHUkZkVGVJWTdIQkdqQUxWbThUZ2g4WXZZcVdDMUNuZEY1NWpWZGZ4YXQ5Zlh1eGVhUHk1TXMzRjhn?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-04T21:06:06Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Here Are the Wildest Running Shoes Coming in 2027",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVFZfdmRzYVhQYmVMS19aUmZ6cXNKV3hlbk5zdVJwYUY3N1ZVX3NKNHV2U3EwNUs5UU1GdUluTVo5YVdUX09wbURrUGc4RndieFMyZDdRSGRCdE5KWjRxLUFWa3oxWkdsc0Z6dmNtOE4xS01IVTNLa3YyVjUxVXhaZXJrUlhKVHp3ZzNHOTZQN2hiQk5wOUdFOTln?oc=5",
    "source": "Runner's World",
@@ -305,12 +1170,28 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Identifying the 4 Most Disappointing Panthers of the 2026 Season So Far",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTW1uSzRUMUc3RTROQjRna0hHYmhKU3F4Y0VrbmRPY1RJS2FQR1RHb2VoUXFvaFh5ZkFaOWJ4UjlaSU9idko2UnVobk5HYzgwdExmNThiZFlYaFVzdjNyR0xPSUFKTzM2ZnFnVXVDVFFJdTR0U1luNVBRYmlWejdGNDVBVk5ILS1QUnkwZEduV3hvVVhhU1VhU2Fn?oc=5",
+   "source": "Yahoo Sports",
+   "published": "2026-12-04T20:19:22Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Why is everyone so excited about the return of Nike Gyakusou?",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Hdzl5ZVl6dE5PcXliX1lTdlBpWk9Ec21fYVcyVWVWa2IzZ25wbExQMXlGYjh6UkVtcjA2RjJKbnluOFlibWV4dnZhZHpTdUpHdTZHTUQyWUNodEE0QXlEQkFPYmU0VHZ4MEE?oc=5",
    "source": "Believe in the Run",
    "published": "2026-12-04T20:07:15Z",
    "tag": "nike",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Nike increases its marketing investment, yet its sales fall: running and soccer anchor a strategy under pressure from the Jordan brand and the Chinese market",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOOW1sVFpvY0lQQVBOYWMwSGhHZ0lwZjNLMlZzX0NWYzRZZWpzZDdjN3AxR2Y5bEZya0RnRm5saDBoUnN5Rl96MlRxZzNLRW5pTjM3NWxOYktiUERTN2RxeVRRN3lUZUlIaGUwLXgxYVZqNU8xMDVwSlJ3ME8tSlotMFhzcmF4ZHMtaVRtN0Rkd0ZnR1ZZcS11R1RaSm0wN2NPLWU5aThEUlBYenNqcWxsS043eDFicF90cTFuZ0M5MHA5dTYxendSZWtXZDVZUHl0VVM0dnJkQnQ5RWc1alZNc0V0UVFxZGZSWHlnTERmMVhtSGFTRXI1ZHBhNXA4bDlMbmVkN0JyTU54RWNY?oc=5",
+   "source": "Revista Merca2.0",
+   "published": "2026-12-04T20:07:01Z",
+   "tag": "nike",
+   "added": "2026-12-06"
   },
   {
    "title": "Lightweight Kids Running Shoes Market To 2035: Youth Sports and School Demand Fuel Forward Growth - News and Statistics",
@@ -351,6 +1232,22 @@
    "published": "2026-12-04T19:55:00Z",
    "tag": "brooks",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Spotlight on the News: A political farewell interview with U.S. Senator Gary Peters",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPXzVIcWZPR0NQY2RzMUZUNmV3SG5UMGUwdmhCcFJKbzJtSUgwaWlwazhHNnNPSGlOcWN3Q0xtMUtna3NVUnpMb1pzNWh3VHB0eURESkdnYjlZejIycjVSNHhwMW92WTVnbnM2aGpLem05WE96c2ZGUkNXVUctaTQ3bi1PU1pXd0xZMHNtaVBiNVBoZFV4LXFmR0dGbEtrQThBNHlPcUs4Q2VoOFlhWHNQYi1aMjA5V1NvbUtHVGZxY1dnX1g3OFFfb213ak1VM1AyRy1JNFV3?oc=5",
+   "source": "WXYZ Channel 7",
+   "published": "2026-12-04T19:41:46Z",
+   "tag": "reebok",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "The best adidas gifts under $50 to snag right now, according to a fashion editor",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZUQ1YXZpcGJpTHNlTFFNRUJnd25Lc3RsdjhUYlNBd0U2S1N3ZUh1aWM5TWRON1JaWWlDZlVlWWk0ZjhWcF8tWU9oSHlmX1JfVTBvZWtzLXdhdV95dVJVczV1OU9rWUIxeWVHdUY1dXNkbXpiZVhxaGlCZmpPd19rYktuNk43LVNMaG1FRGFvay1tYjdEQWNXUDI3bDlYS1VxVXZDRF9iSF9fMjJValNBdGZMdUY0OHU5N3JZUHVPV3JOenpmY0hXdkVVRnZQeE9jQlMyVkE1U29vMnc?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-04T19:40:20Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
   },
   {
    "title": "RBR Fall XC: Absorb the Work with an Easy Week 13, Day 5 Run",
@@ -521,6 +1418,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Nike Extends Shanghai Marathon Partnership to 2031",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT1VRNXVvU2lVV3E5a0hOSjR0UWJKSWVDQVZ4LUJLLU1nZzZmSlpUdmNUQXpaWG84TUZ5b2l0eGM0SHlpVVBnZERuNzNEbHNGdG9fZzZKTHhfVEZ3MmlNTEItVGV6OEZTMUpMWElVUXA4VExRVUM4QW53ZTJLb2dxQmVTeDBXMnVKbTE5WXc4VDlLb1NyU2ZmV1dWWG1KbE5URU5GR3dB?oc=5",
+   "source": "WWD",
+   "published": "2026-12-04T17:25:13Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Aimé Leon Dore x New Balance 993 Goes Full Horween Leather in 2 Colorways",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWDFWWWJfRE1nU0g3X0Fhb2d5Y3daUThBNHc5N2RFalR5eGhCSFZmbEswODNIejFHQ3VFTW5WLThpY2k4T2pSZGQ2Q1FGM0NackJ1cTFYSVAxV1lsN2JlNUZMc2t2YjI0QWN2dGlzVGF2TDN2ajFzbmx3cmpURGMwOE44MUJmQWxSRmxpQzFXRW9mc05NS0pidV9PWEs5ZEVmNzFUQ1JEeno?oc=5",
    "source": "stupidDOPE",
@@ -601,6 +1506,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Li-Ning ตอกย้ำการมีอยู่ของแบรนด์กีฬาระดับนานาชาติในงานวิ่งมาราธอน Halong Bay Heritage Marathon 2026",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWRBcGU0ZDg5MS16aTBybTFwQVMzbkpPUTllZVU1ZmNWdE5DZW9xTF9Yei1XY3VNTFNpWDg1ZDJvOEJ3MXpkcmlSSkNpcTdUSEJPOHNwV2MwMXJzTGpxcTE4Y2FQZzVwTlBKV1dHVnc1djM4VWpjcGh1NE9iOF9tSFM0S2tfY2tYWGlhZVZWQ1B6UUIxRVBYdE1PdEV5UGpFOVpJTV9HTGRTRG9LMHpkUnh1OHVhWjVNamc?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-04T16:09:06Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
    "title": "การแข่งขันวิ่งมาราธอนนานาชาติโฮจิมินห์ซิตี้: ถนนสายใดบ้างที่จะมีการจำกัดการจราจรในสุดสัปดาห์นี้?",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFQzajU2akllN2pmUkJpQjBMbEYwTnR6MzNkeE5uTGlMQWVCMkEzXzlVbjN1YjJ4a1JUbHNHZy1OaC00MDV4RU0xVVJmYmkyck9aY05Kb2wybDRxWVE5blNONjJyUnRUQW9KaEJzREVZRm1XRG0wd3dzZ1JUb0dqM1dlcjNUT3l3X1lsRHRCLXhidmRkRlpXNmZ1Wm05cEo2S25aOEpxQWxvaWRP?oc=5",
    "source": "Vietnam.vn",
@@ -633,12 +1546,28 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Bad Bunny’s $160 Adidas Sneakers Are on Sale Now for $95, and Buyers Say They're Super Comfortable",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMnlrQUxVWDNTWnBBYnhUbzNoUWdDTDdGNmMzbndRbmc4emxwZ0VPMHpaMTZRY3UxQThaY2VaaVR5OTlmTVpMRWN4LS1CSzBUWFlUYlNuWWJDaXZZUUZPUDFtTGRiSmVoVEJFUWpfVk1ISTRtTzhsMC1mdERfY01xQTNRR0Q2UDNYYjZ1Wi1HTG0?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-04T15:27:32Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
    "title": "安踏集团副总裁李玲：以多品牌矩阵迎战消费分层大时代",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YbzNqLU1Yengwa081UHl5MFo3aUtqeDRtSTEwc2l5T1p1OHN2QVduX3AyTmptVHpJVk1FTjBaOTFsOGItQnQ4cWttTHpWNTZOazhfcUp0WW5BSnMzYi04V1ZtRzZzUQ?oc=5",
    "source": "每日经济新闻",
    "published": "2026-12-04T15:22:00Z",
    "tag": "anta",
    "added": "2026-12-05"
+  },
+  {
+   "title": "adidas Golf Introduces crossflex Footwear",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WMTdlUVBMRmg5ZVZJcEY1S1JwNWxDdmliVW5hNW9jRVF4STBuS0JTUzVDNmx1TnV4dTM5by1jWW5GMjVPS21Sa2JOOUFDRjk5QnJyQzBhV1QtV0NSTFhnWENZZW91amxXb0JuWEwtckNXZXhj?oc=5",
+   "source": "GolfWRX",
+   "published": "2026-12-04T15:13:46Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
   },
   {
    "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
@@ -681,12 +1610,28 @@
    "added": "2026-12-05"
   },
   {
+   "title": "adidas AG (ADS.SG) stock price, news, quote and history",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBLY2tUQ085Y0pocHd3amRWeEV1NzNNdjNGVWpVR0oxSWhfZU83c3ZXS19oeEEzVnU4NldrSUs0U0JyQ3drbHk3dG1fWEd0TEVYWlhwQQ?oc=5",
+   "source": "Yahoo Finance Singapore",
+   "published": "2026-12-04T14:14:35Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Los Angeles Dodgers’ Shohei Ohtani extends New Balance partnership in a historic deal",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV21KNktHZkhnMUs4Q0xiQnBPMUdTclk3YVZhNi1McTdIdl9DYm5xQU9nSmRFX1phR1BjV0RGVzZHWEtwR0EzTS1ua0VyZXZ4LV9DZGVIMklQeUZUbXNfZ0RUc0djS0hQMHNpbXRVVkdYVXVNRkJzQ3gxQVZ0ekI0cnFuQUJwMHktTXVHN2NaNUZpYzFIbXBkcXJkN1loMEhMYlhDTHUxSU9RbjNmQ3d1WQ?oc=5",
    "source": "Case Western Reserve University",
    "published": "2026-12-04T14:04:12Z",
    "tag": "newbalance",
    "added": "2026-12-05"
+  },
+  {
+   "title": "The Trail Runner Trap: Why They May Fail Thru-Hikers",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTnpHendpTXVTUndZR1pCT2xJVGxpWnhEZnpKbXU3U1Budm1zdWZ3Z0I3ZW1FRU1pTlZUR0dCNzBLZzQtRWMxMGxyQi12ODJfRmJxX0VFcmNmUHA4UHI4NHV0ZWQ2cHFlX1pwV0lVUXJfSG9jRTZ6ejlZQVBicXN0SFFaMA?oc=5",
+   "source": "AllOutdoor.com",
+   "published": "2026-12-04T13:59:55Z",
+   "tag": "altra",
+   "added": "2026-12-06"
   },
   {
    "title": "Holbrooks parkrun #160 – 28 November 2026",
@@ -761,6 +1706,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Nike’s Credit Rating Downgraded by Moody’s as Turnaround Challenges Persist",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcHJvSmtMT0pyQ19RbUdKNlBZcXVaTEdtMFdfaHU4MjloTWpSZVB1VHhnekc4RDJkZFRFM3VBYmtXUDktaHpZbnQzN2Itc1BULWhacFFnUzdUWUV3ODkyR2NyMktOVkt2cGdXTm91Yk1kaDZTYzE2SmllU205dlJFVHp3NUVPQUxEck5uY1ZzNkhkeXVDcUp4Tk9qSU4?oc=5",
+   "source": "SGB Media Online",
+   "published": "2026-12-04T13:14:21Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Shoe Gallery's Adizero Evo SL keeps summer warmth for just a bit longer",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWmU4WjZWczJ4Y3dLdkRqOVlwRHoxdzRCYkRzcF9yS1Etc2VPU1NJekFFRmwteExEeFJEaG4wc01LUEx6SVY2b0c5Qjd0M0UwZkR4OGk5MWdwNUpxSEE4NFRHNDhlMHozOHJIMl9acTBTVFItb3picEMxcXc?oc=5",
    "source": "Believe in the Run",
@@ -769,12 +1722,28 @@
    "added": "2026-12-05"
   },
   {
+   "title": "SportsShoes.com reports record revenue of £101 million as EBITDA rises 16%",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeElnVlR0QmhYOE54Y2o2UWdsTTU0QXJrSzN3YldsMGJPWWZLOFphdDBxODlYdnpSLWhzVDRkYU1RaGNvTGFzSjd4cnRwQXRnSVlzSkZuRzZ0WXBVMS1wQjRFb1FYWlQ2LXVlWEstWXJ3bVpfZlRxblltRmw4V1U2SVgyZldqSzFDb3lOQllCUjZic082VHB4aTUzaDBCZzBrU29fNm5VaVU?oc=5",
+   "source": "TheIndustry.fashion",
+   "published": "2026-12-04T13:13:38Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
    "title": "The Best Nike Sneaker Releases This Week",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1meVFCVGllYUQ3VlltaTJzYWoyQlIxUnFfWndteW9kUi15T1JSOTRRcmRteXM2TW9laFNlcHJrdGpXWV9xNEF1Sjh4ZWs2a2dpUkUyU0V1V0ZjY1U4b2dfVl95QjVwQWZpLVF0S1psOTVmSmF6ZWZBSw?oc=5",
    "source": "Highsnobiety",
    "published": "2026-12-04T13:12:40Z",
    "tag": "nike",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Moody's downgrades Nike debt rating to A3, citing slow turnaround",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4SWpSRzFWSmtYbnNVYjA1TEZTVUhZUUp6WVF1OHNEeFBzV25nR01yWUZ5YU9yQlBKTWFIR0sxeEJHbVFyRjZJRi1qTUlZRU1iR3h6OGJvX09SRzdKdXlOTWwzQm44WFhUUGdudHI0d0xTa1dRYUE?oc=5",
+   "source": "Quartz",
+   "published": "2026-12-04T13:12:20Z",
+   "tag": "nike",
+   "added": "2026-12-06"
   },
   {
    "title": "The Great Run Company Wins Two North East Marketing Awards",
@@ -879,6 +1848,14 @@
    "published": "2026-12-04T12:00:00Z",
    "tag": "brooks",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Nike Credit Downgrade and Business Turnaround Outlook",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNX3BERzZDcXhzRkh6RElzVXlBZWlJZHU0bDhCN2lwS0ZCWmU2MFhjc0Nac3NlSXZJN1B1c3JmNy1PU1RjSDh3WDEyN0RsZXdkeWZGQlZ6ZmJqUDkwMWdMWEtXSzhaVlRselJMbkNJLWdnbVhQakJWaUJvNXQ5blF2Sy02Z3R6RDk5WVRMYmJ6UDNJeFVpczJPTkhSbGJuMHQ3cjJJYmRKazNzc0diaGtIMERfZnYyNFhmVHJ0RQ?oc=5",
+   "source": "Kalkine India",
+   "published": "2026-12-04T12:00:00Z",
+   "tag": "nike",
+   "added": "2026-12-06"
   },
   {
    "title": "Mizuno Hyperwarp Elite 2 Review (2026)",
@@ -993,6 +1970,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "[Lion Travel Service FY2026 Q3 Earnings Call] Taiwan's Lion Travel posts NT$24.66 billion in first-nine-month revenue, up 10% year-on-year, holding its industry lead, but cost pressure drags EPS down to NT$10.34; president concedes a return to 16% gross",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoOVV0UFRuSjBzdWVEeEZuQmQwa3FTWi11OHd5VDNyUl9GR0ZVSEtWdXJ1RXBzZHNTeWdobEdRV3JmcVNZZ2RCUGN5SmNITERQZWdJN2IzV180MlVIRmVoc1ln?oc=5",
+   "source": "finance.biggo.com",
+   "published": "2026-12-04T10:24:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Inside the National Stadium: SGIM 2026 Race Expo and Islandwide Run Hubs Fuel Final Countdown to a Stadium Finish",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYmV0UFE3MlpzUThRa0Myb3RiLU5HaV81UWx1U3BaYlk3RkVUUUVIa3NxNC1CSnlCWXUya3ppYzNsX0NCSDJScnpMbFd0VzY0Nl8yRGMzRjdLYmFTeVppcDNzZzJLN3NTSThPOHA1OFJ0TW9wTUtxSktZdDBOTjNxOHZUTlJBdGZHVW9YczlrTUN4QVlpNGQzOVc2YTBZa3puS1VnNU1GOHdFbFUzOWplY3F5TUprYmxoTXZCQ2NGeWpxRG9USy1pcFR5NTVwa1FtNmV3Q0N4blVDVVZjMGgxbEhn?oc=5",
    "source": "SportPlus.sg",
@@ -1057,12 +2042,28 @@
    "added": "2026-12-04"
   },
   {
+   "title": "Try A HYROX-Inspired Challenge And More At adidas’ Hybrid Hotel Experience In KL",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSzZKYkxCa1lLRmFkaXA2N2pNWm5QUndySlRJajJDbVV2NkItWWVTeTFEbFRydGRsRE0yUDYtYUpad0NYeVF4aHpXM1YwTlNlY0Q0NDRKWkplelY0aWxfLTVKTXZfV0VVbXpqdWVJTDZWRlN1RHlUSUo3aFpZQk92Y0M1VHB6bmdlYzVxNWNFMVEyREdKbjdWY214NER2VjdWZkIyYnJtaGFoYTlVT0IzUFZSc3Flb2c?oc=5",
+   "source": "Newswav",
+   "published": "2026-12-04T09:26:50Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
    "title": "The 2010s' Quintessential Luxury Sneaker Returns With A Vengeance For 2027",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GQ2g4SmFyY0VOdXdXYjFtSXhnclZBYTB6N0hMc3paR2NoZW04cGNXRmhtSTdyeVVTUjdLd29DV3Z5dTRCWTR5ZFZXQmtFemV4T19YQ2R6Y0hpdlZ3QXk4NUQxRnBTUnJFTkR3elBYS1kxU0E?oc=5",
    "source": "Highsnobiety",
    "published": "2026-12-04T09:19:01Z",
    "tag": "nike",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Vaibhav Sooryavanshi rumoured to earn Rs 280 million from Puma",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTlNOUzFnamphenBnNzBQT1ZGbTJfU3IwQUVXRWdub2FMU2MzeU1GNGxmd0Vrck8wTUtFNFRWZHI0Y1JzZ0VmSjc0ZHg3LWhFcmQzOHJ3WXR5bVQ1Yk5udjRwTjg0ZVJXX3pTV3l3OUd3RDFyb0dGN2xGUVFWY3ZwNWNsemlBV05NQ1VCdkVDNkN6aE9udEp3cHlsYXZVYl9BYWZ3ZUNScmUzbFZMd0HSAcABQVVfeXFMTVlDbXA3cEZOSXJCaUMxNzdjQm92TDNtU1NDRno4Z0k2MjB1enB1MjJBcmZQYVFTRDlvX3otQjlOS3dONVlmVW1CR1EzZ1FDcE52dnBvWVNpRFdyd01nSkRGWGs0ZXptcHhidkdCYkRaWHpMMi10aExFREdwWGFBZ0VjRXdtZmszM0VRUmdzM0d6ajhPTEFTQnUyQUN1dmNYTS1HM3Vkc3FTd3hKUktDLVlSNUprMXh0V2lQY0tpUWRJ?oc=5",
+   "source": "Gulf News",
+   "published": "2026-12-04T09:17:00Z",
+   "tag": "puma",
+   "added": "2026-12-06"
   },
   {
    "title": "BAPE Bows Down to Doctor Doom for Its ‘Avengers: Doomsday’ Collection",
@@ -1081,6 +2082,14 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Equitable Holdings (EQH) Q1 2026 Earnings Call Transcript",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yWXN3b1Y3bFpSRGlERkdaa0FEc290R0o0RmI1eVA5cm4xYjk4OThEdng4aGlqZzIxZUZvbVh1Z2N6STRlTFV3eS03VVVrZlNQcEJwdTBySHZ1cDQza2Z0Y1dGdjhqdnMwak5OZkVjd3ZLdw?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-04T09:05:29Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "PUMA Supports Athletes At Every Stage As Malaysia Welcomes Its First HYROX",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWERRbk5lNzlYUnlwaTVXZW9HVU9zVDJjaml5ek1NLW12WV9YaG1icVdzOFdCcGRxOTFxOXFjdDdjcmpzZTRHMS1BNkpLaVdqTF95a0I5QjRDRm5pVDh3WG9Nbml6dERsV3RzeUpIZ1FTZ3hJbm9XWXJrZDBuM2JsZ3BmVGdJbG5lbnBqSkVHNzFGNEcyeEV0LXI3SFJXTVRlX2J5Q3cyWlUwTnNfdGdjUEVoWWpUUQ?oc=5",
    "source": "Newswav",
@@ -1095,6 +2104,14 @@
    "published": "2026-12-04T09:00:45Z",
    "tag": "newbalance",
    "added": "2026-12-04"
+  },
+  {
+   "title": "อย่าวางใจ ข้างบ้าน บุญสิน แนะรับมือเหตุป่วน จุดตายเขมร 'ปลุกกระแสรักชาติ' ก่อนเลือกตั้ง เชื่อ มทภ.2 เตรียมพร้อมทุกสถานการณ์",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03VEhTenFPanpMa1pWWnNZeG5SRi0tbVlyQkRFUVNxblIyV0dBWVc0MUhzS0xDZEJ0ZkJ2c3U2YWNJYVBrSGtna2Z0VVA5UUVuWDI2UzU2aw?oc=5",
+   "source": "แนวหน้า",
+   "published": "2026-12-04T08:43:40Z",
+   "tag": "market",
+   "added": "2026-12-06"
   },
   {
    "title": "หัวนมนักวิ่ง",
@@ -1121,6 +2138,14 @@
    "added": "2026-12-04"
   },
   {
+   "title": "[Sino Horizon Holdings FY2026 Q3 Earnings Call] Revenue Up 8.1% but Valuation Loss of NT$1.369 Billion Drags First Three Quarters to NT$0.02 Loss Per Share",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5R0ptYlU5WllQaUliM0w5VWNiUDBDcGFKQTRBWWs4bDNSbWlWOXV1WFV3UmJublRWb1NCN3BoMVRhMW1KQ3R1UDYyUkgzVVFRZEVsMmIyMGNXdTBLdVVQdjd3?oc=5",
+   "source": "finance.biggo.com",
+   "published": "2026-12-04T08:14:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Our 2026 gift guide for your husband, with products any man would love",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRTdEckwwMUx5ZzRIWGhnMkN1clJIUlF3Wmo0WGVLVDVWUjk4TU5vOHJFLThTT21LN29XaFByWjN6YXR2d3U1eV83bXBzTVJac0ViR2JTcXdCNWxrQTVVVlhkdkJZcWtISWJiX0ZrNHE4ZlZBMDhLQTFqTk44Wmo1X9IBhgFBVV95cUxPaGFnWG5RQXk4NXBzeDB1cWVqeGdIc2tsT1A0NHE3a2pxQm9GbjVQcFlMLUJBeDQzWnNJclBHZEdEWFpmU2EtWlNmanU1NFFSckJyT05jYi03SjEyMXhYdWVJQVpxZFZ3RXNuUHE2WjlyN25iSTJHY1VzaW9IMzRPMjhYMmNuQQ?oc=5",
    "source": "ABC News - Breaking News, Latest News and Videos",
@@ -1135,6 +2160,22 @@
    "published": "2026-12-04T08:00:00Z",
    "tag": "newbalance",
    "added": "2026-12-05"
+  },
+  {
+   "title": "Jeremiah Dent, Marion , Running Back",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqVTJrN3ByRHVnRUxmVGFhR0h6ZThMTFotcWVoSUpsSlNjRF84V0tkVTdua0doOW9XTnhYbk4zZktFTmRybGFOdFZjY0d0eXVoU0RlNk4tTWJhUmpHdlRzLWlB?oc=5",
+   "source": "247Sports",
+   "published": "2026-12-04T08:00:00Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "เผยแพร่จิตวิญญาณของ \"ก้าวแรกสู่ล้านก้าว\"",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lYXA3d3BLYjkwd1liS3VxQm0tUm9KOVpic3Voemw5Y3FkVk1udWs1cXE0WjhqMFE4V2dxOHJSeGI5UWEzbWttZDBGRVA2YV9jVHFsbVZiakJtTE1EU0NKVjZObVJqeDlmVExkcE1mNy04d2htVHRLQzJGVXB5Zw?oc=5",
+   "source": "Vietnam.vn",
+   "published": "2026-12-04T08:00:00Z",
+   "tag": "market",
+   "added": "2026-12-06"
   },
   {
    "title": "'อดีตแม่ทัพกุ้ง' เตือน กัมพูชาใกล้เลือกตั้ง ระวังสร้างสถานการณ์ ปลุกชาตินิยม",
@@ -1217,12 +2258,36 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Miu Miu Brings Its Holiday 2026 Campaign to Dubai with Momo Hirai",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUM0amdQNnItTUpPUjc5ZEhkYWppRlNDYWlGeGcxTlNUOHBDX05NQk15UzdyMlllb2dvanJYUVU4czhjVzRWdE5RMUJtcVl5U05kNDlMX3Y0d1FhZTRMYmExa01jQmZQLVVOWV9FeWJ2VTlnWXZtRnFNZDJjX0JXVWpSeHpSSHFhMlBBendZdG1BQS15RTA4NV8wc1BjN2dPOTJ6Tng0cmNCMWFE?oc=5",
+   "source": "INSITE OOH Media Platform",
+   "published": "2026-12-04T06:52:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Top Stories This Morning: Anthropic to Join the Nasdaq 100; OpenAI Falls Short of Revenue Target",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQUtqNGxleXVYOTZmYllDZlZzTlk1Q3FnZ1I0UWJVUFNzbG8wT2dBZmRUemRwZHFPTzdBbWQxVEJKa0ROenRxZTh2TmRxaFpjbXVPU2hjQUtPWmY1b1dOUGZFc2FaNmZDcnBSaXgtdmhFUXRwVlNacHlpcTRFSjFwRlczTWJJQWYwUDJ4NFBKcmxHS3FiYWh0SFVXV0U2bkVDMk1zZ3UxTXF2ckJTeUQ3THZxbzZJZFVldWNBY2JWdTY4azhM?oc=5",
+   "source": "Oninvest",
+   "published": "2026-12-04T06:42:13Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Playa Society x Nike A'Two 'Dark Russet' Brings Chocolate Leather to A'ja Wilson's Signature Line",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRU92Y2U4UFRCOTJDYVU3MG5ZbjhSUmwyV0pKMGY0R2JwTV9Oa1BZVzMyX0lDX25iLXdFLUt3bjlYUEFKQnBkemlvTl90QkZPcEFyTFNVVGJMaURmUkY1aDdNeDgxT0JlSHUyMkdTZUZtNl80XzN6ZGNZQ3RjRkdRZFJGMzhqYkdCdVFtSmIwS2dOQjQ5YUpxZmYtenNVS29YZWlJd2RIYWotLXRncDl0QkpfRlV3cFhBOFdBazlCbkU2Zw?oc=5",
    "source": "stupidDOPE",
    "published": "2026-12-04T06:38:18Z",
    "tag": "nike",
    "added": "2026-12-04"
+  },
+  {
+   "title": "Skims CMO, McQueen creative director and more: this week’s fashion retail people moves",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jd1ZRX01PSllPdDh4S2VkenVPdHNpYjNHczQtNFVFXzg2d1g5NDNKeFNFZFl0RFRUaE5IV0h0aF81bXRyMU9jTkQzR2tIbFFG?oc=5",
+   "source": "Drapers",
+   "published": "2026-12-04T06:13:10Z",
+   "tag": "puma",
+   "added": "2026-12-06"
   },
   {
    "title": "Moody’s downgrades Nike’s credit rating to A3, maintains negative outlook (NKE:NYSE)",
@@ -1369,6 +2434,14 @@
    "added": "2026-12-04"
   },
   {
+   "title": "Outdoor Holding Company (POWW) Stock Price, News, Quote & History",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41SDdRT3BDc3hXdzluM3ZOTF9rZ0o3SFZ4VDB0Ql9KclU3dWpUSGFZcnF5RDh0UzYzVG5YRUZoMHk2ZWVwZXJSOEFUa0VyMUdMbXc?oc=5",
+   "source": "Yahoo! Finance Canada",
+   "published": "2026-12-04T02:48:33Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Hoka dropped the foam and built a lifting shoe instead",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TX1B0UmMtYkoyZGtTNGhlbDdhTnU4X1VyVDZkSDR6dHVlWGlMajN0RDY1NU9WSENVX3doUzZmZ0ZBYk55LWZ3SU1oVmdXZWVfNnhoN09DUTAtblA2VFVjY0h2Z0h5RUpEWW80b0FGZG5NUQ?oc=5",
    "source": "The Gadgeteer",
@@ -1495,6 +2568,14 @@
    "published": "2026-12-03T23:56:33Z",
    "tag": "brooks",
    "added": "2026-12-04"
+  },
+  {
+   "title": "Jonathon Brooks is Ready to Prove Himself on Field For Panthers",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQVE2ZHNHMHVjQ1FTZHRxRHBEOW9NS0ZmNzJJSE96UjlkYUlCdVk0RHBNdWxEZlRCZHNUOUM1cFhoVzNwVzBkbDQ1N1k0SW5Jd0RQS3Y2SG9aZlpQOUtMSWkzYWtsOFpyT09PSDZxMDRnS1ExMjhzby1UVWt3T3lxcXBhOWQzbDB6RTR0REctQzdleWhtRjgybkpJckRSTDN3aEU0LW9HRU5kR3pFUVdr?oc=5",
+   "source": "roundtable.io",
+   "published": "2026-12-03T23:55:03Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
   },
   {
    "title": "Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment”",
@@ -1659,6 +2740,22 @@
    "added": "2026-12-04"
   },
   {
+   "title": "ChargePoint Holdings Q4 Guidance: Sales $110M-$120M vs Est",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOazl3akRPX1JIdnpmMElWeV83WlFWc0wxb2ZLMDFRTWRNeXlKUktuanA5WlE2b0c5T29BNF9NOGNkMzdqWGdaRU9yaFY3RzJ2RzNCd2owVmVubjNUM1ZqeHVUU0d6MWpwY0lFdE1Ia2h0TjBWXzN0S3pheGxwRFFVamh3bHdWS0FCb1JnRzdLOXdzVm14d1NtekNLZTFtOGlRbVBEX3lhN3dfdXdmVTVPamxn?oc=5",
+   "source": "scanx.trade",
+   "published": "2026-12-03T21:49:10Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Torrid Holdings cuts FY26 sales guidance to $926M-$931M",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZnctMTdnOUo3MWpieTU3RnZsenVZV2ZUNUMzVnNubFNsZzM0ZEhmVjVTWVJHN0Y5ODBXWEFRTloxYi1XTFJPX1lRck5ZTUVEM1NuWWx0bmdlTVlKQjhsZnEwRnV6cjBPbFlnb2hjaDhhWDM0SEtIZ0FXRVlCVzdjZkI5NDBHbFpHQlBuSWdRaUFOaFFUaENuRnpRakJiUTN4R0ZKQlVEaHBVS1U?oc=5",
+   "source": "scanx.trade",
+   "published": "2026-12-03T21:49:09Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Portuguese Footwear Association APICCAPS Brings 16 Shoe Brands to NYC for FFANY Market Week",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUGtqMlB1ZDM3OXhvVXNpSDJxb05Dc2FOc2Jhc01iQkdPZkhWQUw4ZUNodHlLUy05LVlDX1Fnenhzbno0WmV0Q042V1FuVUd2QjNQZVBtR2ZzQWFiblR3VG5RUHlfZDRYa0w3QlpPTGkwbGxGa3RZRUlJMWRhTzlrNkQ1cEw4d0lLcFV1UXpUZ0Nic0pVcXNBUEEwVVpfUVlyaGRDVEQ3bGxyUWVjTjRjTlkxcw?oc=5",
    "source": "WWD",
@@ -1702,6 +2799,14 @@
    "published": "2026-12-03T21:25:24Z",
    "tag": "saucony",
    "added": "2026-12-04"
+  },
+  {
+   "title": "Westside Gunn Saucony Grid Jazz 9 HEELMATIC Release Date",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVE2RnZ0MlBVb2tVcTlZUWJkQ2xySWRaUkR3bkZNZ0hWVV9sSENjQldIckZEVlpPV0FZdjlmcU9XUmZscDY5MkNqazBMZDhweWxidXBIMjhMMFphQ1hNNklMby1MMTNpR2M0anQ0aFNiRnhPdV9oR3haRmctS1Rub0xyMjNkWGwzYXUtdHBPeHJHN3diUlRSM1NjTms4UVpHaW5nOTduYzdZTFdxTHRsR3Rn?oc=5",
+   "source": "Men's Journal",
+   "published": "2026-12-03T21:25:24Z",
+   "tag": "saucony",
+   "added": "2026-12-06"
   },
   {
    "title": "This Major City Will Trim Down Its 2027 Marathon Calendar By 40% After a Surge in Resident Complaints",
@@ -1954,6 +3059,30 @@
    "published": "2026-12-03T19:02:34Z",
    "tag": "asics",
    "added": "2026-12-04"
+  },
+  {
+   "title": "Marvel x adidas Adizero Electric II “Dr. Doom” Cleats Release December 4",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRWd4QjdYWWFhWjFJZkJOcFBQeEgxNGdJUlV6RlBSZG5TNm8xNnVYVTJWREZfQ3owR1FRNXYzQlVJUWlDbllPMF90T2hMSzR1YTFmdG9YdThya21NdC1vdWlCczN2cWhkeTdTcTE0NXhmSVB5OHlmRmp6T2FYTUtUTXVrUEJUYkRWaW5rem13?oc=5",
+   "source": "House of Heat°",
+   "published": "2026-12-03T19:01:24Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Satisfy’s New Sneaker is a Cowboy Boot-Inspired Mesh Clog",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zcUR4T3hmYndwMXV6TGZZY3BfWk1WNkRvb283RWwydVdqa19HUTJlWHZxc2U0TzR4NW1rZjljbUY1RHVTb0gyaTVzZjB6cGZOUS1kTXVTLWl2UlJLcDRuR0RSUGd0VGp5R0tyb3R2WFFaLUJCbk9Idg?oc=5",
+   "source": "Sole Retriever",
+   "published": "2026-12-03T19:00:37Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "GTA 6 Links Eris Sneakers to Iconic Real-World Designs",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IUkd2Vk9XZXpvdGxtR1lMR1E5cW9FLUFEME9iQTM0OHYxVEM0T1VoRW92SFZfZmxUc1dlaFNMQk5sTUFNMnVBNzhhOHlWdzNyNUVxbzRVdElGSXZia1Z5MTNScw?oc=5",
+   "source": "SuaraGarut.ID",
+   "published": "2026-12-03T18:54:00Z",
+   "tag": "nike",
+   "added": "2026-12-06"
   },
   {
    "title": "Nike Is Down 80% From Its Peak Heading Into 2027. Here’s My Plan for the Stock.",
@@ -2484,6 +3613,14 @@
    "added": "2026-12-04"
   },
   {
+   "title": "Ingram Micro Holding (INGM) Q4 2025 Earnings Call Transcript",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiQmdGb0FsVXhwQWtfam5FRFcxS3kzWVVCbGF3MzA1N2RVbEVvbFpVN2FabTlYXzlTSFlnUGQ1cnZHX04ta2F6VHJLQ1FCRUw3Y2lINlI0d0dvSmFlTUtUcFIwMy1MYWFiX0E?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-03T12:14:30Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "NIKE (NYSE:NKE) Raised to \"Hold\" at Zacks Research",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPazZUWTZMN0xzUnVVUDNXRk5yZ3M2dC1WUWE5WFpXZ1E2NHFyaFYzZGFOVDk3RWZaaGNxRm9tT2lIdFNCN3JfZUp6Z1F5ai1DRUNYeGJRZUlmVDNoMXlWS0xIRFZwdUtNT0kxZGFjckJPenFyRlJxMHplOEFFS2lhRXBCLVI0X3ZsMWxfdkl1aWg1Y2I4a20ycVhEWVo4ZWxjemtJS19ZaUdheWpw?oc=5",
    "source": "MarketBeat",
@@ -2564,6 +3701,22 @@
    "added": "2026-12-04"
   },
   {
+   "title": "How marathon runners reached unthinkable speeds this year",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObW9ZRUZNdkd4YWd0cWlwWTNXVWFZcDdtVGZSNk5OWnlxdGJFbzFtaXRfM0xRSVlCRUJxRFlWSG55ZUlYNFRrcFR3T0RPanlBN0piMmFFMTFSLTRMcEY3azVYQXVhU2VHTnlsMUR0aHhFVmVMLUhxVGR2NzFPdWtqd2RlVVlobUZkTUNicFlfRzRVMnc?oc=5",
+   "source": "The New York Times",
+   "published": "2026-12-03T11:00:00Z",
+   "tag": "market",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Miraini Holdings: Upward FY2027 guidance follows solid demand, with H1 earnings shaped by integration items",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQdzBBNmlJQ0NpUVdNUlBoUXA0VEN4eVd0VTNReFZqY001anNybDljNTdMaHA2QUdleTlvYkowR3VQeWRIeG80V3hVdk5SSWpwZXV5bjB6UkFoSUNkcWdrVkIzRDJNaWRYVnFnbGxLSXg3anFkb3lVZF9VQzdMbXJUYm5EUTZpLVJhbEM0THU3cU03LXpuTlhTSi1MeWdLdlRRZlZ2djJlREFlR0pVaDJVR1o4ZzRvRm1vVUNaNjlIQlRlX0ZVNmlrVW5OTG5NdTh3cHU2VVJpMWxlOTViSF9lVGo4TURVaUR2NkR2bzJ4aXozSHNqNElWek5uU0tOeXNaM3RUSTlyaUdQbGxmQWFCdC0xaTFJSDQ?oc=5",
+   "source": "TradingView",
+   "published": "2026-12-03T10:59:24Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
    "title": "MAP: Paris marathon organisers reveal new route for 2027 race",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSGxMeEExYWlTaUlTeVVsRlFpTVl3MzluX3JVUTVlZ211Z3M2MUl1dFdJZFBic1F4RlVpZ201d1F2d0RDb0hyZDVmNk9TblUzTzRvREZmMEhNekdmcnhNeUxVcVlIdmJLWmJxbjZmUmtjUzlKMWk2Sm5JUFJJV3o4dWZvZlZ5elB2OVpSV2VEOUFHNDRGTXpPSw?oc=5",
    "source": "The Local France",
@@ -2594,6 +3747,22 @@
    "published": "2026-12-03T10:43:29Z",
    "tag": "asics",
    "added": "2026-12-04"
+  },
+  {
+   "title": "Bournemouth draw 0-0 with Brighton as winning run ends but 12-game unbeaten streak continues",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02N2FTSVMyNGRCNFUtNWU5VWdJeWk4WFg0SjBmNV83LWtWQlEyQzB1UjdYY1Fma2IyWGc1Vk1sdzdSUWZHMF9LakpSSzhyRkE?oc=5",
+   "source": "懂球帝",
+   "published": "2026-12-03T10:36:00Z",
+   "tag": "brooks",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Best Football Boots for Narrow Feet 2026",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfMkoyYkZ4T2VrRGs4Zm1hNXg5RWVQYzJJSV9lRkdxX0xjSlJVcnF0TGdXamRMdFNjTEZpUDhVLVE5enBna3g4MmxtVnJzamF2YWRMSmRn?oc=5",
+   "source": "Football Boots",
+   "published": "2026-12-03T10:30:34Z",
+   "tag": "adidas",
+   "added": "2026-12-06"
   },
   {
    "title": "奔跑无界，追光不止：特步向厦门市盲人协会捐赠视障跑者专属装备",
@@ -2652,12 +3821,28 @@
    "added": "2026-12-05"
   },
   {
+   "title": "Puma Future 10 Review: Ultimate, Pro, Match. Which 2027 Pair?",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oNlBQbHVDcFpiRFFiUVVuVHVGYkwyUmdaeVZUVGtKbUF4TXE3Snh1dTVDX3drYTZXUEd1WHNyd3BRV2hOM1lUV1NWMWVKSWF0aU41aVZvVEV0bjdnQ253?oc=5",
+   "source": "Football Boots",
+   "published": "2026-12-03T09:47:47Z",
+   "tag": "puma",
+   "added": "2026-12-06"
+  },
+  {
    "title": "Micron (MU) vs. Broadcom (AVGO) — Which AI Chip Stock Is the Better Buy Ahead of December Earnings?",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM0hoVkNXNVpTU0dPTnI2YkFMVkx1TzlVWEhRUVZDYmtVRmRZbC1JRU9NWk1mRjlyX1JQbzVXaDlZN19vN01wVm5wNjZOM2hQeGE3MG1qa0pCeHViQnB4ZjZsdXRuZk1FX216WTVsNmFIODU5bjRwaVNmY09BTllnb055Y3Nncl9EZDNsYmxPSWIySVpMNnRtUHhiVFVQaEsyd0otcGt5c1BkQ1ZreGZqRnkzTHdZSkprZXZkRER3?oc=5",
    "source": "TipRanks",
    "published": "2026-12-03T09:40:55Z",
    "tag": "asics",
    "added": "2026-12-04"
+  },
+  {
+   "title": "Meta Is Changing How It Labels AI Content On Instagram And Facebook",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMk1XYjBCUDY5T0tBVjlFVmVjRldZSFZER3RVN3U2dmJUQ19nVWxJRzVqbFZYTF9xLTc0WFVKODlUTmR6NWxZYmttOEY4a1NFcmdpNk1WTS1EUXZkSXNXblhWeGk4WUVtM2NtUWpxVVdaSkxqYzFEN21pUVM3UWp1Y0J3UGZRSGFRR1h3aFNxakRrQWc?oc=5",
+   "source": "NYLON SINGAPORE",
+   "published": "2026-12-03T09:29:09Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
   },
   {
    "title": "Deutsche Bank Sticks to Their Buy Rating for Inditex (0QWI)",
@@ -2754,6 +3939,126 @@
    "published": "2026-12-03T08:00:00Z",
    "tag": "puma",
    "added": "2026-12-05"
+  },
+  {
+   "title": "7 Best Running Shoes For Low Arches in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LYmw0V2QtZlhyZW92MHlXbDJLZUxJVzFoSlJWOTd6US1iRXNVLXk2RjZ1VGM1Y1czNlZDN3dGT0tQQnd3MFlWeUMyMDZ2Vm5zVzE1WXpRQ0N1c2hoWVNrZlhtRDJhM1k?oc=5",
+   "source": "RunRepeat",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Phil Knight Net Worth",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzBlX3U1LWFNNjcyUnA0SXVkYzlKX1hUU3UwdENEV2NpUXRfTnpRd1h3SndSUkI3RlBCTGoxdWRIMkE4YVBienU4NlJaenR2c2VRUUt3N3BwS19JeXBWaGR0ZVpvcW5hS3NQQldncVRFSU5xWW5rb29Xaml1M1hLbUN4VmtzVXEy?oc=5",
+   "source": "Celebrity Net Worth",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "nike",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "The Best Daily Trainer Running Shoes, Right Now",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaWXd0VEM0OWJxd3ItNnBQS1ZOZkpWQ2pJQnZRNzhSckY4NmxRTzVPdjR3NDdrN1JqakVlWWFXRWZKODQxcDJjQm9hMGlEN1pjZnZXTXhwaEc4MFBpMWxJOGFVVWlWeVVOU0dBUC1KR09UbThzQTlYMA?oc=5",
+   "source": "Alastair Running",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "asics",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Puma Energy Zambia (LUSE:PUMA) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKYWlsOGJVOXlGcFNnT0lKM0p6OXdLbmVvb2Z6dkJiTlZobVVTNDllY1BCTmdfNFFFaU5QX3JFQUNfUlN2dVZXZ1ZHV05BRkdqYnRhVDBibWExWXVxWndwdG0wYl9NZnJYWG5nSXJDUkFRdklWb0ZDZ1NiaXpkOGc?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "puma",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Comfortable Kids Running Shoes Market in South Korea: Size, Trends and Forecast to 2035",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUzU5WTlfRXhBRnBDYXFMdV9XVzhFbHNCczZEa2Vjdml1NjBfODlwbzdlckpfV2pTWjczbHFtWUdtdVZMenFXbnJoXy1GMzMtT2lRRTYxWjQ4N1VtUlRFSXpXVGlZOE1Mck16V1BtQWpSdVhTV0l3TngwemdmTHowSWZQb0dIeHEzZUFQOTRXay1SNXdHUHRhWkwybVlZVF9ERzBNR3dhNHJKRHVnWENDQmY4WTJnd2ZvM3daaGtHcGdtWURZMVJ0QjdR?oc=5",
+   "source": "IndexBox",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Aimé Leon Dore x New Balance 993, two Made in USA editions in Horween leather",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHFRNUxIaEhRb2J4REpacUhEcEtIcHo4WWNjTXlYNG55dW14eFdkQ3ZKOHplVXFzZ2hKc3c4cUE5Y3gtdG0tUlBXVlhxZk1RVXhieXpDMW1NODh5aTNQdTBSc0NuUDYxX3VsUWctZzcwVTZSbEVZa3RKak5Ed3E5N3lmMExUWTlNNDhtaUdJVFdzamN6UjlvMmQwQTNzLVdhc21fQ3JIWEY?oc=5",
+   "source": "selecta bisso",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "newbalance",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Greenland Technologies Holding (Nasdaq:GTEC) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNekp4Sk1Pdm1nMnFwMFY0YTh2SkRxSnRIcVFmZFV3YlV3M2NRbnludlUyaXVkRmJNTmR5Vlg4S01QTlhPeThrYlQ3bUZGNVc5X2xfdUlqNzhZNTNtWlhnVTBVWG53UlZJMzIyVk9GVUpmeEhoUWlkSTBELXE5ZXU4T2hvOGFNTFdfMkFGQmZfZmJsQQ?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Horizon Quantum Holdings (Nasdaq:HQ) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMUp3QXRoVlNldDJJTDhQWDkwV1ozOTJZWUJUak9tbkxNQTJhRDR0RnI1QnZDdWNwTW1jMWpaRnVCR2RGQjd1OUctUVZ4elFmOVZhSGgwRkVaM1Y2MG1kLWUwTF9kem80NWwzLXlHRUZ5THN6ejctcHFtN2wtdmI2dg?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Partners Group Holding (SWX:PGHN) Stock Forecast & Analyst Predictions",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkZVVFo5eTlJU3lKV1pNR2haM2lJUjZiUFI5VlFrYzRQX1dEcXFKV1BwR3J0RVZxRjFTblIybThoRUc0R0JpSVFlUUVPaUhreEdOQTlydjE5aVg2MlVkZ0k4TDNuRFlaRENNdDY0QWR3RnU4OVExQ3VJaGM5MWhtS3hjSXNlQUFlYkdaejlXVFBZVUNCTUNGRmIzcWdQTzdONHc?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "ASML Holding (BIT:1ASML) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDM0WUNaUzcyQ2hGZ3F4b0hoQm5Ca3hVVld2MDFmdEJ2YlJiN193VndnS0Q2V284amp2SUZ3M08wOElGNEhXZnJfbEJrclBucnB1cnZTemxWMkNfSlRyZEo3N3NxNVpuZ3V4Qi1zbnI5R2ZuczRyLVo3cWdXUlUwcEd3?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Tencent Holdings (SEHK:700) Stock Forecast & Analyst Predictions",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTkN3T25sZTRhOFNUektockdDZjhTTkJyYXZZQl9rUTNLNGlSRGcya2hPbjBJd016U1ZZNmtZRi1OX242S29iRElSNktXVnVZUEVNQWZNZTZFLVUzN2hYU2xweGNFQkRQaFFKVjRlb2o1TF9HSzBtOGhlT0xXS0pDYy1B?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Bonesupport Holding (OM:BONEX) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTBleEJ2eVJPejJWTm1MVmpmM3VmN0VXaXFxLXZhME01MWNhcVlKNjZzWmRIcjdQY3pkcWZnbWFRVjVjTXV4VWxnRkdtZ3NLY05CSGx3YkJxMHo1eGxROTJHM0swRnFVWHc3bUxMeW43U2NPX3NFQWRheG1RMU1zam9KWXI1aGhSbWR4Zy1oclU0Vldqazdn?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Guaranty Trust Holding (NGSE:GTCO) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcHJRelZrRXFESXV6YjZSd3Q2RVBQb25RUXhpT0x2ZnMtMDN5SndHemMzczA5TXB0aldJMXR6MmMzR1hTVm1aOU54VVRZbzA4cnY5bjBleENqaEdadDBmWTdsT1MxVDhTbmlNczZScVFsMlZKa1JHSDVHQUpWcm5HWEo2Yw?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Chams Holding (NGSE:CHAMS) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBndTlHZ1FSYlN3dEZwbzFPcGZ1T25qWjBLSzFlYmJOLXA2NEJYSWx2TERFMm1NMkdwUHZIQ1hXOGlQYWl2UHlWWUNhNlBEb2hGcDY2cS1MZDNZZDZZZXQwb2Q4SDZDOFpRQ1hlQUV5TWJMU2tKZUxKRFlSanE?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
+  },
+  {
+   "title": "Aradel Holdings (NGSE:ARADEL) - Stock Analysis",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QclZuMjFUMmtqQlZoLWpkbzR0WllqZ2Fzdy1VWko1TEdCQ1Z0bFpTcjFIZklQX3RXNkpPX21XbnVCblhBT3d0YkwxbFl5STdXdmhsX2UwTHEtcE9nZ0pjeXpHOVppYjhIdy1tTjg5S2NMUXhHRGVGVy11a2YyUQ?oc=5",
+   "source": "Simply Wall St",
+   "published": "2026-12-03T08:00:00Z",
+   "tag": "on",
+   "added": "2026-12-06"
   },
   {
    "title": "ASICS launches the new GEL-NIMBUS™ 29 shoe",
@@ -2906,6 +4211,14 @@
    "published": "2026-12-03T05:39:00Z",
    "tag": "market",
    "added": "2026-12-04"
+  },
+  {
+   "title": "Paylocity Holding Corp. R (0P7.DE) Q3 FY2026 earnings call transcript",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMHVNQmhlVllndnhxcE1hX3drank4TTdKQXJnNmJWVjgzUmhEa2FLZTN4d1A2ejF0NnJmTVY3LUtHNlc0SFBzenVVSHItWlZXdk1jYWJTb0hzczRsNF9pOC05WFBBb0RiUDBNMkJkdlFveGFQWlJWX2pMVFRyMVpoVk1ZeTBhR25kUFhmcUZjLVd3UQ?oc=5",
+   "source": "Yahoo Finance",
+   "published": "2026-12-03T05:21:04Z",
+   "tag": "on",
+   "added": "2026-12-06"
   },
   {
    "title": "ปชน.จัดวิ่งระดมทุน 20 ก.พ. 70 ค่าสมัคร 750-1 หมื่น ขายเสื้อ-สินค้า",
@@ -10936,1297 +12249,6 @@
    "published": "2026-11-27T19:53:02Z",
    "tag": "asics",
    "added": "2026-11-28"
-  },
-  {
-   "title": "Orthopedic Surgeons Say These Popular Travel Shoes Can Wreck Your Feet—and What to Pack Instead",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWU0yLVRwclgwLWE4TnkySjVKaVhMLUZ0WGxrYWU4Rnk2UGxlenBQazQtSUV3bjdZR2xBTjBuMGNOZVliTlB4am5KTTVhaVk4NXZWRUZKY1MtVTFObGRyOTFJMFI3amtPZTBoWWhycU9fZjBYYkZnbkI3NWptaWZia1BOSExodVhoclkxY1pVUU1XQjZXRXhfSUlaSnhWekNUQy1wd2ptdmRUSUZiZVpV?oc=5",
-   "source": "Travel + Leisure",
-   "published": "2026-11-27T19:26:00Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Salomon’s Secret Black Friday Sale Includes the Sneakers That Defined Street Style This Year (Even Gore-Tex Models)",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTHhtU1EzdlJjd2k0UXJVUk4tcjJHNnNYMW0wODFoYkhnVmxaMzVhdzV4R19menFfblpDUHBPbkE3QUhjeWpVTEl2T1Z4My1IMGFIRGd4dERQbTZHcEd2c1ZNUHVjTDczWlN4clpkTDJUSmNkbTR5emFyQzdkd19DRUctWS11UGlUT0tBZDdEU0FORXpDcWlqYXZUc0JZeUhib0JIaA?oc=5",
-   "source": "WWD",
-   "published": "2026-11-27T19:14:52Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Zug Estates Holding (SWX:ZUGN) Stock Looks Pricey As Earnings Face A High Bar",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1QtdldTVENWcTUydW5INGVMZGw1QWRmMXl1ZjBLa0JlcThPT1ctajlFOWlqSGgxZlR6eXYycVk5Y1RtWm14a2lyaHNwRWlQUzZnUHNpTVJFWDliQ1BpdnJ1SldxTERrUDk4RFJ6TURCUUtKMk4zOVZKdEMwaHJQMTNVSQ?oc=5",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-11-27T19:14:03Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "New Balance Unveils Lost 991v1 Proto Sneaker",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1OElYbzVtLTZLWjBvN0R4WW9ER190cy1EVXlIVk9pRzFTUWRfT0tiZGxrUTlnYm1XWHFHaFZFa0p0bzA0cWUxUkxoY2NrRmJyQ3dwMWF5QUtiZmN0aF91MHI2QWJOSDhvMHFMc0tCUXBiUlFYekZCNUR6MWJHQQ?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-27T19:12:33Z",
-   "tag": "newbalance",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "First Look at Jalen Brunson's Nike Kobe 3 Low \"Ring Ceremony\"",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeDhKZFV2UksteHZ2cFNIRXBXRFpEdC1HZ1g4R3M1V0piby1HRWFOVDYzYnJHbVhyeXZBQktXYUZfN1drX3U4djQ4dmRhemhBeGhkRERXSS1WdGdEWGNxb1M4bUxaODQ1QjJ2TE0wZFBuVHZNQ2JKWGRVbkJOTENZLXc3b2JKbllvNjdjOFM5SGNrVWNkRlB3WVJxN0Q1Zw?oc=5",
-   "source": "Sports Illustrated",
-   "published": "2026-11-27T19:02:16Z",
-   "tag": "nike",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "JPMorgan Downgrades Adidas and Puma Shares",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMndvLUhxT2IwOXNlNGNPREJIWXI5ZTNvUUtoTDNqRTBFRDUzRVJVTFVlb3ZtNEZLNTBVVXNub2hCWmxnTEdqTWZuUEpvVF9HLUotcE1fRGoxRmwtY3R2RGhhdElMMGMtbjc4SnR4ZGhkY3BwSUhScmJDdHBESGUxQmRNWGpfQzQ?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-27T19:00:39Z",
-   "tag": "puma",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "A Cross Country Super Spike?! Brooks Unveils The Hyperion Elite XC | In The Lab",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaEFwUnRXdkxoQnoybkVsYVVNWnlKeTNMVUJYSUdXWEhuZm9QUmlmZkxHY1U1NDVKOVRDcTRwQ29xTHAwdmJxSzVHS0NzUzMtWDNKMGp3SThPcXFfVk5DZTVwQ2UtemJWdFgxOXZvLUQ3dUlKa3ZMYlFQNlZWZ1NNalVQZkwtX2M0NUVzNWhzWmNDS0hTNUM2TXp1Tm5JS0xVN3VCNV9sTE5nVi1zTzNia2ExX2M4Zw?oc=5",
-   "source": "FloTrack",
-   "published": "2026-11-27T19:00:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Hong Kong Robotics Group Holding Limited Reports Earnings Results for the Half Year Ended September 30, 2026",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPckZEcGl2U0VRcGxfLThYWUVSZS1rU2VTbGNHT2xfdGxWQ2VVWnN0NzFNYmxGM29MbzJGUFE2LVRvdnRjSGNELXAzRTNudEp3S3Z0ZHlJMzRYTkh5bk5YU1JqY2tCT0loVDRPUGNYYjJ4RDZfcEdWeEliN2ZjMGVwbUJRejhJM3QzSG4zb3FFd20yZVZwVWhHTlFmd28xVWI4YnhOa0R4aTBjVkFtcTB3NC03Vks4NVE2MGNJWUVlNG9xMTlzVjlIbmtNWlN4dll1ZVFFMzFrQkx3RlRUazI0UFdIWEZrWFE?oc=5",
-   "source": "www.marketscreener.com",
-   "published": "2026-11-27T18:50:55Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Adidas Ag Stock Price Forecast. Should You Buy ADS.DE?",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41bkQ1Z0dBa1hBOWpJUXlnU3BSNDhqS21uZ1Z5MVZacFRlcmx1ZExFUUZuWlptbUd2MTJzUzc3NkQ1d0VfejZVVUJzQQ?oc=5",
-   "source": "StockInvest.us",
-   "published": "2026-11-27T18:49:04Z",
-   "tag": "adidas",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Get the Model Off-Duty Look With a Trending Salomon Sneaker (PS: They’re on Sale!)",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41blJpTzRQVDJIRGh5bHdPNG50N0pqd3VPMUpjZVh5SGoyblNaeERDYUlCTFAyZVAwOTl6LXdxX3pLOFRObFM5WUc0UkNESm9FZERtS1ZjNk9EMFR3V2RCQVdXOGZ4eTNqTFl1dEx4VTBfME9SWUM5SQ?oc=5",
-   "source": "Vogue",
-   "published": "2026-11-27T18:48:12Z",
-   "tag": "market",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "The Pistons’ Specter Jersey Has A Match in Cade’s Nike ST Charge",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nZzFXb2lXOUc0dDg4NDZ0UVR6THUtNllqdHhoX1A2ckJDWmFXS3lNN2VrcEtQMU1TMUVKNTEzNUxOUEZKR0lGX01NaTBvWDk1ZUVIbGNrdXZlYkVPbjR4WHBxeXhoTGYzR09BaEFkWW5sQVNXYWQzOFFlUHA?oc=5",
-   "source": "Sneaker Bar Detroit",
-   "published": "2026-11-27T18:47:53Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "HYROX Bans Independent Event Photographers",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYlpuOHRWOVNnaEZRSmwzNXNKbHVVRDFsemtVcWNfU0RmX1BNSkhEZ25OcVJ2bUdFUzItVTFERlFOZU9rVHRyMjBCWnRzOHBoXzBaWi1qbnpYZk5TOURmc0szMzVVdGNjNjk4ZUthUzJZQ1hZQzY4T2JaMHpRMjZEOEJac0NTd2Iy?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-27T18:38:48Z",
-   "tag": "brooks",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "ปิดถนนมาราธอนกรุงเทพ 2569 วันที่ 28–29 พ.ย. เช็ก 30 เส้นทางเลี่ยง",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Nd2JfaUxOSjJ6MmZwRnNNME5KT3ZwcHBlWnN3TnV1UDZaVVVRRlo0YThncS1WZjNYRm1Za0x6OEY4d2JKbnl3S012dWE0eFVnYXlZ?oc=5",
-   "source": "Thansettakij",
-   "published": "2026-11-27T18:35:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "If Foot Pain Makes Every Step a Slog, the Brooks Ghost Max 3 Is “Life-Changing,” Fans Say—and It’s Now on Sale",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNlY3WnE0Wlo0bVdTUkJLckY2WDBpX25fYm9SNUNaOFlSOF9pdWtIQ2t3YlJVZlEtZ3A5dm1DZFhYemFpaVU5SC1KcFpqTXJpUVZEWEJVdXptUEV2ZG9pWDlXNmREMXZvNHZZN1ZqTURJa0ZzcVFyU1ZmSE1JTFhXbXNKM3NWcjg?oc=5",
-   "source": "Real Simple",
-   "published": "2026-11-27T18:32:00Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "November 27, 2026, Week 12, Day 5, An Easy Day at the end of Week Twelve of Fall XC 2026!",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcF9WVmZGN09yLU1YOU9Oc3RNQk9KcjIzdDZDWlp4RW9FeXZ0V0Y4by1ibmg0d0NHcXVNQXJQOHhPazNFZ1RndzBjZS1iUVljVXlZQ3lXVGEtQ2U4ekdZejZVckNrY0ZHRFl2Rm9hVWRBanJPWU95X0VTWEk1NHlHdG5ST3FpbU1KcUUxb1JKRDFLMnN3QkxTSUlhVjBqQ3l2TnpuODl6bk95Z2FRdHI0bUZrZ1NvcUw5X1VXeHhEZ3daZw?oc=5",
-   "source": "RunBlogRun",
-   "published": "2026-11-27T18:25:01Z",
-   "tag": "brooks",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "All the HOKA Tennis Shoes on Sale on Amazon Now",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcTAxYVdWdHZiWTBQZ01OSXBDTW1ibXBrWFoyUUQ0OU9OeTB3ejYxWDdHM2t1Yl96N2lnM1ppbHVrRDlLbk1VVEVZS0ctX0NnZjdqY3VOT3k5ejRGZDVVcDdRZDVXbTJNRGVqQlZjd0kwcEtzZlk1RmVCQndEUmFJNy1SZEc3dw?oc=5",
-   "source": "AllEars.Net",
-   "published": "2026-11-27T18:05:45Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nu Holdings (NU) Earnings Dates, Call Summary & Reports",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ObkpHc1p2SkFWVDZfVmRicWotQ1JySi1WTTlVNE9uWmFVbnZ6NnlXeFp5VWRuZ1NJRzBQNUY2LXV4ejJic2NRdER4bFFUZktwdlRRcFFB?oc=5",
-   "source": "TipRanks",
-   "published": "2026-11-27T18:00:02Z",
-   "tag": "on",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Amazon Is Selling $70 Adidas Cloudfoam Shoes for Just $21 Right Now",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3Z2NThRY2pPSTlZOE5KZ1FReFM4bTJSbWQxNjBFWkNQSmwwZ0ZweEd4VXkyNzZEM2ZFQ0FGeGRzX0V3MkxzX0dXaEViUXFpbTBwemZPOVUtRklhSTBWaWdVTjFFVF9nYUZvR1luek4yNk1KMG9odDlvcF9rMkFNaHViTGNFdw?oc=5",
-   "source": "Athlon Sports",
-   "published": "2026-11-27T17:52:07Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "IKEA Is Selling a $5 Heavy-Duty Storage Bag That Sports Parents and Campers Swear By",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKRnR4djNhTFNCSTJqcXNWeUZDWTEtdGxCekxkQUJoLUM5X1cxTUJnNU1QUFR1SnhFUkNJM2VJaGxYRjJfOEhjLVJsdzItLXhvSE1sS1FDZzBVT0pESUYwY0dIZWZ2SUc5TlJFVzg2bGVSX1k?oc=5",
-   "source": "Athlon Sports",
-   "published": "2026-11-27T17:51:32Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "adidas' Winter Tank Feels Like a Summer Runner",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5za3NMemFfb2tVSUF4N2daWDJid1doNXQzcXBQMENsejRoTDZFbUY4U29JUklWYzBkMzdvdkNBQmdva09SY2g4bXdBUEo3eDliWDYzMW9NLVhaT1BuR1lpbzJ6Tll0RDc2RnNaZmJR?oc=5",
-   "source": "Highsnobiety",
-   "published": "2026-11-27T17:40:00Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nike Opens First-ever Running Store on Shanghai’s Xinle Road",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObmlvV0tJYm1reGVQeUgxcUIyeU1Ia1pJczl3UWZ2VlF4aFNUQ2lZeDNvNHNBMWtPT0ZaWDNJTXNQbENqTHZRSTBXRWo0Y1BtSGdEVzdweUg2QkFNc1l3cWlHaWl3LXBsZ3pmSTRYaFVoVzdrbVhBSVBoZW1MWk9iR0wxWGZrTWVpVkVtdWs5NW5UejM0R00zS2tmX0kyTVJGRUFDOUkxVE1ITkMyMkRKaHl3WnA?oc=5",
-   "source": "WWD",
-   "published": "2026-11-27T17:36:48Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "\"แนะวางแผนเดินทางล่วงหน้า\" บช.น. แจ้งปิดจราจร 30 เส้นทาง กทม. รับการแข่งขันวิ่งมาราธอนระดับโลก \"Amazing Thailand Marathon Bangkok 2026\" ครั้งที่ 9 วันที่ 28-29 พ.ย.69 โดยมีนักวิ่งไทยและต่างชาติเข้าร่วมกว่า 71,435 คน จาก 92 ประเทศทั่วโลก อ่านเพิ่มเติม https://www.fm",
-   "url": "https://news.google.com/rss/articles/CBMi3AdBVV95cUxNZmtvM05NT0g1eE95SXFIaS04MmZwYkxBRW1qQXpfdUxablpVTktIUV9VVmlEUnV4S3A4dWE4eWVMRTdDWEJqMy1YMTJUUDl4ZmxaaW5NOHg1ZDlaMmgtaXljYU0xOC1UaTI2ZDBGdUhYdEIzQzFudVBnQTVoWWhyLUkwTUxzTkVlVm5TVnZFOWlCcFVVaXlwUnpqUGFISDIwRGI1b1JPTGw4eU9iQ0M1YUFWRlJfcHcwODZyUzZpUjJ2anpoNE8wS3VxVmE0SEY1QVNXSHVLYktTdkRPLTRIUlVHYks3X1ZrSGRzM2g4Q1hTaWRJV3NqWTZVbUFDVmY3Ym10RlZ3ZzNYRzltX2JaLVFQNlhnSVpRQjctUURPM25FZHctVGJNTXp2QmpCd1FVWEx1UVFmcnh5VmFONk5BRnBtZWpCS1NoTUxYWDJXUmgxckZWNzgybFhvd09SbllGQnc3TlcteFRhYmRTM2dXaHdOcHhOYUxOaTRObGdiZzF4MXZxRFl3VW9ZbWJBLVd1Y0RtZDBISW9wa2JGWFBwWFR3MkJPaEpYY2RPMzRncGkxX0ZrN295R1ctMXEtNXpqY01XNkEzSS1yUGpWZzlSRkR2OFpma1pVTnVQUDlNUnZxSjhYUDJmdGpRdDh1aDNBaGQwVzY1Ty1QeC1lQ0Y1RUN4NFhSS0F6VjF5eXUyaUtXcUo4cVVlb1lURjRSZ1FWOVB4T3V2bGlPWkRMZEVnX25pOVoxenZ0MHdpOS1jNFFvYWtpZ2JwWW8xazhIM3VTRW52WkJXNDZBSXQzNERTTVoxZExMVk5fc3RVUzl1ZGJiVDJVS0ljYWdtYVR4SzN5VFFvNVhBUmtKRnVJMEVDdmExekRuVFJNNTVFRERXUmpRTXZTWXdlczVxX2JLa2xiZTJrWFpQeVZFTW9ieG5QdU84QXlJNi1jTEZwZWQ0WnhucDJyMk9SZkRBUlhOZHVNdzNybk9SbTVqZmQzZUFndjhOVEkxV1QwWUNrQUF1UTNqMHVId1o0U2s2SV9xd0E1bXJSNjBFQXpGZmxZQnplQzVCVEdJUV9pa0tRX1lUVkN1aTVwYlg3MnJCV0NUREZiR190WVF0N0kzX012TlRCdnRYM0tTLVE3QUY2eUp1U1E0UnBJQVZSb0dua01CQl90RGY3Zi1TeDNBTzBHcFFLRjQ4aThlczluZERvbEh4OTJ2VkJkWVJrMjJkMThxNUhxQU1Nd3dKWEI3dFFkY0RDX0pDZkt5QWJRZzRHVjZzckpkQW1SYjdxd25ZUGI3elZ0T1ctdU1KZkJVWjk1?oc=5",
-   "source": "Facebook",
-   "published": "2026-11-27T17:33:24Z",
-   "tag": "market",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "An Orthopedic Surgeon Says These Fashion Sneakers Could Be Hurting Your Feet— Here Are 8 Pairs to Wear Instead",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSjhqUUxpb0ZtdW1QRXRGMVV3Z0R6cUh5LXpndmE4a1BWUkM5VmJObmF2YU04RjhCX29jdEtEUXJnalBIUEtKRTNiTWdRaUtvZ3hmNEFPeERpMWhmSjhDaml6RkczT2hKTXFWUUI5SHNUd25QS2VuNDJ1U2JSV29UdENEODA1aXUxSUtscUVYRXljQ2VNdTNtMQ?oc=5",
-   "source": "Real Simple",
-   "published": "2026-11-27T17:30:00Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Costco Has Highly Rated $80 Adidas Running Shoes on Sale for Just $32",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYzRXU1ZhMkdUSFd0QlhhanRaYndvT1BGdms3VUhhODU2NkY2YzVDbnJUcFFKS0xabUVBRV9Na2NrT2ZhUml4U2xlb1FxcnI4eTNiUHFZYUNobFlXaVd2TlM4VDB5WG9SUG9jdHRybEwydHZ3R0JXNG42RS1kb0piazRZaw?oc=5",
-   "source": "Athlon Sports",
-   "published": "2026-11-27T17:20:29Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Martine Rose’s Latest Nike Is All Business, With a Little Track and Field",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XT1lTU0l1R2VPbWsyZklneGFpMkhqeC1XVk9HZFhyNVZyeFlxMXJIZXJZQ193ek94S2dlMno0dnlRRjY1UmJncV9ZZXRsTDZ2dFdYd1RiNHh5ekNhY2NqUU9sLXpmcmtDcVZYM1E0a2YtdGRpLTRIM3FSbw?oc=5",
-   "source": "Hypebeast",
-   "published": "2026-11-27T17:20:05Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Top Apparel Stocks To Watch Now - November 27th",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNM3d1T1ZMdmM1VEVabVFsek9oMy16aEFqLVRfb0VteDJzRl9XSGl4cDFIN2d2TVJnNnlENzBKV3N2Q1RuSFIyODBBbVNCQS1fMGJJa2xudEkxcWo5al9RWldRRklEMmtWeGx4VlZTXy1LWXNEM3dzMkkwQkVpdlFxY09ZaFRBS2F6M0t3VGlrbGFCM09Gel9Qb2FTRGFjSmFhSUszczNiZw?oc=5",
-   "source": "MarketBeat",
-   "published": "2026-11-27T17:18:40Z",
-   "tag": "nike",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "What's in Shohei Ohtani's signature collection? Inside the Dodgers superstar's New Balance shoes apparel and more",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMy1mTHhMNGhSZ0tiY0Z0ZFZ1R2dXQy1tOURpVVRabG5ndUgta1dnWGF3MTRycGlJWVJyZjV2dWpadzdaMW1GSldjWGpXUHZEaFcwVXN2bnFjaUw4b3R1WTdmUENHSV9fTERhMzVadzF1ZVRpX0MtY2hDQzExX1Z6ZHl5MENTTlBmR2NEZ2FnM3VldUp1S2luUmJzYU05ZkdJd0JIdm1fbXNiS3k5cGc0elNwa09hS3NWa3ZuY183aHpZcldoVU1QTGtKSndhZw?oc=5",
-   "source": "Sportskeeda",
-   "published": "2026-11-27T17:14:00Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nike Shifts to Local Athletes and Communities",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQajFmbUpWV1YwSC1JZEdTODRHbUJ4OXZocXlfMkY0NzNMcmVpc3BUelJrYzZaa2lvWnhfekwyN1VSLUpudlNEZEtnOWFObkZETjN5QmU0LWItdElWUXdCek5lYnhhSTVockJNQVNRZmNJVHVOMDBldzJueld0MFQ3X28tcU5EcEZKRFc4aQ?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-27T17:13:47Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "P.V. Sindhu joins Run For Zero Hunger Cause, Event Ambassador for 11th Vedanta Pink City Half Marathon",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPdVdLU0c1cjRfSjd0bUNpeEJXYkJMcGtNR1p5TUpCc29mVXBEdjdkcjJwWEhFYXMxZEZYcDNLMjBwYnBiWVdQNVcxM2JLenhGSkx1T3NlNFR0cXRMQ21UQjdsTFlFcDFhYUxEZmVfdG5NMXVoY3dEQWNiV1dYbTBRejhDWlRCaU04enVSbllremc2Q1d2X1RjWjZ3Uk5uNDFGSTZaV3N4MlhCcDhvVzRhMU11dXdFeXZmLWx2UkdITFVKaGFGM1JrMkthVjc0cXlrbGRVcTd2TlU?oc=5",
-   "source": "India's News.Net",
-   "published": "2026-11-27T17:00:00Z",
-   "tag": "brooks",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Free People's Exclusive On Cloudmonster 3 Sneaker Just Dropped to 50% Off for Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYlhMc0dsb0hfVmF1Tzk5cHdQV3h3ZDRCbjRpbGtSSVBXTHJSR011NjZ6dmJtUjlLcmpiSUJQV3lzQkVKQ3RxR3BOcGVjZS11SVQybVBISlI3ZnhodHVETmEwVnBTVWc4M0pPb3dpdkhGNmdqNHBuYUNCV2szakFCNEhTeXBLWXoxTUNzeDIzcjNoMC1R?oc=5",
-   "source": "Yahoo",
-   "published": "2026-11-27T17:00:00Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Martine Rose x Nike Mr Trax Turns Track Spikes Into Lifestyle Sneakers",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hYnd3ZFZfWGtpRlRvSWJTOEZFVG1NaFgzbVUyZ0RkRFFFdXBMYzcwR2t1djAxODExV1lNdDlleFppVjJod0tZby1LajIwTVUwZ3VxdjA5NVg5VmEwcEUyZ2tmZHpXRVk?oc=5",
-   "source": "Sneaker Bar Detroit",
-   "published": "2026-11-27T16:57:29Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Invincible, Madness Drop Gel-Kayano 12.1 Shadow Fragments",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTkxTRkRxYUFvQWo1SDcxY1lIR3JWM1g4Y2hyb192YUFqcThheHYySEhZZHpGSEIyckRmc0tiVkF0Z1VGakVyZkhhSGhHMUFhTVZ0d1B4N1NFSjI1MnNHc0JiRjFyWGZmWHlkM0psZDQ3ejFFcHY5YkQ3LTFERkZERnZ1WEdZZw?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-27T16:51:17Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nordstrom’s Black Friday Sale Is Massive—Here’s What Editors Would Shop",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ2ZLRExQZzZRU0UyNC11bDRKakRBT3NuYlhZeFp5T3F2Rzk2dDdfazBkdy1PRDlwUmdDa0ZnMjkzQXZ2SmR3SFVHN0QyNHg4QzAwZnJpNG1LY0VCNnF0bXczQXBfaXhPVTM4Y3Zsb0h5VFJ5eTctcXZkQ2Uwb19GakdlbzhCVElS?oc=5",
-   "source": "ELLE",
-   "published": "2026-11-27T16:33:00Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Asics adds new foam and full rubber outsole to Gel-Cumulus 29 running shoe",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQelpNY012MFZlci1jSG1xNl9jNG9kb3UtdkUtOUU4TFRaVWpFUU9udzJRQ0ROU3lBZHhnSTNiUHdpNWNXcGI4MEJZSUw2YnJxdm1oZlVYWTRkMk9md3pNQk5MekJHR2loV3N6RjdPa2s4VXd5ZV9iMl9VTWVFdVhSN25uWGZpYWF5S3J0dEdydk9zLVdqYk9ISmY4ajlGRlFPWjN5RVJHVVNHeE5TcHZacGh5ejZxYXdTVHMtNFkxV3l0WlNoTDBZ?oc=5",
-   "source": "FashionUnited",
-   "published": "2026-11-27T16:15:32Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Tennis Equipment Market Size, Forecasts Report 2026-2035",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tN3N4aDFaOVhxR0htZVRBdElJNTAtNlluMFpyNUlNVFlBbW5UNmt4YWFQLVlfaEVwUUlMb0FCWFlCdVcwNTRBVnpRWmRhdTh3UVlwMXJqdW5VVkc3NXA1cEF0ekJ6S0dNaGtPeEtBTkFOM2VrTVRr?oc=5",
-   "source": "Global Market Insights Inc.",
-   "published": "2026-11-27T16:02:28Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Martine Rose’s Nike Trax SP Transforms Track Spikes Into Women’s Footwear",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGOThySGVhdU5QYW1UZVpTNmxkU2RoOC1PbUtNUGVXNW5nS3UyNFdtUU1QOTlaS2hOVHVZZjBnQlJZVldXSTRyaExybjU3MFBTckhYRTVsY1Rqckk4X1BVWWR1T2NQZ2U2YTVqR0dB0gFuQVVfeXFMUEY5OHJIZWF1TlBhbVRlWlM2bGRTZGg4LU9tS01QZVc1bmdLdTI0V21RTVA5OVpLaE5UdVlmMGdCUllWV1dJNHJoTHJuNTcwUFNySFhFNWxjVGpySThfUFVZZHVPY1BnZTZhNWpHR0E?oc=5",
-   "source": "Sneaker News",
-   "published": "2026-11-27T16:00:50Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "The Nike Pegasus 42 is one of our favorite running shoes and it’s just $65 for Black Friday, the lowest price it’s ever been",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOb3RBOEVhWmptY2w3NGE0d0pHVDNKbmMzcW81VXlwS1Q3S3JVMFF3QkY3V0YtTVRTNmFBWGQ5ZHluTkwxalNsNVlEOWdCbHZzMzlQN05JaF9sZi1jb0lkam1HVEJPUi0wbHpmRGFrcWJnOEp5c0hMZHZob0RPRWpZQlFtYU52ejFWUXVXZ2xPS1pINVRUYzg3SHh5Q0hzZjBjUnhzaDdwSHNCYTZybnVtNVRlZXN5enFxTkJyTi1aLWlMSG14bzdtazlURldIUEVYX29HZ05OaGFMb2c2dmQ0TmdHY2tRcmUtWm5TMi0xNHo3azVlOHhnQ0ln?oc=5",
-   "source": "Tom's Guide",
-   "published": "2026-11-27T15:58:50Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Deckers Outdoor Stock Outlook: Is Wall Street Bullish or Bearish?",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWElPUFAxQlFOY3RyUXZKb3dKeDVtOEFyWlN3V19lLTd6VTZMSjY0SDdNOXc2aWExSnRiMHN2N3E0b3ZVWldoVlJJaTJ5X3ljakhzcmVWUHlUNk1PRlI0VWNfQ1F1TnllaUxZM0NPYzU1X2NSNHF4VDJFZlJKRW1MZ05ocFozX2hMbEdlQTh3VlBnMENIdG5zSnphSUdyRHBy?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-27T15:47:43Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Asics brings Nimbus-style comfort to the €150 Cumulus",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORlp0cGpVYi1BMXd2SFE0ZVRMT1FSZXJzMWtOYnRUZDNpOWxLZ3Vqa0xlOVIzSmV5LTlmS0RVZl9XanNQYjhMa3QzdW5mVHlMZVo4aUowcXlHNWl5bFNVOVpqNlFxOEFVTGZ1S2RzSUJwWHMyakw4NjVDVU1zclY0WVdPUGQ4STBqdjMxdXQtdWlha2pSVkV5S2JGcXZwRjAwbzk4?oc=5",
-   "source": "Sporting Goods Intelligence Europe",
-   "published": "2026-11-27T15:43:34Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Bandit’s Rare Black Friday Sale Is Here—Shop the Running Gear Fashionable Runners Swear By",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Yajc4SWdSUnZBd0F5WE1uQ1BhZTFaRFFGZTF5eGkyZTNqZWtDX2lva0JUc0JhRndTcDFqSUVuY0xYX0NUcmdPOUJOdlhCUnJkWXhORlppOVdNZF8tckQ1WlRKRWJiR0pMSEY3OVUzbW9mM185NEJTNWtHUlRyQ0E?oc=5",
-   "source": "Runner's World",
-   "published": "2026-11-27T15:40:00Z",
-   "tag": "asics",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "PUMA Activate Nitro vs PUMA Fuse 4 | Versatility and Stability",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5WY2ZVb2swRDZSSi1FZE1hZmRpVFRsT1dvV2xnQ3JUSS1ZZjQyV3pVUy1HZHNqb3BsOWluZHVtS1g5QklLNENDRDJJZmEzZ0tvbVBGVDhyX01vV0pMaUowQTRiSE1mVERjQlFJcThn?oc=5",
-   "source": "That Fit Friend",
-   "published": "2026-11-27T15:37:35Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Walmart’s $37 Skechers Shoes Are Lightweight, Comfortable, and 44% Off in 6 Colors",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmNHdWhnOTRwVjA1U054YU5TZEVvVEtIR1hrUnZpM25od2ZJY2x4SVNSNEVwOGtHQktudURLQ3BvT21jZ2NTdGJTZ1JCNGlqTzl5cWhtNnlvakgxakQ2cW9NV01IZzBxN3luZ1hXZXNVVDIwRGtHVkQ3WjRtNGcxOHZoaHFSVHpSV2l3VU5vQ2hVdw?oc=5",
-   "source": "Athlon Sports",
-   "published": "2026-11-27T15:35:26Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Hoka Bondi 9 vs. Hoka Gaviota 6 | Which Max Cushion Trainer Is The One For You",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vOG1Fa0g0YzFrYjhFYUFoZnE5eHA1ZUJvQldkX2V5YTBueGhUb09TNjhURi1maS12NE44XzVjMElxcFlFcjI1c0JaTDVOQmxBUWJaZnB6N3NNUWQ2aFMtNmN2emJpM2luVXc?oc=5",
-   "source": "RunToTheFinish",
-   "published": "2026-11-27T15:33:43Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nike sets Dec. 17 for quarterly earnings release",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTdkalVBa3h3WmFlblBpSHlQQjA3ajlfNjZDeHlHcE5LaW80bDk2QzVkeGxjb2p0Rk1aRWFlbkQtZDBudUhjN1Jydm0zZE9KblZRN19qSFNVR2JkRER1UjJJbEhuWmx4ZVRUdHlBcmo3U3RLSUJVTkRGRHBKX21QR3pVRmdiM0dma0RfckFoQnJPM3NtS3c?oc=5",
-   "source": "beavertonbeat.com",
-   "published": "2026-11-27T15:31:01Z",
-   "tag": "nike",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Generac Holdings (GNRC) Up 0.3% Since Last Earnings Report: Can It Continue?",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSUtSbmhJWXllV1h6MDVndE50M2RUc2x0eTN3VUl2MklwRF9YUm85UVE3dFFFb0J4ME5oNTR0eGh3Z2N3RjdhX1BFQWxSVFVhQUJjNzlBY29SaFQwZE5NOTdVbnpSWklBRmx6RDFSVlMzNkJsSTM1WkNSYno2WnRfcGZXZ0xlUE14bG5ZZmZBSEJ1NVlz?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-27T15:30:26Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "New Balance's Retro Dad Shoe Has a Taste for Chocolate",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ19JVUtFRVc2WkRMOVpORUpCajBIWXZDc2h3bHpZdHQ0X0xJdGxkWVRudDVHOG94UEZGTnczV0hmZmVJVWJzRzhBQkhIMUUxeFN2NTV2clhGNURFdU1LYkFFdU90WjQteEVRbmZRVXYyRnI5eVRkaFVvYVZvV0V1ZXJ6V3ppeG1YckZtNA?oc=5",
-   "source": "Highsnobiety",
-   "published": "2026-11-27T15:27:15Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Best Gifts for Runners 2026: 22 Picks From Our Team",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96cm9xcE9qVXQ5MkJ4YXMtTWFyUnUxeVZMdEFFRXBMYmJVQ014Q3YwM3dQVUNNUGNpcUdkblN4MF92OEU4em5DWFJvNWJDaC1tUWVkMk1mNlU4ZGhqcGt6QzF3?oc=5",
-   "source": "Marathon Handbook",
-   "published": "2026-11-27T15:20:03Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Fashion For Good launches Project Footprints Unpacked scheme, supported by New Balance",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakIwcDJ4eUlmMS1CZUZ0MUNUdzN0cEtoZzF2azIxZWtiMFU2SmlCVERvVXFmYWlMamtaenFRbTZLUy16dXp6ak01RnVfTnVVUThqZVBqWHVNZWdfWFZBTF9Odm9UTVdRVFlwMDZiM1Fkd2hBN0RPbkdOUHl3S2NyVnNrNVNUaV9SdXlBSkNBZ0pIRl9GTDVWa0kzNU1Cb0NNRTZ5SjhmV3QxZ1JjN2VYanF2RkUzODNubmxNNGc2OUFuREF6T1NwOWJiUFlPZw?oc=5",
-   "source": "FashionNetwork - The World's Fashion Business News",
-   "published": "2026-11-27T15:11:34Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "The best Black Friday running deals to shop today – snap up huge savings on top shoes, apparel and tech",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQTBmM1Z1STluUTZ3clk0UTZTbXc3RzNrd2FqY2ZJZlJtOUVBbjc3cWZ0SzJxR0huRHZ0WFhXRTVMQ2pWVFZzQ2k3Z3RhbXc1Z0RhdEZ5TVhBTWp0OEdjWjAxT3FWZ0tEZWVoVU4wczhjU25WcjcyTTlfRkhZeHU2NlZ0LWxTUQ?oc=5",
-   "source": "Runner's World",
-   "published": "2026-11-27T15:06:17Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Editor’s Picks: Black Friday Running Deals",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaUswV3VtNUpHZjEzOFM2aUxubDd0a3NEZ0MyNTRGRjBwR0MtME9aam40V0c5ZG01dVdoSFktaHRSWk15V0tIRzZlSXdhOG1CTzEyWEZ5elRHYU1Ka1dSZXVnZGtWQzRNek9XRzFfaUoxeWo2ejhHNlpiQl9SY3BtRFRXLWg0S0k1RkJYNlBn?oc=5",
-   "source": "Canadian Running Magazine",
-   "published": "2026-11-27T15:06:10Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Adidas adipower Boost golf shoes",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VT2dja2dFcmtCdWdqM1h6WEFvaUw0TF9EdkZWdnE2R0NrREZLQjA3Yk1MVkc2dktjRDlLTHVSd3FWRjBQX3dYb2N5UEpBS0YxajJoR19HNEVvS0JQalVZYUNMVnlGSWVWVm82RA?oc=5",
-   "source": "GolfWRX",
-   "published": "2026-11-27T15:06:02Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "PUMA SE (PUM.F) stock price, news, quote and history",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSVHFlYmNSdVF5dEhlcnAxNFRWMVBlT0djeGF1Q0h4dnNQUnhBb0NDa191ZmQ1YWhCWTkxMWJIUmt2WDNiUWhlM2xSV004ZDJwUzd3?oc=5",
-   "source": "Yahoo Finance Singapore",
-   "published": "2026-11-27T15:05:25Z",
-   "tag": "adidas",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Kith Unveils \"Kithmas 2026\" Nike Air Max 95 Collection; Releases Dec. 11",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByNXI3MnJPcVVsak9qaGgwME9JRHgzVjNOYTdmdVZzd05kSWtaa2NDUDk3VHR4MktxN1poRE81T1U4V2hoSXFCbDMxRlhrREN2cGNGWHRwMlFLbmtTVmJkRA?oc=5",
-   "source": "House of Heat°",
-   "published": "2026-11-27T15:04:00Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nike Gyakusou Returns with Its First Collection Since 2021",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04c3NxdnlIcVNwMVJCUlpiYVRERDQycUplSUp5TzhoYXFpRDFLX0FOeEc1UVFPRnVwdGc4TVptcDNnMnpVSzdzRHJ5Q0lyc0xBbXo2UUI1cHZwWFFaZ2YtTg?oc=5",
-   "source": "Style Rave",
-   "published": "2026-11-27T14:59:43Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "JPMorgan Downgrades Adidas and Puma as 2027 Growth Concerns Mount",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQjRKYWRxVGFyemdHQ2EtWjBEekxsU1BZRUw1VTEwTTVrRlZvbEh1UEk4Y1lzRVJ3eTJEOURhbWk5aFVXTWMzVmRMSl90RTV4dENFcE1id3BvQWhCaXM1WVpwWGpZcXl5Nm9xM0JvR1dqMmhzM3NqanZOOVpmNzFKM0szZy02Wlp1QnhZSUV2WDN0TDlhNlhBcFg3SUVmcDdfcVlSTw?oc=5",
-   "source": "CoinCodex",
-   "published": "2026-11-27T14:55:00Z",
-   "tag": "market",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Best Trail Running Shoes of 2026",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mb3VteUpvMFVSRzdiM0htcEJDLWhjcjlqa0xWcHh0R3hHUUVUbnZJR0p5RjRnLVZBOHBaOUhuekI2T091Z042V2dNazNZWW5GTl9veUhvS1RvdmZS?oc=5",
-   "source": "iRunFar",
-   "published": "2026-11-27T14:53:12Z",
-   "tag": "nike",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "I’ve run two marathons in the Puma Fast-R Nitro Elite 3 — it’s my favorite racing shoe and almost 50% off in the Black Friday sales",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMmo1R1p0MGVsbUVBcGYyNVdwN0dtd3Q4U1FzZ2k5WUJucDMwdlhVRjlicjI1V3FZeEpmeHZ1OGk0Z0R2cUhsTlBPTmswSnpYNTNid014UVNhR29jbmN1YUFDRURIQmFqM2hZTnZjZzVNQkdLVG43Y0RXcGEzeUxBUzZnNmtKLWRjVEFnMVVXWWE5Nm50WmJsaVVjTV8wQWttc1l4T083UWUwNGNrRkZpNVQtSEc1LVlkc1A4RjhqbEpTbXFsazhqMDF3MnV1UUI0Z25hXzlVM2l5dUNzT3h2VVhpNzEzbjBzMC13RkZKU193cDNKeHFxa0ZneG50VDMteUJTX2Jnekc?oc=5",
-   "source": "Tom's Guide",
-   "published": "2026-11-27T14:50:44Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Macy's Pursues Luxury Strategy to Revive Department Store Business",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PSlIyem14MjdIb0JaMDh0dnJOZlBjNE96amZQWUNKVVdISmItRFRtR1FBNGl0cmJ5U1NRbzdrbmFYejVzc1AtVzBFMHZLZGpRQ1pXM05tNlptdDY1cHZfaUVQRmI3Zw?oc=5",
-   "source": "Demokratis.co.id",
-   "published": "2026-11-27T14:45:27Z",
-   "tag": "nike",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Brooks, Hoka, and Asics Walking Shoes Are Up to 47% Off for Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2ZTZEFTb3J4ckp6cFhzQ01mblJaclBwX0tQUmhIaVBOcklXZUJTSlBtUEhvRnB1U2hQeE9IYzF3WmExblNRZWNpLVVsdXFJSThVejhXelQ2RFF6NXRTOUNvdlloT0dCREVFdGI0ajlwUnRzQXNibUhfa3UxN09aWU84Y19iNlppRHNtVWJOYTNsY1Rq?oc=5",
-   "source": "Prevention",
-   "published": "2026-11-27T14:44:00Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "ขสมก. ปรับเส้นทางรถเมล์ 58 สาย เลี่ยงงานวิ่งมาราธอน 28-29 พ.ย. นี้",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16czVxbnpNVWEwcjFRTDRvZkRzYi1fLUMxcUVuUU9uRkNQWTh1NG5QeWFmdTZkYjlCSnpBNEFiNl93Q2NlWWxvZ0NuWUgza3o4ZFhmakhJV09hTmlFc19kbzNaUnZQdw?oc=5",
-   "source": "bangkokbiznews",
-   "published": "2026-11-27T14:41:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Puma builds a wider platform for its new Hyrox shoe",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT1JQXzZITXozV2RZTm9uMldWNGItV3FYWTIwMGhGblVOalVCNHhMMG1fLU0tTzdZWHZ6MkVEN1R1cmhSRXB4MlY3cEVrdFBvUFV0TTM2OTBPTlBqd1I0YzZIWjBzSGZUb3dzRzZHMzJ5Tzl3dzBzM3lpZGM3U0NkRzhOcFU3aEF2UUxObHlucWx3eGIxV1pYZ1ozWkkwUE1kWWc?oc=5",
-   "source": "Sporting Goods Intelligence Europe",
-   "published": "2026-11-27T14:38:42Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Macy’s $175 Water-Resistant Hooded Jacket Has 5 Pockets and Is on Sale for Just $53",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTUNnSHRkamtVbGdjMnQ2YUlWYXh0SzMwWVVHdFIzTDdRRF95OVkza1J2ZmV3T1VXbFpBc0dGWXhvbmJIZVJ5QXVrdEF2a2lOU01rOWFGRlR0bWh2QXRWUEs1VmVhNTRUM0RNX1NKMV9XdU1xVXhlblhURFFjVmlhbzhOaTFMWldUaXlZYmln?oc=5",
-   "source": "Athlon Sports",
-   "published": "2026-11-27T14:32:01Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Martine Rose Brings a Long, Pointed Toe to the Nike Trax Thin-Soled Shoe",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1eDRwaEpPZWVQN0ZRdXk1NnhYUXNOaFQzU2lCcy1rM0xiVjdpdnlqTWdGRWJKNU1oS0dPdkNHdWxha2V3NEVSWXhWdmYxVjZlOTRCRnZXV0hTZ2xDSzdiRzJETm9UOTA?oc=5",
-   "source": "House of Heat°",
-   "published": "2026-11-27T14:28:25Z",
-   "tag": "nike",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "JPMorgan Drops Stark Warning on Adidas, Puma Stocks",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR1FaOWtzOXRDSVZrdnFOVE5KTmxnMzNmakJMV2FMMC1ndEZGaDlkN3RjaHJtel9lWm52ajFNVkM0aUticHlsNmkxNHBQWEJlLXEwOXRtbjNTeW1IbFFaT1h0cHZGcmk2Y3FxMGJFNUx4enpBc1FVU0hvUDNUVVFfT3FPalY4dXJHUC1taGNaVlZKalFKUFhaeUQ5d3dUZHJwUHV1NmMwQm9RQXBjaG93?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T14:20:37Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Altra Running Promo Codes: Sneakers Are Up To 40% Off During The Black Friday Sale",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVFVzN0o3LTNlS3lWb1dZVl93WHp1SDFMaHJ2VkhkaU9hdXNJaTFZcWtmSjVTN1c3WHZicHpvcHgzODAxb2dCYW55bnd6b0hUWkFQTUFPejNVOGtJUWEyOGxaVE50WjlMUTdhQzROaTBpd1dFVVJkVVRkRHdmV0Z6S0FUcjFBRndqTzBFTDhLbEY?oc=5",
-   "source": "Forbes",
-   "published": "2026-11-27T14:00:00Z",
-   "tag": "altra",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nike's most hyped hiking shoe of 2026 is £100 for Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOURxLXlfeUQ4Rk1zcFFXRllLenVvVWs1cVo5VGFtZnhianRDY0NnOGM0SXJwM3lDSDV3d0c0a19vcjF0Q1UxN2pkYkZlVEs2MFE3NjYwRVNYT19iVGM2RmpOMFhOdDBENjBELUozT25PRXZES2FiQzhIcHpYTzFkaEd3VURTNFBsWlY0UHpDOFVGZ3UwSDZGbzkzQldDdnZjMzdaSFhR?oc=5",
-   "source": "British GQ",
-   "published": "2026-11-27T13:52:41Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Walmart’s Stylish $8 Sweatshirts Are a Cozy Winter Layer and Come in 10 Gorgeous Colors",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUHpmNE4ySWp3SGJGUnUwcl94SHlWbEhZWTJKNU92a2RkMTh2dFA0eXJtbTVvT0lhRVJ2TzROV1dYVDJhb29iNWZDOW1La0dYWEt3RUNGbHNteGtXUWtBOVV2aF9jLXdkaDQyaUliN09ZMUlLeE51UUp3RVM4MkVYcUk1SVpwSDZ1VUxhaXlOVWhRYVRZWjY0eg?oc=5",
-   "source": "Athlon Sports",
-   "published": "2026-11-27T13:50:07Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Our Top-Tested Walking Shoes Are Up to 50% Off for Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObjlyWUJxN0ZVdVJYUUVCMDBfbHlpTDVTR1JPRnlIOG5KRkpHMFJxYXVKeHFveXp4bkNRcWJaTF9nSjRmQjd3RFZ5REEtNDJKaGVyUUxkaEZsdTRwQ0pkV19nSXdGUzZab29MZDI4VUlnMW92WE1VOWpvM09rbjRwN0dyOW5JNjZYRmFvRU9kcFZTNUxa?oc=5",
-   "source": "Yahoo",
-   "published": "2026-11-27T13:45:15Z",
-   "tag": "brooks",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Should Value Investors Buy JAKKS Pacific (JAKK) Stock?",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVkd6M09VTlk1WXV3ZFFMY0FneVA3QU9WNEE3MThRaEpCWjhuQ3o2RXVJR2NUM0w3TDJNSExRY0tqcV9NV21oeWM1MGxibVVoVms0RTE1ZWREYi13V0hVVXVDUzR6aHBLYnl4akVIVFhlWWhHakszLUdWakRlNW9iTUZEeWtGMEdiLXc?oc=5",
-   "source": "Yahoo Finance Australia",
-   "published": "2026-11-27T13:40:04Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Adidas releases Marvel colorways of Edwards’ signature shoe",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEdwb01EakllTGRVZlpvLVhQcm1NMkFJdlM2M2JrZVkxUEUtWGx4TXQ3NFFWaXJLeVBIVWExUEsyMXpwbDZSU3lZdmIyVElKNTF1R0ZzREhLeTRHZEF2VDN6SlB6OXdHTnF5V19NMkMyZzNRZ0hsNzF4a0h5a0Zqd3dodFd5U2dJWmh3MklYemNqQkxPaEV1QnYxNjVnRWI0b3lraXNsZzloYVU?oc=5",
-   "source": "Sporting Goods Intelligence Europe",
-   "published": "2026-11-27T13:38:39Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "We Tested 70+ Sneakers—10 Best Black Friday Deals on Brooks, Adidas, HOKA",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUUVCb01OcnVHY1NkQTg0YzBic0FtU2cyMzRaVEJkblkzOF8za2s3Mk1Nd3g2Uy1WSlB6bnFyOWRGX3ptWWh6RVU2dmt5aXNhRWw3eWJRd2Z6QUJnSzgzbWs4WnI1NUFFaEIwc3FzNGJBNGFiTkJUb2o0SXBhUTE3SXdzRG4wWkdZM3c?oc=5",
-   "source": "Good Housekeeping",
-   "published": "2026-11-27T13:35:09Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "The Nike Black Friday sale is on – save up to 50% on top-rated running shoes and apparel right now",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSkh0SDQ0bmpmVUxoU3EzVnc1aGV0M1lPNS1UY3FkODVXd1c3cjFfN0dHMjd4T1Vkc1JabDBrVFZJa29rZU9nVFNoNFItNU1iZUNmenM3NWRnTWpXay1ISHlyaEg1NGZrQWhBeGJYdl9BZ0RjcnlkejFjMTVVM3RnZG1n?oc=5",
-   "source": "Runner's World",
-   "published": "2026-11-27T13:25:52Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Saucony Black Friday Sale: 25% Off Almost Everything",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80Ry1yNWtnQ0RZZkFfemNKb0tqVGd5TkxJTXR5T0JUMTlRc1VsWGtzZzdwV0tiblFBel84N282T2VVMUxDNk0zVUd5ODVJMWdVYTZIXzVFSERVTzJ4SG1nZ3REN0lDNFZOdjVWajdUaW9FR1ROczEwNGpTbEo5QXc?oc=5",
-   "source": "BOXROX",
-   "published": "2026-11-27T13:20:40Z",
-   "tag": "saucony",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "JW Anderson Debuts Its First Sneaker in the Anchor Silhouette",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ORkdOc2djWVVrZVRSY0NIQzVWaWhPZHRfa0JORUdueTVXaWs1T2NIcmdRQ2ZwVTBScFNHYWZqX3dNVUo2SFI3dDRmd2kyRlc5NlJUVUJYQ2stLXI5VzUwU3AyZGtQeTNRUTZuT3BUX0lCRnM4cTRiNHFBNjI?oc=5",
-   "source": "KicksUnderCost",
-   "published": "2026-11-27T13:19:37Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Nike Is Not Dead: What Survives When the Numbers Fade | by Shi Young Suh | Market Strategist | Nov, 2026",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkMxTjkxWHA5bmg5NXZ1aU9kazIxc010MFBfUDZaZk1TWWFxWFJxdWYwajhOM3lSZnRzQW56ZG9McW9OQ0lVUVVLZG9NTHlLeWMzeWhVMndlSXZ4NTBmN1M0eF9NSWpjNFNvVVhuWXYyN095NjY2OHduak1uQlNVU3c4dXRyY3RQWFdzRG9wdTRrclpRT1BTYlZVZlRGaExzR2RGTEFn?oc=5",
-   "source": "DataDrivenInvestor",
-   "published": "2026-11-27T13:16:40Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Altra's speedy trainer isn't zero-drop, but here's why I love it",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WWlFLVzREOUxLUjdFdlJLYWcxbFAyb3Z4ZGZZb2o1VHZtZ1A1RmdnOTIzOEEwa3BZV0lTU0xhb0NwVEVkcHRTMVVFU1RpNTJCeERBNmQwNC10NzBwbnpMMnY5MTNUa1FOWHFRMTJvSy05M1hCRHhwLQ?oc=5",
-   "source": "Believe in the Run",
-   "published": "2026-11-27T13:12:06Z",
-   "tag": "altra",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Nike's Year of the Goat AF1 Is a Different Breed",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqd08xX2ZfVktocWg3d2Q0S20ybk1GSXpNamliZjVqTkxwUmQtM3k0NHg3R3VxVUlIUS1mU2syTzB2T0RPRVNkT2g2aGtwOEZacm1uQWVtWkxWd3pUa0NIY2RtUy11RFZYZERuUGg5ZENKMzZGc1Rvc2Jn?oc=5",
-   "source": "Highsnobiety",
-   "published": "2026-11-27T13:10:00Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "The Best Nike Sneakers Releasing in December",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM0wtTG1vc2JIOWw2TUpsei1XeFMtYUQtUTJOS0FLa2VLYVhPTkFDNkNjYjUyYjJMa2JWQzUxbFdtbVhyR2pfanBXSmV3VkxWTVpVb2dfTF9vc2ttcDlmVTFwRnJ1dkdZUmVvQXJ5QU5EZnZSNmJjSTh0OXc0SHFEVGNiTEVvWFBMZVdybUxTdW1ObVpJNjVfNlF5cjNRdUZDNUVFb01R?oc=5",
-   "source": "WWD",
-   "published": "2026-11-27T13:03:28Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Green Diesel Market Expansion Fueled by Increasing Industry Demand Until 2030",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaTlKcnVBZEc1cUdzMUM0VVJpZ3B5ZkVwNmR1d2wyancwd0xmZ3JrN3lBUG1UNkJCcllXWDkwTUtBQktJcnFnYW5KWDRuNzBoeDJ5UmVvR2NZOFMwMmhRU1pfaFphVGdxemZuMVJWNG5tdkp0RTFkSHptMy02dmU2b0RGcm0xWFlBVUdKelNkR1ZFNk1vZndtMVJQZw?oc=5",
-   "source": "openPR.com",
-   "published": "2026-11-27T13:03:12Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "On Holding AG (ONON) is Attracting Investor Attention: Here is What You Should Know",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYnI1Q3hRVGdyaVR0YUNmZ2dmZzctRlljSEF5S0h3Sm12RFhKdEtPV1JUYVRENmprbEh4VXdJRDBZallIZXd0SFlmR1llZVdhcXRNSVl3WVRDV0JJOHR4aFBaZTR3QnBzaXBJOUdXUUl5Wk9uaFdYZWI2NTllYTdJWlhCRDVGb0FyQ0Uyc0FqMi1zMFUxWHNDZkdrTVhRUk9GdUE?oc=5",
-   "source": "Yahoo Finance",
-   "published": "2026-11-27T13:00:04Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "This is the best cheap running shoe ever, and you need a pair",
-   "url": "https://believeintherun.com/shoe-reviews/361-degrees-mega3-pro-review/",
-   "source": "Believe in the Run",
-   "published": "2026-11-27T13:00:00Z",
-   "tag": "market",
-   "tags": [],
-   "stype": "review",
-   "via": "believeintherun",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Dakota Johnson and Kaia Gerber Agree: Nike V2K Sneakers Are Black Friday's Hot-Ticket Item",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVI4cWV0Q2tQeW5jY21ZS09PVHBkU3l4OWVudGkyNjdZd05DdHVIVGJPT01obEpHck0yVXgxUVQ4dUwwT0RNTnFvNVMxc015U2JCNmUzekRYSTJsandFX0FkMndTenZtNTRwZ1ljOGRHdjFOSUZVWU5GQS1oUnBsR1lnR1QtT3BNNzhwMnZxRnJfZWp5NHAwUUQ0emlBaHVUR3VaYnZVQUFlYTlYM1lXVm02d08?oc=5",
-   "source": "Marie Claire",
-   "published": "2026-11-27T13:00:00Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Aeso Holding Limited Reports Earnings Results for the Half Year Ended September 30, 2026",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcDFsTXF1YmV5elhzR1JHQ1VZOWlSTmRDRWh6aEEzVllJSGFrMW50SHh0cFdXc3REbUptaE1RZmNXYVR4aEFMMFZjUDZ4R1JWV1hKVUQ2LUVfbFk3bXhnUUZXd0VFUGtuYmxCOHZPWnlOazVJZlZOSjRhSTMtby1pemlUZTg5REZQTkxsVWViZXdvSDFXRmJTa0VRamhMelNvUzQ2RUNQVWFiaEJBdFA5MkFqaDduMmwzTGhWQ05iNDRJNVF2d2Z0cVNUU2xFYVdDakFJNnkzaw?oc=5",
-   "source": "www.marketscreener.com",
-   "published": "2026-11-27T12:37:00Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Brooks Running returns to India after 2.5 years with a Flipkart launch",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbG5tYXF0ZnhKV2E2djFid2RqekJMQnF5ZF9lUUpqVzlyRmNtM1MyLVRQNXVuSFotMlR5czV3MEdlTUZ5ZHFZVFR5Snl0NGdRdjVkck5PbkhBRWc1OG4tNVpEMS1wMUJjczZ6UHFRQmVkbkY3OURiSEVNVF9BVFdaQjJUMGJEcG13MVB2c0JMUmdRNzB2TTNZOENlSm8zUmNwTW5RQjU2eHo0eWJI0gGyAUFVX3lxTFByUkZpc1hYaERicE1CZHNuUXhoZjhRcHBkejBzajNzMTQwYk5NZG4yZ0Y4M3NZamoyVVR4bmFudEE3SjZ6amZIWld6TWR4R2RNWlZDT3RPMFlLYnRoUXBMMTlLLUZUeXV6eXFfQzB5TVh4bW5tREZ5bGthb2JhVlIzeVU4czdSY0FfNTA1YUFyLTZ3bjRSUl9kQmhFUS1ZNnVOa3Zja2dzaEt1al9oV05oa3c?oc=5",
-   "source": "Indian Sports Home",
-   "published": "2026-11-27T12:30:07Z",
-   "tag": "brooks",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Earnings To Watch: CTBC Financial Holding Co Ltd (TPE:2891) Q3 2",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdDlyNllFOXB4UlhheXJSa1lSTXZLSmhvUFBSaGpjMXZELWdMb182SEhEQkhNWm05aGw1S01kYjBnNl9QbUtGb1RqMFJrdGVyRWhZVmNpNmpNanVQRktLOElsR1lvOURndnVPMzBncF9ETDAxRmx0SG9qU1RxeExtb21RbTlUcXM2TTRKYjBwWDZEZG5UNk5ENWdtM1QwZVhEdkVYZ1FxSF9nQzhWdTBoMDUwbi1UajBzNDR5YXVfcXZuMzVtSlN3?oc=5",
-   "source": "GuruFocus",
-   "published": "2026-11-27T12:27:18Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "PayPal Holdings (PYPL) Q1 2026 Earnings Call Transcript",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6a0pzWDdmVUIySGNCQjloLXpWNWtpN2tVcWstZjhYUEFWTEFSQ09TNXdkSjVYeWd6ZlROaVp2LUNCbVdKbWMyNW5ZeGt0VWlCUEdfczNHNThIUDgyUk1uck05alZxY3NJR2ZGQkZn?oc=5",
-   "source": "Fortune",
-   "published": "2026-11-27T12:26:26Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "12 comfortable walking shoes under £50 to shop for better support in the Black Friday sale",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTHJqYTNSZUkzSFRFTzBteW1JRTNqMktlWXllZnY0eXhTaHVkQjNYUXM1Wm5LU1dYa2lzemMzdWVadEhhMDZqRmUxd3BoMHF1akVWbE5hcHNYLXA5bzdsTU03bGk0LUdZVHpFZzVkWWNMbnFacEVYNU12WmVnWDJQVFVFWk1aYXhka29HeEMwVWQtaklNTzBr?oc=5",
-   "source": "Woman & Home",
-   "published": "2026-11-27T12:20:44Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "| Ten x You targets ₹100 cr revenue: Can it challenge sportswear giants?",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWWpDQ2hkblhXQ01NZTVxSWVRZW96MC1jbXBpRWxzdng2SGdIMk02X1hpUDlyeGFPMGNhZFlQdkxRbXc3VW50Y1FpYm4ySXVGMzNJMnZaLTZabExJM3pQMFJ2SFc0c0RVVDZhOFVHaHp2ZVFIcVRucXRjWVVZSUFYM3lxRzN2cGs3ZWFHX0lselpabFgwckFXUnJDOW5qR29Yc3F3eFZLNll1NTBsVHJobHpYSk9sZ0s3YXR4NUgyTEx3MUtuSWI4ZnQ2NjBoWEltZ3JlTTVHang4YjlaanNLcG9aLW5RZ3RjdFFsdA?oc=5",
-   "source": "Fibre2Fashion",
-   "published": "2026-11-27T12:14:49Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Price to earnings ratio of Cris-Tim Family Holding S.A. – BVB:CFH",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ1FSTEZTbndXVDNSSzY4UlNuRG81SXdERW0xc0ZiYzY3Q1Z4RkdDWU0wZlFjenFTLWNEUk9DQ2ZIT2l3cmtCVjRhMEI0czB6bXIxMWVrRl93LUpiSE94cXhibW9mUWhtdmZIS3RGelRmcmplM3kydE5CTVZmVTlZZ2ZKdWVWYWFTUUlXRWsyVVlJSEt1RlZV?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T12:13:31Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "It took 25 years for these New Balance trainers to make it out of the archive",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdWdNQjhCNjdrMlNrckhhQmVFSFNIZURRVkxNdTJPN255MDZSTVZwcFhPRkRzMzVOV0ZuaDRzeGNjOTlrNFNMSGlfMkVVNEdMNnVuckFtVVNyUERuTE4xeGJvdHR4a0xtbF9hYmphRlBSUU1IT2VlZ0RFYmVCZDVkaWpMREhzUQ?oc=5",
-   "source": "British GQ",
-   "published": "2026-11-27T12:12:31Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "5 Statement Party Dresses For Women You Will Actually Want To Rewear All Year",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMnMwYVZ2T0Mwc0FtYlUxTFhkMkl1V3BXUGl2d3JOd0lCZ1h2SmJpdlY1LVh2T0JzVDNmWng2OVNoRzRuNDVJRWdyUUdYd0lLS2VFSm9WR0xuZFMwRjY1MjV1cGtpd25yYUgxYV9LQXcyRjRnM0NOU2QyRW9HVkI4WngtdEdpSXNfU2duRGVxWU15Ui1vaWJZdmV2blhqNTU0VTY3bGpLUzVDbmxrYno5emthZGQ2THlxTEtKRXRjMGtiRDE3YlRQT0VWc9IB0gFBVV95cUxNQkgxUkJSSU1jcTBFM0lOU0ViM3dXV1hodzZmR3NBaGVPbU01bGMyekN4Y0pNNWg3VVZBTVFNc05EMGFxY0F4eElyYXFqZ3dmWWRvSElLV1g0VVhJVlVQRUUxMTlKbGlHU3d0bmdYelNwMFlLS1BUeEZOY2VnXzEzTmJIaHh4dGRSaDR1Q0lVcURpZ2xoZlcxQy1HQUpITlJTZkg1T0dVNDVaUGExeTFTbmlCRlphZUs0MFpTSGRHMDc2N1ktaGZleGNTU0JFTFlsWUE?oc=5",
-   "source": "Herzindagi",
-   "published": "2026-11-27T12:05:34Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Asian footwears pays tribute to artisans shaping India's footwear industry on International Shoemaker Day",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xV1BBZm1pVEF6M0RPMDVhMzl2dlowUlBvYXE3NVNaWkJCQ1MxVlE0WXl5dVpYUU0wcnBkMWpLb0Nwb1VtTFJXZzktSF8xTDU1YTZaVEZYWjJLcHZxSFl3c28xeEM?oc=5",
-   "source": "IFAB MEDIA",
-   "published": "2026-11-27T12:05:23Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Asics' new Gel-Kayano 12.1 just went stealth mode",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWnR6aHlES2QzdHZqZWZHcFlGTnhpX1JYMzlVcndNWFQ2ZHhtTGxhVkxhbWZNUlg4VDVUYkJxQk5obmJjY1RCc3R3TXQzMDZVSllxdTNRUzdoWHVvUzFTRVJMT2w3YlRQMk5TS1FkOG5HZTZxUDJCZENxOFpGeWNPYkN2SVBmZDhMUkJlSzJuQTlMa3NScmc?oc=5",
-   "source": "British GQ",
-   "published": "2026-11-27T12:02:40Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "For Nike, a comeback is a marathon and not a sprint",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ0loQmhwbVdIZnRvNUtzUjZwUUswaVJjaTlzUktMX2VHbkNzQkxIOGVjOHVuZ1MtX2RpSWhTMUVrcHJpNWZBY1kzZEtUZU1EYmdIMXNZeWRBdmRkNUIxWGlEaEdQdU5XNnNNRlYzVVRlREdNQlpRRFlsSmNteVNXaHlsT2Vkb0ZZLXc?oc=5",
-   "source": "Yahoo Finance UK",
-   "published": "2026-11-27T12:00:15Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "AVXL Q4'26 Earnings: EPS estimate is (0.11) USD",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMy1PNFhXcU1kRUFXaTJGZmE5MHFrNjFYTHd4c2JRR3BpMFZSb1VnSlhseVdPZHRsek0yLTh1TDdSeThCMGJpVlpSTDVvTDhhOU9hWV9sajI0TEFFeVRJV1FrYVJUWGVYTGRnMDdvRjk2RUlDMWNfVGl2ZTJIMWVfMHVmQlVuSldDQVNUNk9oblFwVTRmRWc0anRuOE0wVWU0MUN0RFFJS1puUQ?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T12:00:00Z",
-   "tag": "puma",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Nike stock at 13-year low as comeback plan unveiled",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMjNucWFUWG5ZS3BNZ0NvQnZfbklsaUU5RW5hOWxNUUlkM1Z4VmtqRHVOcVlwejhleXZ3X2l5Y3hhVTRfNHEyUnZYNnBEaDcyZEwyZ0pXdFVIVWcydU1xUm1VWDR6V1huQ3d6ZmxfVkJETVJKbEZRZWc1RlhxRFhuS1FnYlpKQThVS0poaFpGZm5IR2paS3RoV3JnYlpvdHpiNko5TkJ6bWJsQkhReHVLSFpILW9rRjNXT3kwc3RaeVp2WENfd3NF?oc=5",
-   "source": "WJRT ABC12",
-   "published": "2026-11-27T12:00:00Z",
-   "tag": "brooks",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "The Seven Best Nike Sneakers to Cop This Black Friday",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tYm9JRjJPdV9pXzRHVm9CVTNXLW5OU2xscVhiYmdsaFl5a3NmTzYxSml0NHd2Njg2SDJOWEZiN3JSRlRmV2JMUzAwRFVmMjhZR1NxTmIwTEVMTGtodmFDTVZqa2dFbGcwS3BFdXkxTGN2RzRKY1Iybw?oc=5",
-   "source": "Highsnobiety",
-   "published": "2026-11-27T11:57:06Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Antibacterial Finishing Agents Market To 2035: Medical Textiles and Hygiene Drive Growth - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVXl1NlExdXVyMzBQQ3FiTS1hQUppLVlsZVNTS25VX2xUQ2o0cjJnaUIxQkl3c3NfY1g3cEdYWVRNck1XdF9MYV9Xb1BtSnEySVZRSXUyamdMYWFGdXVOZlNxejdmMTBudzM1d3FxZXBWR2hUT1VOS1JQVjRpbG1vUEd2anpuVUl3VXU4dXhlR2lueGYzVkFoSi1jWjhpOGlJRWVublZGRmdvbFROS3R6R0I4RENwWks1TjNyeGxJdHdQQlhsWDMxU21YcTE0M0JKWVVKX2FB?oc=5",
-   "source": "IndexBox",
-   "published": "2026-11-27T11:51:05Z",
-   "tag": "market",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "9 of the best Hoka running shoes have Black Friday price drops — save on the Clifton, Bondi, Mach and more",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOEsyd1VMQzhpQmdvQ2dZWGxCVHlPTzBqVzg3X2g4cU8yRUgyQ1lEUUNSMmNDM1drMzB5Tm1BT2k2M2ZzQ2I4NE1tLS14VFhOc3NlY1JlVGlESF9ka0tkdmVGRjZKMkJZdWJCSHNUNGQ2ZzJZeU5XMExJVmV2Y25LSg?oc=5",
-   "source": "Tom's Guide",
-   "published": "2026-11-27T11:27:36Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Fabric Laminating Machines Market to Accelerate by 2035, Driven by Automotive and Technical Textile Demand",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORkNjNkliLWtHZnZjazlUOUozczdGU0ZvMFE2R1ptR1haendmRTd6MWFRN0FsdjFzTDJsTGVZdGtVQm0zOWVETFVTU1VZczJHS3VLTUhUTHdzMzlXQjl2T1dldk1IRjNsMEh3LTVYRDRpLVN6eHdLeldCNWVmTGFTSHFLSGVkdWJqNURRQjVPUVQtRGtOb3NielFiNmdUaHZvUENmcHQtd1FsbXlDRVJWU0xGVU9KUFRVTnlqV3lleGx3U1M3R1lpenZVQnl0WTJl?oc=5",
-   "source": "IndexBox",
-   "published": "2026-11-27T11:26:05Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Hydrophilic Finishes Market To 2035: Medical Textile Hygiene Demand Drives Growth - News and Statistics",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmkwLXFUZ25MU0llMGNuYUlCOVJ6UHhHdzdVZWUtS0dzYTl0eDg3Q2pnVHRNZVJuQWZhQm5wTU15UmRuRWVkYkFVX1B1QkFOQmc1SnZ6TXllWXFidnZMVjhXeU5qc1hIdVhUMEQzOG9EX1A4d1plV042cndHUEVTTkpCRktjWWFhb21GZHl2c0I5VW5WVVU2Q1o5MFRnUlRPVEdQb3p4M01qUEU3LWduY1V3U2dvQQ?oc=5",
-   "source": "IndexBox",
-   "published": "2026-11-27T11:11:04Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "I'm A Shoe Snob. These Are The Black Friday Deals Worth Shopping.",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcjdnQkdVSUNwSDZnWWlwbjRzc2s5eDdPUzhLU0s4Sl9Ld0tmMFFUR054T3djbUtZS3NxZi1UMkpueWhiMXBnQmxlcXJwbFg5NFZhZUp3NlhzcXJWZWR0SkVWUThlc1JOQlZWNWZ1amJzRmV5V2ZnQXVGbmJLWUVnQzdNTzNHX0JXWV9IZDI5STBVTGfSAZgBQVVfeXFMTTczWTJFSF82azZLNm5GQWV1TFdvaVpfS3VPcEtSTHFhSVF1aThCbzJVZjRhS3lUT0FCU0hEb2duVTBPUzhqWm5fTlh4MVRMWUpPc0dXaEwyVFFtLWdoWlM5VW9aQ0FaYlF6LVBUZU1KenNMSlE3ck1fYVJTeVNXOTVVTmF5UTRaaXhnaktBTWxaY1k5RU5IMng?oc=5",
-   "source": "HuffPost",
-   "published": "2026-11-27T11:00:19Z",
-   "tag": "hoka",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Nike’s Legendary Jordan 4 Is Proof That You Can’t Beat the Original",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oeU1IYTVuUC1qNDQ4aDhBcENPcVFHY3RmV2VoV0VPYnA4aGZLcU84a3JROUJnMEpPN0Zfd2NOOUVvMU00SkpQR0dpSmVHSVFjM00xREEtLVRrbkVTOXNGemZnVlhpcGpDeWc?oc=5",
-   "source": "Highsnobiety",
-   "published": "2026-11-27T11:00:00Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "From Ballerinas to Mary Janes, the Biggest Sneaker Trends of 2026 Are Also the Best Black Friday Sales",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdEpRVV9MRnh3WDd0aXpJRFBLYVd1WVFhX3QtZjdWdElTMl9PNVBVSVBodlFtYVJzY2NvcVE0Wl84OTNha2pjLVVQcFhNOVhyMzRoZWpRTnZ2dldEUjJWeElnOWp2aG5OTTB0YklQbW02bHFNOVZZeEtBZThkWmtjR3ZEckFmZmp5eTEyd29yU1pGYkE?oc=5",
-   "source": "Marie Claire",
-   "published": "2026-11-27T11:00:00Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Run, don't walk! I've found On sneakers for less than $100 in this Black Friday sale",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMDktU1htTHVST3BjdElzZ3BmQ1M0Um03MnlzNzFPVjJqSkhDNlN4ODlnYmJyWFdoNEFTdWVCb2l4QTU3SFV1VVlPZHRCYWZsSFhZUUZLQnkyQVE5RTkwZ0JuOV9OX0pTS2pOdFNKOXVGZHJzSnpxOUNmUjRnTGZYRTNwWi1MdUNrUW1JTmM2VFExVHdW?oc=5",
-   "source": "Tom's Guide",
-   "published": "2026-11-27T10:59:55Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "กทม. แจ้งปิดจราจรหลายสาย 28-29 พ.ย. 69 งานวิ่ง “Amazing Thailand Marathon Bangkok 2026”",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ0RjUjV1Wlk1ZGRwYzFEaGJxdXBVd3FIZkpSZnh4ekZ0T1Y4SGVyQkkwdmx1WEExY2lyRzhTaURJejFaUlduczlWLW9Ba1NVTkt5RXdReVZmX0hYWE5oMjFrb0xGUVhVR0R0VXlZTUppREpadm9lSkxRbThZeExYeVp3cVRnTGxabUE?oc=5",
-   "source": "pptvhd36",
-   "published": "2026-11-27T10:59:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "คาดว่าการแข่งขันวิ่งมาราธอน VnExpress Marathon Hanoi Midnight 2026 จะดึงดูดนักกีฬาถึง 12,000 คน",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOODBaUGczbWVFNlRSbzBndkRXdHFxemFsc0ZxSVY3LXhWd01IT2RQcjZVaGVPTE00aXl2Tk55MWNsYkNsN0NfU2VqdU80RDdrRTlBc05RVXdwRXNfaVNaT1dDY3V1eEZFMzRFbFc5WHYyTWgyWHp5b3NaMnJMNHZjQjlWRjVmY2Z0dUtia3JUQ0ZlaXJVbHVPYQ?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-11-27T10:58:53Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "UGG Black Friday sale lists $89.99 Tasman II, adds member offer",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNT0RfQl9TaGF2SEZwVEtWME45bnpMTWxqT0VIajR6cnFLSzhwS0FEbjBEeXJzSzNoRUR1cFAyZjNRQjdxRTNKdE5ITktQSTRmQ29PTXpWUXlOajlybVNzclpMVV9OeDIxWE50QThmTzBhVkZZZjJmanBhZHo2OE40STBNMDdJM3RHSkFsWV94V0pzQ25GcDZKY0VnX01kelU5Z29nWWEwTjNnS3dk?oc=5",
-   "source": "finchannel",
-   "published": "2026-11-27T10:57:21Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Matt’s Top 5 Shoes of 2026",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBydG5UR1hEa1RTcERHREhFeWp2bEJCWnZmcDdLLXpqRzJyaWl1RTBxdkNYODVMcU1ra1lrZ29iYnZWWVZST2h6OFZIQi1VRnhPWC1jNV9jcWdnOTFfcUg4?oc=5",
-   "source": "Doctors of Running",
-   "published": "2026-11-27T10:42:00Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "[Cowealth Medical Holding FY2026 Q3 Earnings Call] Gross Margin Rebounds for Third Straight Quarter to 17.78%; Net Value Per Share of NT$40.85 Outpaces Peers",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8xejdzV0NlTTdwVzVLcE5CMFp2blZYZUU3eDNGUjFlTFkwMXNZZjRGbVktb3Vfa2p1SUpWak02UW5sR0VtWGhpc0wybFlycV91Y29LT3VPUk5IZ0k0bW5wSkFn?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-11-27T10:34:00Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "【FIT Holding FY2026 Q3 Earnings Call】Disposal of AcBel Stake Lifts First-Half EPS to NT$5.05, Swinging to Profit, but Core Operating Income Falls 9.6% Year-on-Year",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02MFN2bmhqS0dKcDJqeE10T1o3akVrOEh1NEtCbDI0OFFHSVpVNWZ2cmc4Rkh6REpVNURzbDZvV09wZUhfaERJOGUzRjNnRmoyMjEySTZLQkczaHV6UDJkalJB?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-11-27T10:34:00Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "【First Financial Holding FY2026 Q3 Earnings Call】First Nine Months Net Profit Hits NT$26.225 Billion, a Record for the Period, Up 26.9% Year-on-Year; Non-Bank Subsidiaries' Profit Surges 188%, Lifting Their Share to 14%",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wQTVBcnE2RlFWai1hc3diUmZ2dF9EZVhJdkNLQkcxb2I1OGVLS0VTMWVwa250UEpvRm9PMlpXOGtFcXdSdmZ4XzRzT1FyQ0dzQmVYdk5iZWZvM0psc0hudUxR?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-11-27T10:14:00Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Bedazzled Running Sneakers: atmos Gives Two ASICS GEL-NYC Styles A Jeweled Black Finish",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzQzNQSWxSM2h4RExtUGtJZXREblVCblViMEhkZmNDelF5UmMxQkJkbnFMTDE4OWZKUDBDV1FRZmUxa21faGRsMkFIS1JEM0NlNjRCU0FsejEtdjFsUW9vNERrRXBfZ1dmd1ZfaklB?oc=5",
-   "source": "Trend Hunter",
-   "published": "2026-11-27T10:07:14Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Cathay Financial Holding: Record FVOCI-inclusive earnings and broad subsidiary growth underpin a strong 2026 outlook",
-   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPckpNNUFFR1F0cUZWRkdpRjlwZll6ZlZSRkV4dlgzRE0wdS1vZ2RwaE1tOF9Nd2E5TkVyTk5JZVlTZDRzSU54MEpuSzJIdmhySU5pT0hrcGpsc2t4SlNZT0VnUWRzU1VfZU9KSXUtd1F2YU5FbkI1RW85VFpWbTcwYWNVa09UUnZXOVdNd0NFaUxraEVZVjRHTEtEQmRKeENGQng4cElFTThvRTdNNUd6X0xDU3NFS0VzTDRmNk9IUlpEV3luOXV5eTdQTjhlSENpdVNORktTeTVZM0hCV09SdVVoeFp1VkZjQU9lREJVR3hST0E4OEpGWEF0NXBkdlEtdC1aX3VTMUZmcDMtMjVfQUxocUdEVXFXVEh2aHNqMUZRYXBEdnVKSVVB?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T10:05:34Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "The 12 best Black Friday deals for foodies, travelers, and adventurers",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONWdFUldQaWExQU9VLVBFS1FtWUNuUkYyWXExVXdGNUJ0NFNtTWlQWEk3Y2tqeFVESkhKNnZmLTluQTBqT29GajJ0dVA0REMzcVRyQ2YyVjVVbXl4bG5HQ0t6ekx3TlBoUlRGbk1PVTJaRmhPUlV6c2ViYlB4U0owTQ?oc=5",
-   "source": "USA TODAY 10BEST",
-   "published": "2026-11-27T10:00:00Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Podiatrist-approved Shoes From Hoka, Vionic, and More Are Up to 66% Off Right Now—25 Best Deals, From $37",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYk5KQTFBcXloUURyUzFObnJBN0xlSEhPdDRFaUF4TlZLbHJEV3BJSGdaUERocnBidUE1Vld1YXdyRzZMZDRuV0NpQXdxT3I3bnozdkp1akxkdjVYVDNwTXlvY0JWSThJV1o1T3Zaekw2VXdzaTAzX1ozbjU3a3o2eXU1aHF1VTNSLXVCd21Qc01XZUJQaHZpdkJTY1pTZ2xqWjEzYmRR?oc=5",
-   "source": "Travel + Leisure",
-   "published": "2026-11-27T10:00:00Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Black Friday | The Shirt Every Hammer Needs – up to 20% off",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUpEVlpfWDZqQTl1S056YW5YT1dvSTJDRkRXaEF2V09PSTd4WGdCQ2thN0VmRF9fcXFNT0RubENfV2lFcTk4NzRTQ1Q1T1JUZHpvNm9TU09GNlpySFFpQzJ4bGJLbU55aWFfY01UY2twdmp4TGRHMUxOT01ma2NjeUhOem5oeDhoMEVmcXAtMlY?oc=5",
-   "source": "West Ham United",
-   "published": "2026-11-27T09:57:32Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Sphera Franchise Group Q3 2026 Earnings Call Is Live",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX3U4bjlkS0ZlMXRCc3ItenQwbnU1LXdQeVkwcTdES0lPRmhGUHhySnRiRE5NeHM3Ni1RWXk1QUFoam5LaGhHMGNCem5tLVJnX1dfV0xCN0FDZlY4SmxFRUZHXzN2aWRDV2NOX2pJdEg2dlNJRUhnMTFkY0ZudXNSckx2MmxWWm5hQk1xc2JSMVZiZjUyME5CdEdJc1NYY2JuaVdPMV9tQi1nX3hseFd0WW5MUEphNHpTbkR5OGZB?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T09:57:04Z",
-   "tag": "puma",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "2882 Cathay Financial Holding 20261127 Earnings Call Off-Site",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o3TWd6OFZiTXk0cE1BVEkyUDhhV2wtMktuVlItMXQ4eEx1Z2N2WWh2cnJ2NGdqOUZqYW16UmlXTmc0YUc4Y0U0azZrMmJBaTFzclZJRkRUaWxPaWh5TUd4NVdIdmJwNkw3Q3FvYnBFbHhqZndTT0Q3cC1yYW13NQ?oc=5",
-   "source": "finance.biggo.com",
-   "published": "2026-11-27T09:53:25Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Adidas, Puma stocks fall as JPMorgan downgrades both on 2027 outlook",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZV9KN0h6N19CVW5obWRYb2MydWZCWHdCYjg5YU0wYThSNUxoNEN3TnRTRmFvSG9jRjV1NldFRV9sWmlXeWRONjMyZDdqRmdzRGJrbXotMVRuSVRteGc0c3hpVHVCcWpObGhhc0Q1SHNhOXpIemJSc1RrdjdTMmItTlVKdkRwTUlHdi1YRXUzMDZzZGxlRm12UWtieXg1b3Nad0tUSjVxTklJdDNac0RobExmQk92RkhzTVEyaF9jbUVKZw?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T09:46:10Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Brooks Running Shoes Return to India After 2.5 Years. Launch Online With Flipkart",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRW9DN3BCbVdNTXNfQU92S1hhY21ZeHJyaTZPSWMtVnFvWngyVnpLYXQ0ak43dVpoX1AzT2w0eTJleHpjWGlNRXNLX1p2UlhNQzZoaFpWSlNOZTd4VGNEQlJXbnRRZ205ZGhBOEpKUGZ1QU15cElJVnkwS3lFZlFqSGpqZzdNajNoUXU0VFpFc1ZmZXhNbE11c0NaZzdCS1lBdEV0ZmFaWnpqenZfVEl6UmZsQmgtZmppM2RQSzd0YW1EVGVtZDlIWjNtU0ZYc09uY2ltSTQzT09fbGFXWjM3QUJPVjRBYzNOM19MZmlQcElhLWo4TFI5RtIB-AFBVV95cUxPRW9DN3BCbVdNTXNfQU92S1hhY21ZeHJyaTZPSWMtVnFvWngyVnpLYXQ0ak43dVpoX1AzT2w0eTJleHpjWGlNRXNLX1p2UlhNQzZoaFpWSlNOZTd4VGNEQlJXbnRRZ205ZGhBOEpKUGZ1QU15cElJVnkwS3lFZlFqSGpqZzdNajNoUXU0VFpFc1ZmZXhNbE11c0NaZzdCS1lBdEV0ZmFaWnpqenZfVEl6UmZsQmgtZmppM2RQSzd0YW1EVGVtZDlIWjNtU0ZYc09uY2ltSTQzT09fbGFXWjM3QUJPVjRBYzNOM19MZmlQcElhLWo4TFI5Rg?oc=5",
-   "source": "Business Standard",
-   "published": "2026-11-27T09:40:03Z",
-   "tag": "brooks",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "中考八百米和一千米选鞋:稳定节奏比强劲推进更实用",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Ra2wzaGNKMm1qR25BVkFPQWJmWmFuY2szd0NGMjIyQVdfR3M2T0drdTdTQ2RZWDJLb1lINW4zQ2h6TWFBR203SmgtNGVya0xkalVYMl9hLUo?oc=5",
-   "source": "TOM体育",
-   "published": "2026-11-27T09:31:00Z",
-   "tag": "xtep",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "These Brooks Shoes Are Approved by Podiatrists, Disney-goers, and Nurses—and They’re on Rare Sale",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY19vUU9LTTZUN1J1aHB3Unl3TXQwT2hLTnhNVHRwSm10WFR3WmxOZ0FTMFc0TnFmNUVRUjlycWZPaHBSS0RFbVI5NWdzQXdjU01CMXZ6VHhTZjdENG9TWTJsSHVLQzhVMDM0Znc2aFRJNmxnNzFwa2JjWGRnbXFpMUdPbUhzeUQzY25PQlFCWHQ?oc=5",
-   "source": "Travel + Leisure",
-   "published": "2026-11-27T09:30:00Z",
-   "tag": "newbalance",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "TS Financial Holding : 9M26 net income surged 183.5% as banking, life and securities earnings strengthened",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOV3R3WEdlUVRtT2d2cGhEUHdUcHpnQnAyV1I3WUNLV1FHUkN4Um9qMy1rVnJZeFdkeHFYQ1Y2Nno1VXZTYlltWkdCODBBSkhSa0lNM3hEMWRqY1pZcFBoTENFQ0tSaTJ2MERwSUhYc09nSjIyQVFuTmFGZVJQYVVKS0Jja2NjbkJoU1hkd214dHR1N1pRcFZGNXhWNzNIdDRpNHRtWkluTFZHd1FrbV9QUTlIUzZsYWV2ZjkwUkNBZ2duQ09ZNXJpOVlPSlh0dTAycXkxNUZNaEswUFJpMEczSzJWOXEwUk9jaXFRN2ZYdE5CVVdRLVgtVFF5SmN2enJ6elNLZnZCRUNpMmg3b2thbjdOYw?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T09:25:24Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "The Best Hoka Running Shoes Of 2026: Top Picks For Every Type Of Runner",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb19UdFNlN3BFTm9qVWxVTFlJdjFnMERQTjhGVHJCRVluakZhbGRUQldrVGoya2piLVNGRkl1d3EzWXJmdGxXcjhRNExoU2VtaGYzQW90LWNENGdWclQyMXhxdWh4WU80d0M4TmJKQXRGb3VPbENGVklROWVkR0pIZi0tTGwwMjFUTFYzcA?oc=5",
-   "source": "Forbes",
-   "published": "2026-11-27T09:13:23Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "JPMorgan Slashes Adidas Stock Price Target by 20%",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNXFqWHlLZnBIc3BLVklVQVhseURweVdJZTlwTFJxNFhRY0VpY0NjU1RkaTdRVV9fUS12bkFVdUZpWVNOckwyNWdOdVdLd2JIdlFlUHd6WXVCZWM1S1hhX2p4RDVPdlQ0anN6VW52ZGxNN2JSWHp4Z3dGQ2g2MFIzRmh5Nm5TWm02SWY4YlA0ZGc?oc=5",
-   "source": "CryptoRank",
-   "published": "2026-11-27T09:01:23Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "เช็กเส้นทางเลี่ยง งานวิ่งมาราธอน ATM 2026 บช.น. ประกาศปิดจราจร",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA1ZVRjUC1vMFdVM1E0R0N1YndxaVlxbnk2UUdKbzZZTWdBSlYwYzU2bURyS1l1R2pUbHRMbW9GQ1MyWmdiZlYtWGZ3Y1B6d2dGVlpaaURPclNpb0lxaTdjckJsYkdtXzJTdndwZVRn?oc=5",
-   "source": "Head Topics",
-   "published": "2026-11-27T08:59:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Cathay Financial Holding Q3 2026 Earnings Call Is Live",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlVJWno3R2pvUVZDamJRMEpWM2h0RHdfbTdkZGlVMHZ2M2JJcjBJa2tzSmUzLTI0NmwwVGU0U1hFVVZqUTFkbDk5a2dMNjgzZjBOTzQ4ZTlhc0htbEcwV3lWV3hrY194a3RlQWR3a0lKN3dCdW0yYXZQWDJYeGVPTDlGQm4yR09NdkRYaXJOaENBOGxYal9FbVk4S0lHLU9OSG1hV01Ga3VjdFRST2NreU1ha3owdzVRZGRZYzhwYmU?oc=5",
-   "source": "TradingView",
-   "published": "2026-11-27T08:57:04Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Paris Half Marathon 2027: What’s changing, what’s new and the course",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYldTSmVUM0QyaXZhMDlOQmdJWEVzaFphS0FjSExmNDVQQi1OYkJaUXdFQW9IWGFHY0dhLUM2RG52MnhCZFVISWVUSFN4OGFxNGc4VWNQbUJVYXN6NHJTaTE1MExIc1VVelJfZXRFMW9nN1hSWDJTM0s1UHE4Tk5DYUNuN2RkS284S3Q1dnBOWVVUZFdoQlFuZ1ZNMDBKSUhTTWJEOTJ0TlJRYTFaRTBwQUZKMXNFVFVua0lLYnpic3lheUxEUU9HREQxWm00WXVZLXVkUnBEZXcyS2ctakxvb2czUQ?oc=5",
-   "source": "Sortir à Paris",
-   "published": "2026-11-27T08:52:34Z",
-   "tag": "asics",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Germany's Puma names Will Newton as Emerging Markets managing director",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTFhMQ1JaQzd2N1laenZ4Q0VpOExNZ2hENVRYcE1NMktBbzhxa2xseGcybW5SS2o2cWhfRDR2QXBsMUNFTmJDYlVNZUlUQm5WTjRkZThGT3hoMGNKSHZiTV9ILV9VbUdjNGFVZXJiVmZ6YzNBWjJDUEdvek5kdU1NS3ZqRDQ3eFZDdUo1TVFiLTd1NkR5S2NGMWNmRmQ3aEo5elBPSjZpRUxKZWJPVllSUXFuMG9zM19YNW9xN1Z0WmRyN1VSQ0VTbTh6QzFrWmVWTFlRU1M1QjV5QnJZT1BKTG5QXzRxTFox?oc=5",
-   "source": "Fibre2Fashion",
-   "published": "2026-11-27T08:52:20Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Mizuno, Asics tap booming domestic pickleball market",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TV0JtMDZxODRGajg3WlF0ZG5lcVBzR2doWldPODNMRVRUR2tLVW85R3lhUXgxOFAwcHFZMXFTNElyb0tJNzlkRk1QZTNEa19uWmR3MTdMNHN1Zw?oc=5",
-   "source": "Japan Wire by Kyodo News",
-   "published": "2026-11-27T08:47:00Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "DHT Holdings: Buy, sell, or hold post Q3 earnings?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcmpyODBlMkZJR2g2TU8yQ21vTHdCNkpfQlo3SDc1SlFZckZodFNoX1NWT1ROOEg2M0RtbHNjTFBudjFJZXp1RFFNNS1fUUVJZm9TQzRyT0daVGFWU0hGRk9TbUZUdk5KcldRNVRTdDVoNEFfbi0wdFM5RDVvUFVtMXdWUzlUemI4RGJ2RXJ4bVJzRXZ3S2VGa2RKbHJuZWVySFR2U1VOMEk?oc=5",
-   "source": "StockStory",
-   "published": "2026-11-27T08:32:32Z",
-   "tag": "on",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "I ran 35 miles in the Asics Gel-Nimbus 29, and it’s the softest version of the shoe yet",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ZUl8zdElJOXZwcUxiQXpvTnY0N05LcHpRN0F4Q2ZHTGNReDEwWXhqMnRWN29wa3VVYzFrek1oWlZjZGRQTG45Q212QjJIdWQ2azg2d3E0aUNIMTFKRGNCTnpaVDUxaHEwRnI5V3dBSTJYeFU5VEplQg?oc=5",
-   "source": "Tom's Guide",
-   "published": "2026-11-27T08:30:00Z",
-   "tag": "asics",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Amazon’s Black Friday Has Brooks, Breville, Staub and More Top Brands for Up to 80% Off",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwNlNVUXhvX1V1bm5OeHJ6OHFsQjZJeHh5NW5zWjBpU3hLT040QmswMG1LUE1HTm1WUjQtNkF4eVhvbF9hWDZZbnBQbk1RNVJxQ0JxV180T0huYl9acURPRExRM1IycktnVDlTaWFRZXJMRUxveU4xd195dw?oc=5",
-   "source": "EatingWell",
-   "published": "2026-11-27T08:30:00Z",
-   "tag": "brooks",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "ปิดถนน 30 เส้นทาง วิ่งมาราธอน ATM Marathon 2026 วันที่ 28-29 พ.ย.นี้",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92WjBVY3dxbzBxUWFDWmhlblRpa05iYV9ySEJqb19ucTNYMWQyT05ZdTVaX1c2Wm40OEdBQzVnS3ZOaTBjYXN5OEZQRWhVYlFE?oc=5",
-   "source": "Thaiger",
-   "published": "2026-11-27T08:14:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Beyond Fashion: UNITED ARROWS Reimagines the Craft and Living Culture of Nagano’s Otari Village",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wbXphNmtLb09xbnBFRk90VkVTc2IyVlZjbGx4T3BfdVhKZ0ZvaDhLWnlua2g5UF9lNlJpd3pqTFR4M1Q4akRQYk11ZFBfNHpweG54aWNLaDFRbFlPQ1F3?oc=5",
-   "source": "fashion headline",
-   "published": "2026-11-27T08:01:27Z",
-   "tag": "newbalance",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Is the Nike Quest 7 Good for Running?",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zZ1NIY3JFd2NHeVhrdm5aeDdiODd0TlVvbUVpOTlyZklCS19ra0FpVU5rQkFQQTZ3LW5VR1BYYUp3N3VMclpNTUEwbkNoM013VjNMZG9YWms2ajFRbFlwWG9ncw?oc=5",
-   "source": "RunToTheFinish",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "nike",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Puma to Launch Hybrid RCN Hyrox Nitro Elite",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTUw1ODJJcWJ2R1lPVGFsdjRtcTdfYWZKbWg2cDZ6c2JOT1k4ajl2MVgzS3V4eTRXMWc5TnNGUXhUSkRWdXpESHI5RVhSRjZ3dVg3M2xtVFhCVHJsNVBvLWV2eTNCT0Jyc2lITGY1Z3ZTUXBrSnA1Rmx3UkZFMmQwcXRIeDUzQQ?oc=5",
-   "source": "Wisevoter",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "puma",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Reebok SpeedShifter Preview: The Brand’s First Carbon Plated Shoe",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmLURncC0zd0pJUXZqYzh2dnFnM1FscWVUaEptMTRUTmtqdzhVeUl6VDV3NTRjWXY0aVVEUE9KTkpqR1Q4ZjZZNEpENEcyeHNkWFBOelh1ejNDREFkQ1M3My1SM1VIdw?oc=5",
-   "source": "RunToTheFinish",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "reebok",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Kids Shoe Rack Market in Australia: Size, Trends and Forecast to 2035",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelNkazgtLWE2cEhoTXoyRjkxNHpmWm9RVXVmeVdxZ1hQQjRfd3RqZ2JWWUNzTjAtS05NNUJhT0Z4SzB1Mm4wcUtla0pZemR6S0tucFFfZW9vdEhKNDhmMTFUekgzS2tGaklXUHJtdDE2WHRCMzNKS3NaWS11MVZrdklabjFLcEN5Z29hM0lvRWU2bW9icjB5S2habGlmbXo3Uk9EaUVnMXRIY040MEk0VWp3?oc=5",
-   "source": "IndexBox",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "market",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "The 9 Best Running Shoes of 2026",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CYU5BemZIRDVyT0VfcmljQXRDN1lRNmZGbklqbmRPazFjR0NydGV0MzZtZ0xyeUxNSXlhVUtKVXN2UmdFUUY5RTgzUEZ4Mi0tU0NfLTJ6ODItRUxIbjRVOEltS1FHZ3Mt?oc=5",
-   "source": "RTINGS.com",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "nike",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "NIKE (NKE) Institutional Ownership 2026 $NKE",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nekMxdjJJVG1hMkRZc29UU0tWakFEd3QzZXppMnZYX01ISTdlS2FJdGxCc0tTV0lpYWs0MTNKOUZleEVlVloxZDh5dkZTZXRFMmU4RklvQlpsb1VPY25iMnJrQlFOb0Nqa1F3UDhlZFVpQzdCa3c?oc=5",
-   "source": "MarketBeat",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "nike",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Saucony Endorphin Azura vs ASICS NOVABLAST 6: Which Running Shoe Is Better?",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQanJ0T01uaFA5c29YZzdEcXY0OXZWbDhMYlZzdGEyRE1senZIYktNV2s4TUZXNVZTYzA5VjBqNDhqTXRxanczOVVwb3dTMXFvTXNQYW1ROUllMFFXdlNZZWFlUXJtanZLSWlfM0luSUFDQnBDQzZwZlRPR0Z3bUtiRU0zZVdtdk55ZzBrZ0wyYm1zMXRzUjZxNmp1UWRaS3Jxczc1V20tOTloNEhXYnc?oc=5",
-   "source": "RTINGS.com",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "asics",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Dynafish Xiaonian vs ASICS MEGABLAST: Which Running Shoe Is Better?",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0txOXlHSHRqYXhMM3JLU1huQTEwN0g3WlBkZ3FvWFoydzg3V2dfcFNMVGdrODZmaktuRURsb0NjNVozUWlFblBZSHhBb2xMTzNOQzRWb195WGduTWNaVUtvem5DTDZ4dkNZeTJWcDU2Y3hIdXVuX1ZxR2xZQXU1UDFMLXkyMGUyMEVwZnlIek81bFNNZkxscXozYTVLZw?oc=5",
-   "source": "RTINGS.com",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "asics",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "PUMA SE (PUMSY) Stock Price, News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZalNEWXZOS2Q2WktRSTdHcUZkR3ZFM24ycGNiMkNXUG02bi1uYldJMDBpczRrRVV0ZExBNFZtUnNlRzJmbU15emNjVDliTUFlaHZ5OQ?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "puma",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "PUMA (XTRA:PUM) - Stock Analysis",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LUHdYX0F6Rno4ajFiUE9aa3pRUGN3LWota0VZdmNLeHZvMzBIMnZWTUhyVmxIcGFPWXJmZm1FcVdLcXktWGF0bEZuZ3dVU0ppNGRDM3JYeTUwZ3drVkhWUF9iUUNZSWR6VHdEVXVXOExLWktuSkJHRA?oc=5",
-   "source": "Simply Wall St",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "puma",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Vontobel Holding (SWX:VONN) - Stock Analysis",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQWRqR2lSUmFvTG1rb09tYTBPb1dkSll6T2dkNXZkdWtINkJ1UHB0d1M4NUo3WERRc2UzY0lzckl6am13a1RkMXZ6amZ2TVJJdmJjbzZIM1hIbXNXcURxRWRzZTNJaV9LbzhENkRCUWI2eVdjLUVySGJKUVpVNVZaQzFyT2I3Z3JXUXJVb3BZcUg?oc=5",
-   "source": "Simply Wall St",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "on",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "The 10 best treadmills for 2026, with Black Friday deals",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUtVN1FMTGlSVVlvZWZxVFNEM3k1TnA3RzZYWVVUTlpRcHhoa0tST3hiZnJqYTZrRTdHUjM3MFU3LWFSZzJQZDlEdDF4VUpDZ3ZnYmVPcS1KY2N5OGxEOWRLN1FsWGl4SmpMaGJ5R1Y5QWNWdy1SRUpQY01rUjhMZmFn?oc=5",
-   "source": "Runner's World",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "reebok",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "ANTA Sports Prds (ANPDY) Stock Price, News & Analysis",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mMHRxUC1XU2VteUgxLThLWlJYYUNhWlc4ZzVVbVJ2ZFRtNEtZT281cUpXV3JfY1Q5bENfcF9zdlJVQWhzNXY1NkFtWWw3U0VMRDZRZQ?oc=5",
-   "source": "Stock Titan",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "anta",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "Kids Shoe Rack Market in France: Size, Trends and Forecast to 2035",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeW9JYVU5b1BrX1BCNEM5NTFNM0o4TTlldFVfNG9aZjZkeGdtc1QycGloRG9iNURaTEpDdldoVlc0dmpPcUdMYlJTRi01U1VlVktzSTQ5dnhoRUZJTThnQ0padEhWMWhJMmNfMGotYW1RVlFPaXRSSzEya0IzMWVZWTNmY0NwdjZIbk5XUl9rS2NyOTNVQjBEVXhPV3EtTC14WU1RbVRjLVFIWjVTV3c?oc=5",
-   "source": "IndexBox",
-   "published": "2026-11-27T08:00:00Z",
-   "tag": "market",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "มากกว่าแค่งานแข่งวิ่ง ทำความรู้จัก Amazing Thailand Marathon 2026 เทศกาลวิ่งมาราธอนแห่งปีที่คนกรุงรอคอย",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXdUSUJxeFdpVFhJd1pkREJVQldZVHktTW1HRk11Vzhuci1hWGV3aFpKSkxPdW8ySDhpX3pGUjlXNXR5UDk2YTVnd1F3Sm1yY3BpNS1SLVgzVXVwZTJZNVBzS182cnozUzAwdFNGd1F6a2plZW14UFpUNG5XWEdmSHN3SmpTR3BSdm9tRzVB?oc=5",
-   "source": "spacebar.th",
-   "published": "2026-11-27T07:54:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "การแข่งขันวิ่งมาราธอน VnExpress Hai Phong 2026 จะจัดขึ้นในวันที่ 27 ธันวาคม",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcHhDbk1VRHJXTF94RGZpMDI5OThCZ3g2T2dDUWxla0Vrd1pRbHdNZXY0SV9Gc2FDcHQwVW5nXzhFTmJqeWN4d1J3VmluNHdTYmo4Uld6RXBPRjJEdE1IbnNMV1Fsb2FxZjhET3RWc0lDcTNfQ2QyY1QzX2xObmhRVHlha3hGeWN2aGg3N21mZFFFRm9NQ1ZITmVpNA?oc=5",
-   "source": "Vietnam.vn",
-   "published": "2026-11-27T07:36:15Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Puma, Adidas downgraded by JPMorgan amid slower sportswear growth (PMMAF:OTCMKTS)",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGlPazZ4RHplTjZlaGlxaGtxWGl6ZmZwa3BzcUZXay1IRGtZUXVhN3pseE1nQlFYX0wyOWNEVmVMdUpZTVJIZjEwcjV5endrbGk1dDNESUkyQ3NvOENpdERvR2lrSzYzM3FPWllGdG5XRmprVTUxN2w0MHpmTTJieXhVY2FnX3REdmxqdllEcGJPaE9aN0F1bnZEQ1FkYWJZRjM5aw?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-11-27T07:26:22Z",
-   "tag": "adidas",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "บช.น.แจ้งปิดถนน 30 เส้นทาง รับศึกวิ่งมาราธอนระดับโลก 28-29 พฤศจิกายน - ปิดการจราจร | บช.น. ข่าว",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rNVc1c1IzV3g2V2ZyV0R6R0hWa243SVROUV9oRnhETmtHTmVhVnhHeUdhNG5aRUpvQU1wTV9qSnV1V2c3TGVwcUsyWGhYSUVNNWhxME9vTGFOaDRZM1REc3dBWUVEZ2c3dDVVUW9R?oc=5",
-   "source": "Head Topics",
-   "published": "2026-11-27T07:24:00Z",
-   "tag": "market",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Dottikon ES Holding AG Reports Earnings Results for the Half Year Ended September 30, 2026",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWVNKbXJtbzN5bW1tMjZxb19jUEZZenkwNEtZbnh1R1hTMm1BbGsyRDZobEVRMk5aTHM4Ti03aGpxS1RBNjZjY3JBY2FlNW9jVDMzSW44ejZ4bTY3YVNTbldQTDU2SFBjQTViUUFoRHdnNGwtSTlXdkNLNGJGdHRZVTBhUU9HTV8teGktblo3LWVjek1nd3pPY2gtUHhCTTQ0RlQ5ZnY1eWVCa2tma1pVSWJjSklabFZVUGllN3BEQWhBa2pNaVgtTGM1SzBEbG5iOUVleTE4UUFEZw?oc=5",
-   "source": "www.marketscreener.com",
-   "published": "2026-11-27T07:20:24Z",
-   "tag": "on",
-   "added": "2026-11-29"
-  },
-  {
-   "title": "Deckers: Solid Fundamentals, Single-Digit Growth Still Offers An Opportunity (NYSE:DECK)",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOFlpNXNUWEZ5YUVtdDFVTjNVaVFBMnpWSjRoc2pSWW5PSU0tXy1XSlZjNjBQYTRaR2ZzaC1yczVVUkJiOGtad09ZQnF6X0VQa2JuMzhsREdqYW4zRHdXLXFfbWVTbmpLUEJOcUpZVXpDbEFRSEpQQU0zS21lbnE0eHRzQjRpbVhlckN3aWZtNzhJQjE3eThmYU1UaC10bFBJYWl1V0dLRDY0NDkxUDVBZzNmbUVVUQ?oc=5",
-   "source": "Seeking Alpha",
-   "published": "2026-11-27T07:05:55Z",
-   "tag": "hoka",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Inside Carlos Alcaraz’s ATP Finals sneaker collection: How much do his Nike shoes cost and where can you buy them?",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTVFKNW5BZGV0V0xQSkphZV9zWHRqZzUyUlJaSy0wZHctUlFnYTkycEluRGNwOWRMaExocVZTRlBadlBQM0hnd082MXNoZkFHbTIzdHM0TkNXdldpdjhYZklyYWhUSGQ0T3RFUnRlNHE3MkZrM2lGLUl5MF9ucnFSR0VRU3hRa1FUNTZlSkN3bzl4NGdzSjl1NXkxdldlTW5JZko0RWMyNVZzOEF3OVlDSUdEankxSHpUVDVVLUNvSnU4bXhCN2MxTm9mOA?oc=5",
-   "source": "Sportskeeda",
-   "published": "2026-11-27T07:02:00Z",
-   "tag": "nike",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "South Africa’s eMedia Holdings Reports Sharp Decline In Half-Year Earnings",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlVJcU1lZy1lM3J5TV9KcXF0a1dWTUpTYnQzaGJDcUw3UDNZMm9iZzZHODBRZGp0TkdkcmtGSHgtaHFwclpTOVZOYWZlZ2ktc1MwZmZhYmp1RXQ0WEUxRzFMLW5pWDFRN2R5X2JESnlMLTJjYUg5YzFEeF9Qd3hxWXhWb0tIcU9aNzE3cUhRRTcwQXM4Z0RMQ3hnZWpYTFZsMDZTUVV0LWFkdWVraXhFUUNHWGpsQnBMR2laY2t4MXI?oc=5",
-   "source": "Broadcast Media Africa",
-   "published": "2026-11-27T06:58:53Z",
-   "tag": "on",
-   "added": "2026-11-30"
-  },
-  {
-   "title": "OSK Holdings 3Q earnings barely higher amid higher impairment, tax expense",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPcFpmUndPOUM1bGRkZXFBaG90djR2NDNqR0R1V05IckpXbHFQd2hGZlJBRnV6d3laSC1UckpMbnhEb1ZuZmt3aUNYdk15bERt?oc=5",
-   "source": "The Edge Malaysia",
-   "published": "2026-11-27T06:51:47Z",
-   "tag": "on",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Puma stock rating cut by JPMorgan on turnaround concerns, price target lowered to EUR21",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMG1xNzh2WldFZnk3dnhGWFJVMk9SZmFDd25YQWd4UVNlUVA1VDA3TmJZTmt5LVRabkZVVFlPaFBoU1J4Q3BZNUwtOUUyc0w4and2UERzNy1sQVZNV0paZDlrMXFsTjlGS0hKay1Wc3VtSlNDdWZaQkxYQWhHb3RjUGh3d3Y2NFlZQmRMQUltbUlUTGtiVU1FdHFHaDMzWDA0azR4NGJXdXI0WDFnVmVhTDRrRWRlVTVOSWFzaFRWZk9vSjQxWVAzaE1zQXZOc2E2SVpDLXJ5Yld0VG9CNnFZ?oc=5",
-   "source": "Investing.com",
-   "published": "2026-11-27T06:47:38Z",
-   "tag": "puma",
-   "added": "2026-11-28"
-  },
-  {
-   "title": "Oprah, 72, Martha Stewart, 85, and Meghan Markle, 45, Wear These Podiatrist-Approved Shoes—Now, Up to 67% Off",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR08xSGFCeGpraUlHT3ZjS00zbkFTUGdvWnhyUTgxaFFoV1hZS0FQck1YQ3NwSmx1R3lNS0k0MUJnUExxcl83dU9lLURHR2pNQ1AzY0NBR3doNTVId25LZUdUdEkwWFhNczlDZE5YZjZiNk1pdEQzVzJKWm4xNnAtd3FZdUVlZw?oc=5",
-   "source": "InStyle",
-   "published": "2026-11-27T06:45:00Z",
-   "tag": "newbalance",
-   "added": "2026-11-29"
   }
  ]
 }
