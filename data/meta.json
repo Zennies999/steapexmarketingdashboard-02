@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-09T07:51:56Z",
+ "updatedAt": "2026-12-10T11:30:11Z",
  "mode": "headlines",
  "note": "ข้อมูลตั้งต้นจากเวอร์ชัน claude.ai ก่อนเปิดระบบอัปเดตอัตโนมัติ",
- "newHeadlines": 252,
+ "newHeadlines": 244,
  "sources": [
   {
    "id": "sneakernews",
@@ -11,7 +11,7 @@
    "ok": true,
    "total": 7,
    "fresh": 7,
-   "kept": 7,
+   "kept": 6,
    "newest": "2026-12-09"
   },
   {
@@ -63,9 +63,9 @@
    "stype": "review",
    "ok": true,
    "total": 12,
-   "fresh": 9,
-   "kept": 9,
-   "newest": "2026-12-08"
+   "fresh": 10,
+   "kept": 10,
+   "newest": "2026-12-09"
   },
   {
    "id": "runningshoesguru",
@@ -85,12 +85,12 @@
    "total": 8,
    "fresh": 8,
    "kept": 0,
-   "newest": "2026-12-08"
+   "newest": "2026-12-09"
   }
  ],
  "googleNews": {
   "queries": 37,
-  "failed": 2,
-  "raw": 638
+  "failed": 0,
+  "raw": 726
  }
 }
