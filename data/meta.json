@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-13T10:12:37Z",
+ "updatedAt": "2026-12-14T10:57:00Z",
  "mode": "headlines",
  "note": "ข้อมูลตั้งต้นจากเวอร์ชัน claude.ai ก่อนเปิดระบบอัปเดตอัตโนมัติ",
- "newHeadlines": 141,
+ "newHeadlines": 195,
  "sources": [
   {
    "id": "sneakernews",
@@ -11,8 +11,8 @@
    "ok": true,
    "total": 7,
    "fresh": 7,
-   "kept": 7,
-   "newest": "2026-12-12"
+   "kept": 6,
+   "newest": "2026-12-13"
   },
   {
    "id": "adidas-running",
@@ -91,6 +91,6 @@
  "googleNews": {
   "queries": 37,
   "failed": 0,
-  "raw": 669
+  "raw": 675
  }
 }
