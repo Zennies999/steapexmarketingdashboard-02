@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-26T03:16:56Z",
+ "updatedAt": "2026-12-27T02:45:31Z",
  "mode": "headlines",
  "note": "ข้อมูลตั้งต้นจากเวอร์ชัน claude.ai ก่อนเปิดระบบอัปเดตอัตโนมัติ",
- "newHeadlines": 169,
+ "newHeadlines": 196,
  "sources": [
   {
    "id": "sneakernews",
@@ -90,7 +90,7 @@
  ],
  "googleNews": {
   "queries": 37,
-  "failed": 0,
-  "raw": 677
+  "failed": 4,
+  "raw": 541
  }
 }
