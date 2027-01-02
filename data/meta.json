@@ -1,8 +1,8 @@
 {
- "updatedAt": "2027-01-01T03:57:13Z",
+ "updatedAt": "2027-01-02T03:38:19Z",
  "mode": "headlines",
  "note": "ข้อมูลตั้งต้นจากเวอร์ชัน claude.ai ก่อนเปิดระบบอัปเดตอัตโนมัติ",
- "newHeadlines": 197,
+ "newHeadlines": 187,
  "sources": [
   {
    "id": "sneakernews",
@@ -11,8 +11,8 @@
    "ok": true,
    "total": 7,
    "fresh": 7,
-   "kept": 7,
-   "newest": "2026-12-31"
+   "kept": 6,
+   "newest": "2027-01-02"
   },
   {
    "id": "adidas-running",
@@ -53,7 +53,7 @@
    "stype": "media",
    "ok": true,
    "total": 10,
-   "fresh": 2,
+   "fresh": 0,
    "kept": 0,
    "newest": "2026-12-25"
   },
@@ -63,9 +63,9 @@
    "stype": "review",
    "ok": true,
    "total": 12,
-   "fresh": 4,
-   "kept": 4,
-   "newest": "2026-12-31"
+   "fresh": 5,
+   "kept": 5,
+   "newest": "2027-01-01"
   },
   {
    "id": "runningshoesguru",
@@ -85,12 +85,12 @@
    "total": 8,
    "fresh": 8,
    "kept": 0,
-   "newest": "2026-12-31"
+   "newest": "2027-01-01"
   }
  ],
  "googleNews": {
   "queries": 37,
   "failed": 0,
-  "raw": 638
+  "raw": 650
  }
 }
